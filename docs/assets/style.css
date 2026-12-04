@@ -74,3 +74,13 @@ nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-wi
 .totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
 .navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
 @media print{.totoc,.hx{display:none}}
+
+ul.summary{list-style:none;padding:.75rem 1rem;margin:0 0 1.5rem;background:#fff;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px}
+ul.summary li{margin:.2rem 0;line-height:1.65}
+.bgrp{margin:1rem 0 .3rem;font-size:.95rem;font-weight:700}.bgrp small{display:block;font-weight:400;color:var(--mut);font-size:.82rem}
+.btrack{position:relative;background:var(--soft);height:16px;border-radius:0 4px 4px 0;margin-top:.15rem}
+.btrack .bar{position:absolute;left:0;top:0;bottom:0;background:#2a78d6;border-radius:0 4px 4px 0}
+.btrack .ci{position:absolute;top:50%;height:2px;margin-top:-1px;background:#22262a}
+.btrack .ci::before,.btrack .ci::after{content:"";position:absolute;top:-5px;width:2px;height:12px;background:#22262a}
+.btrack .ci::before{left:0}.btrack .ci::after{right:0}
+.bscale{display:flex;justify-content:space-between;color:var(--mut);font-size:.78rem;margin:.15rem 0 .4rem;font-variant-numeric:tabular-nums}

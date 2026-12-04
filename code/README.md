@@ -15,3 +15,17 @@ rules described on this site's Method page.
 공개한 대응표(`data/mapping.csv`, CC BY 4.0)의 공통 행에, 이 사이트 「방법」 면의 처리 규칙을 더한 것이다.
 
 Comments in the code are in Korean. 코드의 주석은 한국어다.
+
+## `hangul_bambara.py`
+
+Standard library only. MIT. Compares four notations of Bambara (see the site's Bambara pages).
+표준 라이브러리만 쓴다. 밤바라어의 표기 넷을 견준다(사이트의 밤바라어 면).
+
+```
+python hangul_bambara.py run --ud bm_crb-ud-test.conllu --bamadaba bamadaba.txt --mapping mapping.csv --out OUT_SEG --layer seg
+python hangul_bambara.py run --ud bm_crb-ud-test.conllu --bamadaba bamadaba.txt --mapping mapping.csv --out OUT_TONE --layer tone
+```
+
+The input files and their versions are listed in `../data/SOURCES.md`. On a Windows console that is not set to UTF-8, run it as
+`python -X utf8 …` (the tool prints its predictions at the end).
+입력 파일과 판은 `../data/SOURCES.md` 에 있다. UTF-8 이 아닌 Windows 콘솔에서는 `python -X utf8 …` 로 돌린다(끝에 예측을 화면에 찍는다).

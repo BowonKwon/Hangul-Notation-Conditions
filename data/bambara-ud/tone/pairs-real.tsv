@@ -1,0 +1,456 @@
+표기	문자열	종 1	종 2	원인
+R0	ni	ni	ní	성조
+R0	bɛ	bɛ	bɛ́	성조
+R0	ka	ka	kà	성조
+R0	ka	ka	ká	성조
+R0	ka	kà	ká	성조
+R0	na	na	nà	성조
+R0	na	na	ná	성조
+R0	na	nà	ná	성조
+R0	tɛ	tɛ	tɛ́	성조
+R0	ye	ye	yé	성조
+R0	ma	ma	mà	성조
+R0	ma	ma	má	성조
+R0	ma	mà	má	성조
+R0	a	à	á	성조
+R0	to	tò	tó	성조
+R0	kɔnɔ	kɔ̀nɔ	kɔ́nɔ	성조
+R0	ko	kò	kó	성조
+R0	bin	bìn	bín	성조
+R0	sɔgɔma	sɔ̀gɔma	sɔ̀gɔmà	성조
+R0	fo	fò	fó	성조
+R0	dun	dùn	dún	성조
+R0	e	é	ê	성조
+R0	mun	mun	mùn	성조
+R0	ne	né	nê	성조
+R0	ba	bà	bá	성조
+R0	kɔrɔ	kɔ̀rɔ	kɔ́rɔ	성조
+R0	si	sì	sí	성조
+R0	o	ò	ó	성조
+R0	o	ò	ô	성조
+R0	o	ó	ô	성조
+R0	sa	sà	sá	성조
+R0	kan	kàn	kán	성조
+R0	fa	fà	fá	성조
+R0	ta	tà	tá	성조
+R0	kunna	kùnna	kùnná	성조
+R0	sisan	sísan	sísàn	성조
+R0	hali	háli	hálì	성조
+R0	kunun	kùnun	kúnun	성조
+R0	min	mìn	mín	성조
+R0	min	mìn	mîn	성조
+R0	min	mín	mîn	성조
+R0	ale	àle	àlê	성조
+R0	cɛ	cɛ̀	cɛ́	성조
+R0	ci	cì	cí	성조
+R0	bɔ	bɔ̀	bɔ́	성조
+R0	kala	kàla	kála	성조
+R0	sɔn	sɔ̀n	sɔ́n	성조
+R0	tɔgɔ	tɔ̀gɔ	tɔ́gɔ	성조
+R0	di	dì	dí	성조
+R0	dɔn	dɔ̀n	dɔ́n	성조
+R0	don	dòn	dón	성조
+R0	so	sò	só	성조
+R0	nɔfɛ	nɔ̀fɛ	nɔ̀fɛ̀	성조
+R0	san	sàn	sán	성조
+R0	wolo	wòlo	wólo	성조
+R0	ɲɔgɔn	ɲɔ̀gɔn	ɲɔ́gɔn	성조
+R0	ɔnhɔn	ɔ̀nhɔn	ɔ̀nhɔ́n	성조
+R0	dɔgɔɲiniyɔrɔ	dɔ́gɔɲiniyɔrɔ	dɔ́gɔɲíniyɔ́rɔ	성조
+R0	jɛ	jɛ̀	jɛ́	성조
+R0	foyi	fóyi	fóyì	성조
+R0	kɔ	kɔ̀	kɔ́	성조
+R0	yɛrɛ	yɛ̀rɛ	yɛ̀rɛ̂	성조
+R0	tugu	tùgu	túgu	성조
+R0	olu	òlú	òlû	성조
+R0	jɔn	jɔ̀n	jɔ́n	성조
+R0	kolon	kòlon	kólon	성조
+R0	bara	bàra	bára	성조
+R0	fan	fàn	fán	성조
+R0	segin	sègin	ségin	성조
+R0	deli	dèli	déli	성조
+R0	limɔgɔbarafa	lìmɔgɔbarafa	límɔgɔbarafa	성조
+H0	₍ㄴ₎시〮리	nsíiri	nsíirin	비음
+H0	니	ni	nìn	둘 이상
+H0	니	ni	ɲì	둘 이상
+H0	니	nìn	ɲì	둘 이상
+H0	배	bɛ	bɛ̀n	둘 이상
+H0	까	ka	kà	성조
+H0	까	ka	kàn	둘 이상
+H0	까	kà	kàn	비음
+H0	나	na	nà	성조
+H0	예	ye	yèn	둘 이상
+H0	마	ma	mà	성조
+H0	마	ma	màa	둘 이상
+H0	마	mà	màa	길이
+H0	ᄃᆞ〮	dɔ́	dɔ́n	비음
+H0	라〮	lá	rá	자음
+H0	따〮	tá	táa	길이
+H0	따〮	tá	tán	비음
+H0	따〮	táa	tán	둘 이상
+H0	ᄉᆞᄀᆞ마	sɔ̀gɔma	sɔ̀gɔmà	성조
+H0	두〮	dú	dún	비음
+H0	바	bà	bàa	길이
+H0	에〮	é	ée	길이
+H0	에〮	é	ê	성조
+H0	에〮	ée	ê	둘 이상
+H0	무	mun	mùn	성조
+H0	배〮	bɛ́	bɛ́ɛ	길이
+H0	네〮	né	nê	성조
+H0	시〮	sí	sín	비음
+H0	보	bò	bòn	비음
+H0	사〮	sá	sán	비음
+H0	때매	tɛ̀mɛ	tɛ̀mɛn	비음
+H0	ᅗᅡ	fà	fàn	비음
+H0	시〮사	sísan	sísàn	성조
+H0	할〮리	háli	hálì	성조
+H0	뚜〮누	túnu	túnun	비음
+H0	미〮	mín	mîn	성조
+H0	니〮	ní	ɲín	둘 이상
+H0	까〮	ká	kán	비음
+H0	미내	mìnɛ	mìnɛn	비음
+H0	비	bì	bìn	비음
+H0	오〮	ó	ô	성조
+H0	도	dò	dòn	비음
+H0	바〮	bá	bán	비음
+H0	아〮	á	án	비음
+H0	아〮	á	áà	길이
+H0	아〮	án	áà	둘 이상
+H0	ᄂᆞᅗᅢ	nɔ̀fɛ	nɔ̀fɛ̀	성조
+H0	꾸루	kùru	kùrun	비음
+H0	딜〮라	díla	dílan	비음
+H0	ᄅᆞ〮	lɔ́	rɔ́	자음
+H0	마〮	má	mán	비음
+H0	ᅗᅩ〮이	fóyi	fóyì	성조
+H0	빠〮	pá	pán	비음
+H0	ᅗᅡ〮	fá	fán	비음
+H0	ᄌᆞ	jɔ̀	jɔ̀n	비음
+H0	사	sà	sàn	비음
+H0	올루〮	òlú	òlû	성조
+H0	ᅗᅮ〮라	fúra	fúran	비음
+H0	꼴〮로	kólo	kólon	비음
+H0	ᄇᆞ	bɔ̀	bɔ̀n	비음
+H0	세기	sègi	sègin	비음
+H0	뚜〮구	túgu	túgun	비음
+H1	니	ni	ɲì	둘 이상
+H1	까	ka	kà	성조
+H1	나	na	nà	성조
+H1	마	ma	mà	성조
+H1	라〮	lá	rá	자음
+H1	ᄉᆞᄀᆞ마	sɔ̀gɔma	sɔ̀gɔmà	성조
+H1	에〮	é	ê	성조
+H1	뭉	mun	mùn	성조
+H1	네〮	né	nê	성조
+H1	시〮상	sísan	sísàn	성조
+H1	할〮리	háli	hálì	성조
+H1	밍〮	mín	mîn	성조
+H1	오〮	ó	ô	성조
+H1	ᄂᆞᅗᅢ	nɔ̀fɛ	nɔ̀fɛ̀	성조
+H1	ᄅᆞ〮	lɔ́	rɔ́	자음
+H1	ᅗᅩ〮이	fóyi	fóyì	성조
+H1	올루〮	òlú	òlû	성조
+H0-1	₍ㄴ₎시리	nsíiri	nsíirin	비음
+H0-1	데	dè	dén	둘 이상
+H0-1	니	ni	nìn	둘 이상
+H0-1	니	ni	ní	성조
+H0-1	니	ni	ɲì	둘 이상
+H0-1	니	ni	ɲín	둘 이상
+H0-1	니	nìn	ní	둘 이상
+H0-1	니	nìn	ɲì	둘 이상
+H0-1	니	nìn	ɲín	둘 이상
+H0-1	니	ní	ɲì	둘 이상
+H0-1	니	ní	ɲín	둘 이상
+H0-1	니	ɲì	ɲín	둘 이상
+H0-1	배	bɛ	bɛ̀n	둘 이상
+H0-1	배	bɛ	bɛ́	성조
+H0-1	배	bɛ	bɛ́ɛ	둘 이상
+H0-1	배	bɛ̀n	bɛ́	둘 이상
+H0-1	배	bɛ̀n	bɛ́ɛ	둘 이상
+H0-1	배	bɛ́	bɛ́ɛ	길이
+H0-1	까	ka	kà	성조
+H0-1	까	ka	kàn	둘 이상
+H0-1	까	ka	ká	성조
+H0-1	까	ka	kán	둘 이상
+H0-1	까	kà	kàn	비음
+H0-1	까	kà	ká	성조
+H0-1	까	kà	kán	둘 이상
+H0-1	까	kàn	ká	둘 이상
+H0-1	까	kàn	kán	성조
+H0-1	까	ká	kán	비음
+H0-1	나	na	nà	성조
+H0-1	나	na	ná	성조
+H0-1	나	nà	ná	성조
+H0-1	때	tɛ	tɛ́	성조
+H0-1	예	ye	yèn	둘 이상
+H0-1	예	ye	yé	성조
+H0-1	예	yèn	yé	둘 이상
+H0-1	마	ma	mà	성조
+H0-1	마	ma	màa	둘 이상
+H0-1	마	ma	má	성조
+H0-1	마	ma	mán	둘 이상
+H0-1	마	mà	màa	길이
+H0-1	마	mà	má	성조
+H0-1	마	mà	mán	둘 이상
+H0-1	마	màa	má	둘 이상
+H0-1	마	màa	mán	둘 이상
+H0-1	마	má	mán	비음
+H0-1	아	à	á	성조
+H0-1	아	à	án	둘 이상
+H0-1	아	à	áà	둘 이상
+H0-1	아	á	án	비음
+H0-1	아	á	áà	길이
+H0-1	아	án	áà	둘 이상
+H0-1	도	dò	dòn	비음
+H0-1	도	dò	dón	둘 이상
+H0-1	도	dò	dɔ̀n	둘 이상
+H0-1	도	dò	dɔ́	둘 이상
+H0-1	도	dò	dɔ́n	둘 이상
+H0-1	도	dòn	dón	성조
+H0-1	도	dòn	dɔ̀n	모음 음질
+H0-1	도	dòn	dɔ́	둘 이상
+H0-1	도	dòn	dɔ́n	둘 이상
+H0-1	도	dón	dɔ̀n	둘 이상
+H0-1	도	dón	dɔ́	둘 이상
+H0-1	도	dón	dɔ́n	모음 음질
+H0-1	도	dɔ̀n	dɔ́	둘 이상
+H0-1	도	dɔ̀n	dɔ́n	성조
+H0-1	도	dɔ́	dɔ́n	비음
+H0-1	또	tò	tó	성조
+H0-1	또	tò	tɔ̀	모음 음질
+H0-1	또	tó	tɔ̀	둘 이상
+H0-1	라	lá	rá	자음
+H0-1	꼬노	kɔ̀nɔ	kɔ́nɔ	성조
+H0-1	꼬	kò	kó	성조
+H0-1	꼬	kò	kɔ̀	모음 음질
+H0-1	꼬	kò	kɔ́	둘 이상
+H0-1	꼬	kó	kɔ̀	둘 이상
+H0-1	꼬	kó	kɔ́	모음 음질
+H0-1	꼬	kɔ̀	kɔ́	성조
+H0-1	따	tà	tá	성조
+H0-1	따	tà	táa	둘 이상
+H0-1	따	tà	tán	둘 이상
+H0-1	따	tá	táa	길이
+H0-1	따	tá	tán	비음
+H0-1	따	táa	tán	둘 이상
+H0-1	비	bì	bìn	비음
+H0-1	비	bì	bín	둘 이상
+H0-1	비	bìn	bín	성조
+H0-1	소고마	sɔ̀gɔma	sɔ̀gɔmà	성조
+H0-1	포	fò	fó	성조
+H0-1	포	fò	fɔ́	둘 이상
+H0-1	포	fó	fɔ́	모음 음질
+H0-1	두	dùn	dú	둘 이상
+H0-1	두	dùn	dún	성조
+H0-1	두	dú	dún	비음
+H0-1	바	bà	bàa	길이
+H0-1	바	bà	bá	성조
+H0-1	바	bà	bán	둘 이상
+H0-1	바	bàa	bá	둘 이상
+H0-1	바	bàa	bán	둘 이상
+H0-1	바	bá	bán	비음
+H0-1	에	é	ée	길이
+H0-1	에	é	ê	성조
+H0-1	에	ée	ê	둘 이상
+H0-1	무	mun	mùn	성조
+H0-1	네	né	nê	성조
+H0-1	꼬로	kɔ̀rɔ	kɔ́rɔ	성조
+H0-1	시	sì	sí	성조
+H0-1	시	sì	sín	둘 이상
+H0-1	시	sí	sín	비음
+H0-1	오	ò	ó	성조
+H0-1	오	ò	ô	성조
+H0-1	오	ò	ɔn	둘 이상
+H0-1	오	ó	ô	성조
+H0-1	오	ó	ɔn	둘 이상
+H0-1	오	ô	ɔn	둘 이상
+H0-1	이	ìn	í	둘 이상
+H0-1	보	bò	bòn	비음
+H0-1	보	bò	bɔ̀	모음 음질
+H0-1	보	bò	bɔ̀n	둘 이상
+H0-1	보	bò	bɔ́	둘 이상
+H0-1	보	bòn	bɔ̀	둘 이상
+H0-1	보	bòn	bɔ̀n	모음 음질
+H0-1	보	bòn	bɔ́	둘 이상
+H0-1	보	bɔ̀	bɔ̀n	비음
+H0-1	보	bɔ̀	bɔ́	성조
+H0-1	보	bɔ̀n	bɔ́	둘 이상
+H0-1	사	sà	sàn	비음
+H0-1	사	sà	sá	성조
+H0-1	사	sà	sán	둘 이상
+H0-1	사	sàn	sá	둘 이상
+H0-1	사	sàn	sán	성조
+H0-1	사	sá	sán	비음
+H0-1	때매	tɛ̀mɛ	tɛ̀mɛn	비음
+H0-1	파	fà	fàn	비음
+H0-1	파	fà	fá	성조
+H0-1	파	fà	fán	둘 이상
+H0-1	파	fàn	fá	둘 이상
+H0-1	파	fàn	fán	성조
+H0-1	파	fá	fán	비음
+H0-1	꾸나	kùnna	kùnná	성조
+H0-1	시사	sísan	sísàn	성조
+H0-1	할리	háli	hálì	성조
+H0-1	꾸	kùn	kú	둘 이상
+H0-1	뚜누	túnu	túnun	비음
+H0-1	꾸누	kùnun	kúnun	성조
+H0-1	미	mìn	mín	성조
+H0-1	미	mìn	mîn	성조
+H0-1	미	mín	mîn	성조
+H0-1	얠래	yɛ̀lɛn	yɛ́lɛ	둘 이상
+H0-1	알레	àle	àlê	성조
+H0-1	째	cɛ̀	cɛ́	성조
+H0-1	찌	cì	cí	성조
+H0-1	깔라	kàla	kála	성조
+H0-1	미내	mìnɛ	mìnɛn	비음
+H0-1	다	dàn	dá	둘 이상
+H0-1	소	sò	só	성조
+H0-1	소	sò	sɔ̀n	둘 이상
+H0-1	소	sò	sɔ́n	둘 이상
+H0-1	소	só	sɔ̀n	둘 이상
+H0-1	소	só	sɔ́n	둘 이상
+H0-1	소	sɔ̀n	sɔ́n	성조
+H0-1	또고	tɔ̀gɔ	tɔ́gɔ	성조
+H0-1	세	sèn	sé	둘 이상
+H0-1	디	dì	dí	성조
+H0-1	와	wà	wáa	둘 이상
+H0-1	패	fɛ̀	fɛ́n	둘 이상
+H0-1	노패	nɔ̀fɛ	nɔ̀fɛ̀	성조
+H0-1	띠	tìn	tí	둘 이상
+H0-1	꾸루	kùru	kùrun	비음
+H0-1	딜라	díla	dílan	비음
+H0-1	도니	dòni	dɔ́ɔnin	둘 이상
+H0-1	월로	wòlo	wólo	성조
+H0-1	뇨고	ɲɔ̀gɔn	ɲɔ́gɔn	성조
+H0-1	오호	ɔ̀nhɔn	ɔ̀nhɔ́n	성조
+H0-1	로	lɔ́	rɔ́	자음
+H0-1	도고니니요로	dɔ́gɔɲiniyɔrɔ	dɔ́gɔɲíniyɔ́rɔ	성조
+H0-1	워	wòo	wó	둘 이상
+H0-1	재	jɛ̀	jɛ́	성조
+H0-1	포이	fóyi	fóyì	성조
+H0-1	빠	pá	pán	비음
+H0-1	내개	nɛ̀gɛ	nɛ́gɛn	둘 이상
+H0-1	도고	dògo	dɔ́gɔ	둘 이상
+H0-1	조	jɔ̀	jɔ̀n	비음
+H0-1	조	jɔ̀	jɔ́n	둘 이상
+H0-1	조	jɔ̀n	jɔ́n	성조
+H0-1	얘래	yɛ̀rɛ	yɛ̀rɛ̂	성조
+H0-1	뚜구	tùgu	túgu	성조
+H0-1	뚜구	tùgu	túgun	둘 이상
+H0-1	뚜구	túgu	túgun	비음
+H0-1	올루	òlú	òlû	성조
+H0-1	푸라	fúra	fúran	비음
+H0-1	꼴로	kòlon	kólo	둘 이상
+H0-1	꼴로	kòlon	kólon	성조
+H0-1	꼴로	kòlon	kɔ̀lɔn	모음 음질
+H0-1	꼴로	kólo	kólon	비음
+H0-1	꼴로	kólo	kɔ̀lɔn	둘 이상
+H0-1	꼴로	kólon	kɔ̀lɔn	둘 이상
+H0-1	바라	bàra	bára	성조
+H0-1	섀	syɛ̀	syɛ́n	둘 이상
+H0-1	세기	sègi	sègin	비음
+H0-1	세기	sègi	ségin	둘 이상
+H0-1	세기	sègin	ségin	성조
+H0-1	꼬고	kógo	kɔ̀gɔ	둘 이상
+H0-1	따마	tàma	táama	둘 이상
+H0-1	새개	sɛ̀gɛn	sɛ́gɛ	둘 이상
+H0-1	냬포	ɲɛ́fò	ɲɛ́fɔ	둘 이상
+H0-1	델리	dèli	déli	성조
+H0-1	예니노	yènninɔ	yènnìnnɔ́	둘 이상
+H0-1	리모고바라파	lìmɔgɔbarafa	límɔgɔbarafa	성조
+H1-1	니	ni	ní	성조
+H1-1	니	ni	ɲì	둘 이상
+H1-1	니	ní	ɲì	둘 이상
+H1-1	배	bɛ	bɛ́	성조
+H1-1	까	ka	kà	성조
+H1-1	까	ka	ká	성조
+H1-1	까	kà	ká	성조
+H1-1	나	na	nà	성조
+H1-1	나	na	ná	성조
+H1-1	나	nà	ná	성조
+H1-1	때	tɛ	tɛ́	성조
+H1-1	예	ye	yé	성조
+H1-1	마	ma	mà	성조
+H1-1	마	ma	má	성조
+H1-1	마	mà	má	성조
+H1-1	아	à	á	성조
+H1-1	닝	nìn	ɲín	둘 이상
+H1-1	도	dò	dɔ́	둘 이상
+H1-1	또	tò	tó	성조
+H1-1	또	tò	tɔ̀	모음 음질
+H1-1	또	tó	tɔ̀	둘 이상
+H1-1	라	lá	rá	자음
+H1-1	꼬노	kɔ̀nɔ	kɔ́nɔ	성조
+H1-1	꼬	kò	kó	성조
+H1-1	꼬	kò	kɔ̀	모음 음질
+H1-1	꼬	kò	kɔ́	둘 이상
+H1-1	꼬	kó	kɔ̀	둘 이상
+H1-1	꼬	kó	kɔ́	모음 음질
+H1-1	꼬	kɔ̀	kɔ́	성조
+H1-1	빙	bìn	bín	성조
+H1-1	소고마	sɔ̀gɔma	sɔ̀gɔmà	성조
+H1-1	포	fò	fó	성조
+H1-1	포	fò	fɔ́	둘 이상
+H1-1	포	fó	fɔ́	모음 음질
+H1-1	둥	dùn	dún	성조
+H1-1	에	é	ê	성조
+H1-1	뭉	mun	mùn	성조
+H1-1	네	né	nê	성조
+H1-1	바	bà	bá	성조
+H1-1	꼬로	kɔ̀rɔ	kɔ́rɔ	성조
+H1-1	시	sì	sí	성조
+H1-1	오	ò	ó	성조
+H1-1	오	ò	ô	성조
+H1-1	오	ó	ô	성조
+H1-1	봉	bòn	bɔ̀n	모음 음질
+H1-1	사	sà	sá	성조
+H1-1	깡	kàn	kán	성조
+H1-1	파	fà	fá	성조
+H1-1	따	tà	tá	성조
+H1-1	보	bò	bɔ̀	모음 음질
+H1-1	보	bò	bɔ́	둘 이상
+H1-1	보	bɔ̀	bɔ́	성조
+H1-1	꿍나	kùnna	kùnná	성조
+H1-1	시상	sísan	sísàn	성조
+H1-1	할리	háli	hálì	성조
+H1-1	꾸눙	kùnun	kúnun	성조
+H1-1	밍	mìn	mín	성조
+H1-1	밍	mìn	mîn	성조
+H1-1	밍	mín	mîn	성조
+H1-1	알레	àle	àlê	성조
+H1-1	째	cɛ̀	cɛ́	성조
+H1-1	찌	cì	cí	성조
+H1-1	깔라	kàla	kála	성조
+H1-1	송	sɔ̀n	sɔ́n	성조
+H1-1	또고	tɔ̀gɔ	tɔ́gɔ	성조
+H1-1	디	dì	dí	성조
+H1-1	동	dòn	dón	성조
+H1-1	동	dòn	dɔ̀n	모음 음질
+H1-1	동	dòn	dɔ́n	둘 이상
+H1-1	동	dón	dɔ̀n	둘 이상
+H1-1	동	dón	dɔ́n	모음 음질
+H1-1	동	dɔ̀n	dɔ́n	성조
+H1-1	소	sò	só	성조
+H1-1	노패	nɔ̀fɛ	nɔ̀fɛ̀	성조
+H1-1	상	sàn	sán	성조
+H1-1	월로	wòlo	wólo	성조
+H1-1	뇨공	ɲɔ̀gɔn	ɲɔ́gɔn	성조
+H1-1	옹홍	ɔ̀nhɔn	ɔ̀nhɔ́n	성조
+H1-1	로	lɔ́	rɔ́	자음
+H1-1	도고니니요로	dɔ́gɔɲiniyɔrɔ	dɔ́gɔɲíniyɔ́rɔ	성조
+H1-1	재	jɛ̀	jɛ́	성조
+H1-1	포이	fóyi	fóyì	성조
+H1-1	도고	dògo	dɔ́gɔ	둘 이상
+H1-1	얘래	yɛ̀rɛ	yɛ̀rɛ̂	성조
+H1-1	뚜구	tùgu	túgu	성조
+H1-1	올루	òlú	òlû	성조
+H1-1	종	jɔ̀n	jɔ́n	성조
+H1-1	꼴롱	kòlon	kólon	성조
+H1-1	꼴롱	kòlon	kɔ̀lɔn	모음 음질
+H1-1	꼴롱	kólon	kɔ̀lɔn	둘 이상
+H1-1	바라	bàra	bára	성조
+H1-1	팡	fàn	fán	성조
+H1-1	꼬고	kógo	kɔ̀gɔ	둘 이상
+H1-1	세깅	sègin	ségin	성조
+H1-1	냬포	ɲɛ́fò	ɲɛ́fɔ	둘 이상
+H1-1	델리	dèli	déli	성조
+H1-1	리모고바라파	lìmɔgɔbarafa	límɔgɔbarafa	성조

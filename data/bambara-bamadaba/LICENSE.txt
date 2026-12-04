@@ -1,0 +1,8 @@
+These files are derived from Bamadaba, the electronic Bambara–French dictionary (Bailleul, Davydov, Erman, Maslinsky,
+Méric, Vydrin 2011–2020), which its website (https://cormand.huma-num.fr/bamadaba.html) releases under
+CC BY-NC-SA 3.0 FR. They are released under the same license: Creative Commons Attribution-NonCommercial-ShareAlike
+3.0 France, https://creativecommons.org/licenses/by-nc-sa/3.0/fr/
+Source file: https://github.com/maslinych/bamadaba (commit 0e950f4, bamadaba.txt).
+
+이 폴더의 파일은 Bamadaba(누리집이 CC BY-NC-SA 3.0 FR 로 내놓는 사전)에서 만든 파생 자료이며 같은 라이선스를 따른다.
+상업적으로 쓸 수 없다. 쓸 때 원자료도 함께 밝혀 주기 바란다.

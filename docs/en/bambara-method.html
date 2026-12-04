@@ -1,0 +1,519 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bambara — method and record — What Hangul writes and what it misses</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/style.css"></head><body class="p-bambara-method"><header><div class="top"><a class="site" href="index.html">What Hangul writes and what it misses</a><span class="lang"><a href="../ko/bambara-method.html">한국어</a><a href="../en/bambara-method.html" class="on">English</a><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a></span></div><nav><a href="index.html">Home</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="table.html">Table</a><a href="record.html">Record</a><a href="limits.html">Limits</a><a href="bambara.html" class="on">Bambara</a><a href="sources.html">Sources</a></nav></header><main><h1>Bambara — method and record</h1><p class="sub">Data, rules and measures; predictions written in advance and how they came out; independent checks</p><ul class="summary">
+<li><strong>This page</strong> sets out the data and rules behind the figures on the <a href="bambara.html">Bambara</a> page, and what was written down before computing.</li>
+<li><strong>What it shows:</strong> of the 13 items written before computing, all 4 checks on the computation tool passed, and of the 9 predictions 7 came true, 1 missed and 1 could not be judged. Another AI model recomputed the results three times; the first round found three errors in the tool, which were fixed (the merge counts and the judgments of the predictions did not change).</li>
+<li><strong>Be careful:</strong> tone was compared as sequences of the dictionary's tone marks, not as the actual tone of each syllable (section 4).</li>
+</ul>
+<nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#data">1. Data</a></li><li><a href="#sample">2. Sample — what was filtered out</a></li><li><a href="#segments">3. From words to sounds</a></li><li><a href="#tone">4. Tone — why sequences of marks</a></li><li><a href="#notation-rules">5. Rules of the four notations</a></li><li><a href="#measures">6. Measures</a></li><li><a href="#predictions">7. Predictions written in advance, and how they came out</a></li><li><a href="#other-values">8. Other values</a></li><li><a href="#record">9. Record and independent checks</a></li><li><a href="#reproducing">10. Reproducing</a></li><li><a href="#sources">11. Sources</a></li></ul></nav><h2 id="data">1. Data<a class="hx" href="#data" aria-label="Link to the section ‘1. Data’">#</a></h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Version</th>
+<th>What was used</th>
+<th>License</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UD_Bambara-CRB</strong> — the Bambara treebank of Universal Dependencies, part of the Corpus Bambara de Référence</td>
+<td>repository <code>UniversalDependencies/UD_Bambara-CRB</code>, commit <code>5e3767b</code>, file <code>bm_crb-ud-test.conllu</code></td>
+<td>Lemma (LEMMA — romanized with tone marks), part of speech (UPOS), spelling in the text (FORM — for the variation measure only). 16 documents</td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td><strong>Bamadaba</strong> — electronic Bambara–French dictionary</td>
+<td>repository <code>maslinych/bamadaba</code>, commit <code>0e950f4</code> (2019-12-06), file <code>bamadaba.txt</code></td>
+<td>Headword lines (<code>\lx</code>), 13,135 lines. No word frequencies, so only values over headwords are given</td>
+<td>CC BY-NC-SA 3.0 FR</td>
+</tr>
+<tr>
+<td><strong>Sejong notation edition 3.2</strong>, rules and mapping table</td>
+<td><code>sejong/data/rules.md</code> and <code>mapping.csv</code> in the repository <code>BowonKwon/Legal-Language-Handbooks</code> (last changed in commit <code>4d712be</code>)</td>
+<td>The letters of the Hangul notations H0 and H1</td>
+<td>CC BY 4.0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The README of the UD treebank gives its genre as "nonfiction news". It asks to be cited as Aplonova, K. &amp; Tyers, F. M. 2018. Towards a dependency treebank for Bambara. <em>Proceedings of the 16th Conference on Treebanks and Linguistic Theories</em>, 138–146 (the reference is copied from the README; the paper itself was not consulted).</li>
+<li>The Bamadaba repository carries no license notice. The dictionary's website (cormand.huma-num.fr/bamadaba.html) states that the dictionary is released under CC BY-NC-SA 3.0 FR, and that statement is relied on here. The citation the website gives: Bailleul, Charles &amp; Davydov, Artem &amp; Erman, Anna &amp; Maslinksy, Kirill &amp; Méric, Jean Jacques &amp; Vydrin, Valentin. <em>Bamadaba : Dictionnaire électronique bambara-français, avec un index français-bambara.</em> 2011–2020. The repository version (December 2019) is one state of the version on the website.</li>
+<li>The licenses of the two sources (BY-SA and BY-NC-SA) are incompatible. The published result files therefore never mix the two samples, and are kept apart in the repository under <code>data/bambara-ud/</code> (CC BY-SA 4.0) and <code>data/bambara-bamadaba/</code> (CC BY-NC-SA 3.0 FR). The tables on the two pages give summary figures for the two samples side by side. The prediction file the tool writes for each layer when run (<code>predictions.json</code>) is not included in the repository; the segmental one holds values from both samples. The source data themselves are not redistributed; where to get them and their SHA-256 hashes are in <code>data/SOURCES.md</code>.</li>
+</ul>
+<h2 id="sample">2. Sample — what was filtered out<a class="hx" href="#sample" aria-label="Link to the section ‘2. Sample — what was filtered out’">#</a></h2>
+<p>The UD corpus was filtered token by token and the dictionary headword line by headword line, in the order below. A lemma is the string after NFC normalization, lower-casing, and removing the morpheme boundary <code>.</code> and the hyphen <code>-</code>. Identical strings that differ only in part of speech count as one lemma. From UD only word lines with an integer ID are used. Steps 1 to 3 below apply to the original lemma, and the later steps to the normalized string. Where the same mark was written twice on one vowel, it was reduced to one and the lemma recorded (<code>dedup-marks.tsv</code>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>UD corpus (tokens)</th>
+<th>Dictionary (headword lines)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Start</td>
+<td>13,823</td>
+<td>13,135</td>
+</tr>
+<tr>
+<td>Punctuation, no lemma</td>
+<td>−2,303</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Headwords with a space</td>
+<td>—</td>
+<td>−5</td>
+</tr>
+<tr>
+<td>Affixes beginning or ending with a hyphen</td>
+<td>—</td>
+<td>−1</td>
+</tr>
+<tr>
+<td>Proper nouns, capitals</td>
+<td>−313</td>
+<td>−16</td>
+</tr>
+<tr>
+<td>Letters outside the table</td>
+<td>−7</td>
+<td>−6</td>
+</tr>
+<tr>
+<td>Three or more identical vowels</td>
+<td>−2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Two different tone marks on one vowel</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>No tone mark at all (not a function word)</td>
+<td>−863</td>
+<td>−159</td>
+</tr>
+<tr>
+<td>Lines with the same string counted once</td>
+<td>—</td>
+<td>−1,805</td>
+</tr>
+<tr>
+<td>Words the Hangul notations cannot write (render errors)</td>
+<td>−77</td>
+<td>−124</td>
+</tr>
+<tr>
+<td><strong>Sample</strong></td>
+<td><strong>10,258</strong> (628 types)</td>
+<td><strong>11,019</strong> types</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Lemmas with no tone mark at all</strong> (none anywhere in the lemma; whether marks sit in valid places is checked separately when syllables are divided). If the word is a function word (UPOS ADP, AUX, PART, CCONJ, SCONJ, DET or PRON), it is kept as "toneless (∅)"; otherwise it was removed (UD: 230 lemmas, 863 tokens). The basis is the convention in Donaldson (2017: xv): when a Manding word in Latin script has no diacritics, the lexeme has no underlying tone or its tone is unclear. In the dictionary, function words cannot be told apart by frequency and part of speech, so all unmarked headwords were removed.</li>
+<li><strong>Words the Hangul notations cannot write.</strong> For combinations without a precedent in edition 3.2, no new rule was made; they were counted as "render errors" and removed from the comparison for every notation. In UD these are 14 lemmas and 77 tokens, of which 9 lemmas and 71 tokens end in w (forms with the plural <code>-w</code>, and the pronoun <code>áw</code>). In the dictionary they are 124 headwords (consonant clusters or consonants without a vowel 77, wɔ 42, m after a vowel 4, other 1).</li>
+<li>The remaining sample is <strong>628 lemmas and 10,258 tokens</strong> in UD and <strong>11,019 headwords</strong> in the dictionary.</li>
+</ul>
+<h2 id="segments">3. From words to sounds<a class="hx" href="#segments" aria-label="Link to the section ‘3. From words to sounds’">#</a></h2>
+<p>The comparison rests on turning the spelling of each lemma into phonemes and syllables (the segmental representation).</p>
+<ul>
+<li>Letters to phonemes: consonant letters are mostly the same phoneme; c is /tʃ/, j is /dʒ/, y is /j/ (PHOIBLE's Bambara inventories 238 and 664), and r is /ɾ/ (Donaldson 2017: xiv). There are seven vowels, a e ɛ i o ɔ u.</li>
+<li>Two identical vowel letters in a row are one long vowel, even if their marks differ (Donaldson 2017: xv — length is written by doubling the vowel). Two different vowels in a row are two syllables.</li>
+<li>An n after a vowel that is not followed by a vowel (y and w do not count as vowels here) marks that vowel as nasal (same page — nasality is written with a word-final n: <code>bón</code> /bõ/).</li>
+<li>A word-initial n before a consonant, or a lemma consisting of n alone, is a syllabic nasal (same work, xiv and xvi).</li>
+<li>An onset is one consonant, or a consonant plus y or w. Other consonant clusters were removed as render errors. An m after a vowel that is not followed by a vowel was removed as a render error before any onset reading (which is why m + y after a vowel drops out — next-version candidate 3 on the results page).</li>
+<li>So a syllable is written as (onset, vowel quality, length, nasality) with the tone of each mora, and a syllabic nasal is a syllable of its own.</li>
+</ul>
+<h2 id="tone">4. Tone — why sequences of marks<a class="hx" href="#tone" aria-label="Link to the section ‘4. Tone — why sequences of marks’">#</a></h2>
+<p><strong>The notation convention.</strong> The lemmas of the UD corpus follow the tone notation convention of the Corpus Bambara de Référence. According to its page "Notation tonale dans un texte normalisé bambara", the acute (á) marks a high tone and the grave (à) a low tone. The caron (ǎ) is a rare mark used only in some minor tone classes, for a rising tone before a high tone. The circumflex (â) marks a word-final high tone combined with a following floating low tone, and only in words where that floating low tone is part of the lexical tone. In words of the major tone classes, <strong>only the tone of the first syllable</strong> is marked, whatever the length of the word (rule 1). For the minor tone classes, which make up less than 10% of lexemes, further marks are written in the places the page's table sets out for each class (rule 4).</p>
+<p><strong>What changed from the first plan.</strong> The first plan was to fill unmarked syllables with the convention in Donaldson (2017: xv): "an unmarked vowel carries the same tone as the last marked vowel before it." That is the convention used for transcription in Donaldson's own dissertation, and it does not fit the convention above. Examples from the tone-class table on the same page:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Dictionary form</th>
+<th>Full notation given on the same page</th>
+<th>Filling from the preceding mark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bámànan</code> ("Bambara")</td>
+<td><code>bámànán</code> — high, low, high</td>
+<td>high, low, <strong>low</strong></td>
+</tr>
+<tr>
+<td><code>wánjàlaka</code> ("giraffe")</td>
+<td><code>wánjàlàká</code> — high, low, low, high</td>
+<td>high, low, low, <strong>low</strong></td>
+</tr>
+<tr>
+<td><code>làalà</code> ("probably")</td>
+<td><code>làálà</code> — rising, low</td>
+<td><strong>low</strong>, low</td>
+</tr>
+</tbody>
+</table></div>
+<p>The actual tone of an unmarked syllable depends on the tone class and the structure of the word (compounding, prefixation, reduplication), and these data did not allow a rule to recover it syllable by syllable from the spelling of the lemma. Tone was therefore compared as <strong>sequences of marks</strong>. The mark on each mora is kept as one of five values — high, low, circumflex, caron, unmarked — and, assuming that the same dictionary tone is always written with the same sequence of marks, two lemmas are treated as differing in tone when their sequences differ. A toneless function word (∅) is a sequence in which every mora is unmarked. When an n marking a nasal vowel carries a tone mark (only in the dictionary sample), that mark is added to the syllable's sequence as an extra slot. This comparison does not reconstruct the actual tones of syllables. The assumption does not always hold: rule 5 on the same page says that some compounds may be written either with the tones of their components kept or with compacted tones (<code>táakàsègin</code>, <code>táakasegin</code>). Such a word can be split into two lemmas and counted as a merge; this comparison does not detect that.</p>
+<p><strong>The dots of the Hangul notations — transferring the marks.</strong> In edition 3.2, tone dots write the actual tone value of a syllable (one dot, two dots, no dot). For Bambara the actual tones were not available, so only the marks that are there were transferred to dots: acute and circumflex give one dot, caron gives two dots, grave and unmarked give no dot. For a long vowel the values of both morae are spread over its one nucleus syllable: one dot if the first value is high, two dots if the first value is not high but a high is present, no dot otherwise. If the first mora of a long vowel is marked and the second is unmarked, the second continues the end of the first mora's value within the same syllable (low after a circumflex, high after a caron). A mark on the n of a nasal vowel is not used for the dots.</p>
+<p><strong>The transferred dots are not the actual tones.</strong> A syllable that is actually high gets no dot if the dictionary does not mark it. <code>làalà</code> belongs to a minor class whose full notation in the tone-class table, <code>làálà</code> (see the table above), has low to high on the first long vowel, but in the dictionary lemma the first long vowel has a low-tone mark on its first mora only and an unmarked second mora, so under the rule above H0 writes it 「랄라」 (no dot). Following the actual tone, it would take two dots. The loss of tone in the Hangul notations thus mixes the limits of a three-valued dot system with the effect of transferring unmarked places as no dot.</p>
+<p><strong>The tone of a syllabic nasal</strong> is not written in the Hangul notations. As in edition 3.2, a syllabic nasal is written as a small 「<small>ㄴ</small>」; it is not a nucleus and takes no dot. That is why <code>nkò</code> and <code>ńko</code> in the dictionary sample both become 「<small>ㄴ</small>꼬」 in H0 and H1.</p>
+<p>Tone changes within the sentence and floating low tones are not part of the lemma and were not measured.</p>
+<h2 id="notation-rules">5. Rules of the four notations<a class="hx" href="#notation-rules" aria-label="Link to the section ‘5. Rules of the four notations’">#</a></h2>
+<p><strong>Official romanization (R0).</strong> The lemma with only its four tone marks (grave, acute, circumflex, caron) removed. Length (doubled letters), nasal vowels (vowel + n) and ɛ, ɔ, ɲ, ŋ are kept. The basis is the Malian presidential decree of 1982 (Décret n° 159 PG-RM), article 4 (length is written by doubling the letter), article 5 (nasal vowel = vowel + n) and article 6 (the notation of tone is to be set for each language by ministerial order), consulted not in the official gazette but in the reprint on Université Laval's website "L'aménagement linguistique dans le monde". The ministerial order for Bambara was not found. That tone is not written rests on this reprint and on the fact that the spellings in actual texts (FORM) carry almost no tone marks.</p>
+<p><strong>N'Ko (N) — feature level.</strong> Only which contrasts N'Ko writes with different forms was fixed. Consonants and the seven vowels each have their own letter; nasality is written with a dot below (kánnadiyalan), the syllabic nasal with its own letter, and tone and length with diacritics above (kánmasere) (Donaldson 2017: xiii–xvi, 152). In the tone layer, the dictionary's sequence of tone marks was put into N'Ko's feature sequence as it is. This models N'Ko as writing every such difference; the marks were not matched one by one against N'Ko characters. The Bambara g, ŋ and z are written as combined forms — a base letter of N'Ko with U+07ED above it (Unicode 18.0 Core Specification, section 19.4, table 19-3) — and were counted as forms distinct from their base letters. Since N'Ko writes actual tones, it has no defined value for "toneless (∅)", and pairs involving ∅ were removed from the N'Ko comparison only. Actual N'Ko strings (code points) and the vowel-omission rule (gbàralí) depend on the actual tone of each syllable, and were not produced in this version.</p>
+<p><strong>Hangul H0.</strong> The mapping table and rules of edition 3.2, with no new devices. Edition 3.2 has no section for Bambara, so only combinations already present in the sections for other languages were used. dʒ, which is not in the mapping table, was written with the nearest letter ㅈ (below), and the dots are the transfer of marks in section 4.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Sound</th>
+<th>Hangul</th>
+<th>Sound</th>
+<th>Hangul</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p · t · k</td>
+<td>ㅃ · ㄸ · ㄲ</td>
+<td>b · d · g</td>
+<td>ㅂ · ㄷ · ㄱ</td>
+</tr>
+<tr>
+<td>c (tʃ) · j (dʒ)</td>
+<td>ㅉ · ㅈ</td>
+<td>f · s · z · h</td>
+<td>ᅗ · ㅅ · ᅀ · ㅎ</td>
+</tr>
+<tr>
+<td>m · n · ŋ</td>
+<td>ㅁ · ㄴ · ᅌ</td>
+<td>ɲ</td>
+<td>ㄴ + the y-vowel of the following vowel</td>
+</tr>
+<tr>
+<td>r</td>
+<td>ㄹ</td>
+<td>l</td>
+<td>ㄹ word-initially; ㄹ.ㄹ between vowels (final ㄹ on the preceding syllable)</td>
+</tr>
+<tr>
+<td>a · e · ɛ · i</td>
+<td>ㅏ · ㅔ · ㅐ · ㅣ</td>
+<td>o · ɔ · u</td>
+<td>ㅗ · ㆍ · ㅜ</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A vowel after y or ɲ is written with the y-vowels (ㅑ, ㅖ, ㅒ, ㅛ, ㅠ). The y-vowel of ɔ, ᆝ, is borrowed from the Vietnamese rows of edition 3.2. As in edition 3.2, yi and i, and ɲi and ni, take the same form.</li>
+<li>A vowel after w is written ㅘ, ㅞ, ㅙ, ㅟ, ㅝ. wɔ has no precedent in edition 3.2 and was counted as a render error.</li>
+<li>dʒ is not among the common rows of the edition 3.2 mapping table and was written ㅈ.</li>
+<li>Length and nasality are not written; edition 3.2 has no device for them.</li>
+</ul>
+<p><strong>Hangul H1.</strong> H0 with only two devices added and not a single other letter changed, so that the difference between H0 and H1 can be read as the effect of the two devices.</p>
+<ul>
+<li><strong>Length — the same vowel repeated small.</strong> The second half of a long vowel is added as a small syllable of the same vowel (with initial ㅇ): 바<small>아</small>. In edition 3.2 small letters are not counted as syllable blocks. Writing a vowel twice has a precedent in the example 「스따알린」 (Stalin) of the 1948 rules "들온말 적는 법" (cited by Lee Gyeong-suk 2016: 116). The small letters of edition 3.2 are meant for sounds that are not a syllable nucleus, so using one for the second half of a long vowel, which is part of a nucleus, is not a new form but a new use. The vowel of the small syllable is written with its basic value, not the y- or w-vowel (<code>yaa</code> is 야<small>아</small>). For a long nasal vowel the final ㅇ goes on the small syllable. The final ㄹ for an l between vowels goes on the small syllable after a long vowel, and is not added when that final slot is already filled (next-version candidate 2 on the results page).</li>
+<li><strong>Nasal vowels — final ㅇ.</strong> The nucleus syllable of a nasal vowel takes a final ㅇ (<code>bán</code> → 방). This follows the same principle as the IPA–Hangul table of the current Korean rules for loanwords, which writes the French nasal vowel ɑ̃ as 앙 (Gugeo Yeonguso 1986: 142). Not using a final ㄴ, as in the romanization, is a design choice: in Korean a final ㄴ is carried over to the next syllable when a vowel follows (안아 is read [아나]), so a Bambara word in which a vowel follows a nasal vowel could read like a word with an n onset. A final ㅇ does not overlap, since Bambara has no final ŋ and in these layer-2 Hangul notations an initial ŋ is ᅌ. How actual readers read the forms was not measured. Using a final ㄴ instead would not change the values measured on this page (one final would simply be replaced by another).</li>
+</ul>
+<p><strong>Layer 1 (modern Hangul only, auxiliary).</strong> H0-1 and H1-1, written with the layer-1 values of edition 3.2 (ɔ → ㅗ, f → ㅍ, z → ㅈ, ŋ → ㅇ, no dots), were also counted. They appear in the tables only.</p>
+<h2 id="measures">6. Measures<a class="hx" href="#measures" aria-label="Link to the section ‘6. Measures’">#</a></h2>
+<ul>
+<li><strong>Merging.</strong> For each notation, pairs of lemmas whose representations in that layer differ (the segmental representation in the segmental layer; the segmental representation or the tone-mark sequence in the tone layer) but whose strings are the same. The Hangul notations are compared as NFC strings in which small letters are marked off; for N'Ko the sequences of features it writes are compared instead of strings. Both the number of lemmas in merged pairs and the number of their tokens in the texts are counted. Once a lemma takes part in a merge, all its tokens are counted — so a few pairs of short, frequent function words take a large share.</li>
+<li><strong>Cause.</strong> For each merged pair, what the two lemmas differ in: tone, length, nasality, vowel quality, consonant (glides included), structure (a different number of syllables, or a syllabic nasal on one side only), or two or more of these at once. No actual merged pair has "structure" as its cause, and "vowel quality" occurs only in layer 1, which writes ɔ and o alike as ㅗ (end of section 5).</li>
+<li><strong>95% interval.</strong> For token shares, the range of the middle 95% of the values obtained by resampling documents 2,000 times (seed 20261117). Whether a lemma is merged is fixed from the whole sample; only the documents are resampled. With only 16 documents, the intervals are coarse. No intervals are given for the dictionary sample.</li>
+<li><strong>Segmental and tone layers.</strong> The segmental layer compares without tone (two lemmas that differ only in tone have the same representation and do not form a pair). The tone layer compares with the sequences of tone marks as well. The tone layer is not added to the segmental layer: it treats pairs that also differ in tone separately, so a pair merged in the segmental layer can be told apart by the dots in the tone layer.</li>
+<li><strong>Hypothetical words with one feature changed (substitution pairs).</strong> For each word in the sample, hypothetical forms were made by changing the length, the nasality, the vowel quality, or one onset consonant (only in syllables with an onset consonant; onset glides and syllabic nasals are not changed), and each was checked for being kept apart from the original. In the tone layer, forms were also made by changing the mark of one mora (syllabic nasals included) to another of high, low and unmarked (the extra slot on the n of a nasal vowel is not changed). When a hypothetical form cannot be written in Hangul, the pair was removed from the denominator of every notation (the rules say to remove such pairs, but not whether to remove them from every notation together — next-version candidate 4 on the results page). For N'Ko, pairs starting from a toneless (∅) word were also removed from the denominator.</li>
+<li><strong>Recoverable words.</strong> The share of lemmas for which only one representation in the sample yields the same string (judged within the sample only).</li>
+<li><strong>Blocks and syllables.</strong> The share of words for which the number of Hangul syllable blocks (small letters not counted) equals the number of phonological syllables (syllabic nasals included).</li>
+<li><strong>Length.</strong> Characters needed to write one word: letters for the romanization; blocks, jamo and code points for Hangul. Unlike above, small letters count as blocks here, and the dots count only as code points.</li>
+<li><strong>Variation.</strong> The share of lemmas spelled in more than one way in the texts (FORM). Also counted after converting the old convention (writing the open vowels ɛ, ɔ as è, ò and ɲ as ny) to the new one. Old-convention documents are identified from all the spellings in each document (any è or ò), and the values are counted on the spellings of the filtered sample, after NFC normalization and lowercasing and leaving out forms with an apostrophe. Only spellings in old-convention documents are converted, and ny becomes ɲ only before a vowel.</li>
+</ul>
+<h2 id="predictions">7. Predictions written in advance, and how they came out<a class="hx" href="#predictions" aria-label="Link to the section ‘7. Predictions written in advance, and how they came out’">#</a></h2>
+<p>The rules, predictions and tool were fixed, and the SHA-256 hashes of those files and of the source data were recorded, before anything was counted. The segmental and tone layers were fixed separately; the tone layer was fixed after the original text of the tone notation convention had been checked. No pass/fail criterion was set. This is a description of one language, and the predictions were written down so that explanations would not be fitted to the results after seeing them. Missed predictions are not revised.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Prediction written in advance</th>
+<th>Layer</th>
+<th>Value</th>
+<th>Judgment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td>In the official romanization the only cause of merging is tone (including toneless words)</td>
+<td>segmental · tone</td>
+<td>0 pairs from other causes; 71 from tone</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>H1 has no merging caused by length or nasality</td>
+<td>segmental</td>
+<td>length 0, nasality 0</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>H1 has the same share of "blocks = syllables" as H0</td>
+<td>segmental</td>
+<td>H0 620/628 · H1 620/628</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>No format violations in the Hangul strings; NFC leaves them unchanged</td>
+<td>segmental</td>
+<td>0</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>PB1</td>
+<td>Share of merged tokens in the official romanization ≥ 0.40</td>
+<td>tone</td>
+<td>0.571 (0.542–0.598)</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>PB2</td>
+<td>Share of merged tokens in H0 &lt; that of the official romanization</td>
+<td>tone</td>
+<td>3,270 &lt; 5,856 tokens</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>PB3</td>
+<td>H0 has merged pairs that differ in tone only</td>
+<td>tone</td>
+<td>14 pairs</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>PB4</td>
+<td>Share of merged tokens in H1 ≤ half that of H0</td>
+<td>tone</td>
+<td>1,326 / 3,270 = 0.41</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>PB5</td>
+<td>Share of render-error tokens in H0 &lt; 0.02</td>
+<td>segmental</td>
+<td>0.007</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>PB6</td>
+<td>Share of lemmas in H0 with "blocks = syllables" ≥ 0.95</td>
+<td>segmental</td>
+<td>0.987</td>
+<td>hit</td>
+</tr>
+<tr>
+<td>PB7</td>
+<td>Of the tokens whose lemma is spelled in more than one way in the texts, the share that disappears when the old convention is converted to the new ≥ half</td>
+<td>segmental</td>
+<td>0.073</td>
+<td><strong>missed</strong></td>
+</tr>
+<tr>
+<td>PB8</td>
+<td>N'Ko has no merging, and words that cannot be recovered arise only from vowel omission and from the g, ŋ, z assumption</td>
+<td>tone</td>
+<td>—</td>
+<td><strong>cannot be judged</strong></td>
+</tr>
+<tr>
+<td>PB9</td>
+<td>In the dictionary sample, H0 lemmas merged for length or nasality are at least 5 times those in the UD sample</td>
+<td>segmental</td>
+<td>1,416 / 134 = 10.6</td>
+<td>hit</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>C1 to C4 follow from the rules alone, so they are checks on the computation tool rather than predictions.</li>
+<li>PB1 was written after seeing a preliminary value (the token share of spellings in the texts that differ only in tone) taken before the sample was set. PB7 too was written after seeing a preliminary value (the token share of spellings in the texts that differ from "the lemma with its marks removed"), and it missed. That preliminary value mixed old-convention spellings, inflected forms and other spelling variation, and in v1 the share of old-convention spellings turned out small.</li>
+<li>PB3 too was written after seeing examples (the <code>ma</code>/<code>mà</code> type) in the preliminary look; it was all but certain.</li>
+<li>PB8 (where N'Ko's "unrecoverable words" arise) could not be judged, since no N'Ko strings and no vowel-omission rule were produced.</li>
+</ul>
+<h2 id="other-values">8. Other values<a class="hx" href="#other-values" aria-label="Link to the section ‘8. Other values’">#</a></h2>
+<p><strong>Share of one-feature substitution pairs kept apart</strong> (UD sample, tone layer — pairs kept apart / all pairs).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Feature changed</th>
+<th>Official romanization</th>
+<th>N'Ko (feature level)</th>
+<th>Hangul H0</th>
+<th>Hangul H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tone</td>
+<td>0 / 2,859 (0%)</td>
+<td>2,837 / 2,837 (100%)</td>
+<td>1,740 / 2,859 (60.9%)</td>
+<td>1,740 / 2,859 (60.9%)</td>
+</tr>
+<tr>
+<td>Length</td>
+<td>1,393 / 1,393 (100%)</td>
+<td>1,382 / 1,382 (100%)</td>
+<td>0 / 1,393 (0%)</td>
+<td>1,393 / 1,393 (100%)</td>
+</tr>
+<tr>
+<td>Nasality</td>
+<td>1,393 / 1,393 (100%)</td>
+<td>1,382 / 1,382 (100%)</td>
+<td>0 / 1,393 (0%)</td>
+<td>1,393 / 1,393 (100%)</td>
+</tr>
+<tr>
+<td>Vowel quality</td>
+<td>8,334 / 8,334 (100%)</td>
+<td>8,268 / 8,268 (100%)</td>
+<td>8,334 / 8,334 (100%)</td>
+<td>8,334 / 8,334 (100%)</td>
+</tr>
+<tr>
+<td>Consonant</td>
+<td>21,913 / 21,913 (100%)</td>
+<td>21,777 / 21,777 (100%)</td>
+<td>21,844 / 21,913 (99.7%)</td>
+<td>21,843 / 21,913 (99.7%)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>In the two samples, the tone substitutions that the Hangul notations (layer 2) lose fall into four kinds: changes to the mark of a syllabic nasal (which takes no dot); changes to the second mora of a long vowel that leave the dot unchanged; other changes between low and unmarked (no dot for both); and a circumflex on a short vowel changed to an acute (one dot for both). A pair that fits two kinds is put in the earlier one.</li>
+<li>Pairs that differ in one onset only, with g, ŋ or z on at least one side (N'Ko writes these three as a base letter plus a combining mark), number 35 actual and 5,439 hypothetical pairs in UD, and 925 actual and 147,540 hypothetical pairs in the dictionary (segmental layer). Actual pairs are counted as pairs of distinct segmental representations of non-∅ lemmas (several lemmas with the same representation count once); hypothetical pairs per non-∅ starting word, substituted position and substituted consonant, where the form can be written in Hangul. These are not estimates of the merges that would arise if the three combined forms were folded into their base letters.</li>
+<li><strong>Blocks and syllables.</strong> In both H0 and H1 they match for 620/628 UD lemmas (98.7%) and 9,951/10,258 tokens (97.0%). The words that do not match all contain a syllabic nasal.</li>
+<li><strong>Length</strong> (mean over UD tokens). Official romanization 2.63 letters. H0 1.35 blocks, 2.72 jamo, 1.53 code points (1.98 with the dots). H1 1.36 blocks, 2.91 jamo, 1.57 code points (2.02 with the dots). No length is given for N'Ko, since no N'Ko strings were generated.</li>
+<li><strong>Variation.</strong> Of the 628 lemmas, 62 are spelled in more than one way in the texts (4,057/10,241 tokens — spellings shortened with an elision mark are left out); after converting the old convention to the new, 47 (3,762 tokens). The conversion removes 7.3% of the variant tokens.</li>
+</ul>
+<p><strong>Merging in the dictionary sample by cause</strong> (headwords, tone layer).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th>Official romanization</th>
+<th>Hangul H0</th>
+<th>Hangul H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tone</td>
+<td>1,225 types · 644 pairs</td>
+<td>268 types · 134 pairs</td>
+<td>268 types · 134 pairs</td>
+</tr>
+<tr>
+<td>Length</td>
+<td>—</td>
+<td>228 types · 117 pairs</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Nasality</td>
+<td>—</td>
+<td>600 types · 312 pairs</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Consonant</td>
+<td>—</td>
+<td>4 types · 2 pairs</td>
+<td>4 types · 2 pairs</td>
+</tr>
+<tr>
+<td>Two or more</td>
+<td>—</td>
+<td>217 types · 115 pairs</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>All merged</strong></td>
+<td><strong>1,225</strong> types · 644 pairs</td>
+<td><strong>1,168</strong> types · 680 pairs</td>
+<td><strong>272</strong> types · 136 pairs</td>
+</tr>
+</tbody>
+</table></div>
+<p>One headword can belong to several pairs with different causes, so the headword counts by cause can add up to more than "All merged" (H0). The pair counts by cause add up to the total.</p>
+<h2 id="record">9. Record and independent checks<a class="hx" href="#record" aria-label="Link to the section ‘9. Record and independent checks’">#</a></h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What was done</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data fixed (14 November 2026; hashes rechecked 17 November)</td>
+<td>The version of the UD corpus was fixed, and preliminary values were taken to see whether the data would serve</td>
+<td>The two preliminary values in section 7</td>
+</tr>
+<tr>
+<td>Segmental layer v1 fixed and computed (3 December)</td>
+<td>Before the original text of the tone notation convention had been checked, only the segmental layer, which involves no tone, was fixed and counted</td>
+<td>Eight predictions judged, five deferred</td>
+</tr>
+<tr>
+<td>Independent recomputation 1</td>
+<td>Another AI model was given only the fixed rules, the source data and the results, and asked to count again</td>
+<td>Merged pairs (with causes) and the judgments of the predictions agreed. The values that differed in the sample, filtering and render errors came from the handling of trailing spaces in dictionary headwords and of <code>ḿm</code>, and from m + y after a vowel, where the rules do not fix the order. The substitution denominators were affected by the sample, by which notations drop a hypothetical word that cannot be written in Hangul, and by the missing removal of ∅ pairs for N'Ko ((a) below). Three errors in the tool were found (below)</td>
+</tr>
+<tr>
+<td>v1.0.1</td>
+<td>With the rules unchanged, only the tool was corrected to follow them, and everything was counted again</td>
+<td>The merge tables and the judgments did not change (the sample, merged-pair and render-error files are byte-identical)</td>
+</tr>
+<tr>
+<td>Independent recomputation 2</td>
+<td>The changed values of the corrected version were counted again</td>
+<td>The changed values agreed. What remained: to state separately the number of ∅ pairs removed for N'Ko (0 actual pairs in both samples; hypothetical pairs 224 in UD and 0 in the dictionary), and that the rules do not fix a unit for counting the pairs that depend on g, ŋ, z (next-version candidate 5)</td>
+</tr>
+<tr>
+<td>Tone layer fixed and computed (3 December)</td>
+<td>After checking the CRB page and the N'Ko section of the Unicode Standard, the comparison by mark sequences and the transfer of marks to dots were fixed and counted</td>
+<td>The five deferred predictions and the tone part of C1 were judged (five came true; PB8 could not be judged)</td>
+</tr>
+<tr>
+<td>Independent recomputation 3</td>
+<td>The tone layer was counted again in the same way</td>
+<td>The merges and judgments for the UD sample agreed, and the Hangul strings agreed for the whole common sample (628 UD lemmas and 11,019 dictionary headwords). The interval ends differed by at most 0.00162 (as a proportion), because the resampling was implemented differently. The differences in the sample and the substitution tables had two sources: the checker reading four dictionary words with m + y after a vowel as onsets, and whether a hypothetical word that cannot be written in Hangul is dropped from the denominator of every notation. With both aligned, the substitution tables, the counts of recoverable lemmas and the published mean lengths agreed, and this comparison found no error in the tool. The difference in the interval ends and the actual N'Ko character counts (left undecided) remained. The limit shown by <code>làalà</code> and the assumption behind comparing mark sequences were pointed out (section 4)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The three errors in the tool (recomputation 1).</strong> (a) In N'Ko's hypothetical pairs, pairs of toneless (∅) words were not removed, although the rules said to remove them. (b) The document groups that separate old-convention texts were set from the tokens left after filtering, whereas the rules set them from all the spellings in each document. (c) The pairs that depend on N'Ko's g, ŋ, z were not counted separately. The v1 results were kept as a record, and the corrected version is v1.0.1. The values that changed are the document groups (now old convention 13, new convention 3) and the variation counts within each group, N'Ko's hypothetical pairs (fewer by the 224 pairs involving toneless words), and the four new g, ŋ, z counts (actual and hypothetical pairs in the two sources). The overall variation values given on this page did not change.</p>
+<p><strong>What these checks did not establish.</strong> The checker confirmed that the computation follows the stated rules. Whether the rules themselves are right for Bambara phonology (syllabification, the assumption behind the mark sequences), and whether they match actual usage of N'Ko and the romanization, was not checked.</p>
+<h2 id="reproducing">10. Reproducing<a class="hx" href="#reproducing" aria-label="Link to the section ‘10. Reproducing’">#</a></h2>
+<p>After obtaining the source data at the versions in <code>data/SOURCES.md</code>:</p>
+<p><code>python code/hangul_bambara.py run --ud bm_crb-ud-test.conllu --bamadaba bamadaba.txt --mapping mapping.csv --out OUT_SEG --layer seg
+python code/hangul_bambara.py run --ud bm_crb-ud-test.conllu --bamadaba bamadaba.txt --mapping mapping.csv --out OUT_TONE --layer tone</code></p>
+<p><code>--layer seg</code> is the segmental layer (v1.0.1), <code>--layer tone</code> the tone layer. Standard library only. The TSV files written are byte-identical to those in the repository's <code>data/bambara-ud/</code> and <code>data/bambara-bamadaba/</code>. <code>metrics.json</code> has the same values; only its <code>inputs</code> field differs. That field records the input paths as given and the hash of the tool file as run; the repository copies keep file names only, and the tool hash is that of the tool that produced them. The published tool has a tidied header, comments and a few explanatory notes in the prediction file, so its hash differs (<code>data/SOURCES.md</code>). On Windows, <code>metrics.json</code> is written with CRLF line endings. The tool's one-line <code>LICENSE.txt</code> and the <code>predictions.json</code> of each layer are not included in the repository, which keeps a bilingual license notice in each data folder instead.</p>
+<h2 id="sources">11. Sources<a class="hx" href="#sources" aria-label="Link to the section ‘11. Sources’">#</a></h2>
+<ul>
+<li>Aplonova, K. &amp; Tyers, F. M. 2018. Towards a dependency treebank for Bambara. <em>Proceedings of the 16th Conference on Treebanks and Linguistic Theories</em>, 138–146. — As given in the README of UD_Bambara-CRB.</li>
+<li>Bailleul, Charles et al. <em>Bamadaba : Dictionnaire électronique bambara-français, avec un index français-bambara.</em> 2011–2020. <a href="https://cormand.huma-num.fr/bamadaba.html">Website</a>.</li>
+<li>Corpus Bambara de Référence. "Notation tonale dans un texte normalisé bambara" (web page, consulted December 2026).</li>
+<li>Donaldson, Coleman. 2017. <em>Clear Language: Script, Register and the N'ko Movement of Manding-Speaking West Africa.</em> PhD dissertation, University of Pennsylvania. — Notation conventions (xiii–xviii); N'Ko tone and length marks (152).</li>
+<li>The Unicode Consortium. <em>The Unicode Standard, Version 18.0 — Core Specification</em>, chapter 19, section 19.4 "N'Ko" (tables 19-3 and 19-4).</li>
+<li>Décret n° 159 PG-RM du 19 juillet 1982 fixant l'alphabet pour la transcription des langues nationales — as reprinted on Université Laval's website "L'aménagement linguistique dans le monde" (<a href="https://axl.cefan.ulaval.ca/afrique/mali-decret1982.htm">reprint</a>; not the official gazette).</li>
+<li>PHOIBLE — Bambara inventories 238 and 664 (the PHOIBLE version on this site's <a href="sources.html">Sources</a> page).</li>
+<li>Gugeo Yeonguso (국어연구소). 1986. 외래어 표기법 해설 [Commentary on the rules for writing loanwords]. — p. 142, table 1, IPA–Hangul table (ɑ̃ → 앙).</li>
+<li>Lee Gyeong-suk (이경숙). 2016. 문교부의 '외래어 표기법' 변천 과정과 수용 양상 [The Ministry of Education's rules for writing loanwords: their changes and reception]. <em>정신문화연구</em> 39(1).</li>
+<li>Sejong notation, edition 3.2 — <a href="https://bowonkwon.github.io/Legal-Language-Handbooks/sejong/">website</a>.</li>
+</ul><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></main><footer>What Hangul writes and what it misses · Bambara v1 · site version 1.1.0 · Built 2026-12-03 · <a href="https://github.com/BowonKwon/Hangul-Notation-Conditions">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a><br>Source data: UD_Bambara-CRB (CC BY-SA 4.0), Bamadaba (CC BY-NC-SA 3.0 FR), Sejong notation edition 3.2 mapping table (CC BY 4.0). Text CC BY-NC 4.0; result files follow the licenses of their source data; tool MIT.</footer><script src="../assets/nav.js"></script></body></html>

@@ -1,0 +1,8 @@
+These files are derived from UD_Bambara-CRB (Universal Dependencies), which is licensed under CC BY-SA 4.0.
+They are released under the same license: Creative Commons Attribution-ShareAlike 4.0 International,
+https://creativecommons.org/licenses/by-sa/4.0/
+Source: https://github.com/UniversalDependencies/UD_Bambara-CRB (commit 5e3767b, bm_crb-ud-test.conllu).
+Please also cite the treebank as its README asks (Aplonova & Tyers 2018).
+
+이 폴더의 파일은 UD_Bambara-CRB(CC BY-SA 4.0)에서 만든 파생 자료이며 같은 라이선스(CC BY-SA 4.0)를 따른다.
+쓸 때 원자료도 함께 밝혀 주기 바란다.

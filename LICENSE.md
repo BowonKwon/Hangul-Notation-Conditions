@@ -23,3 +23,15 @@ MIT — see `code/LICENSE`.
 
 Works and source data cited on the site belong to their authors and are cited, not licensed here.
 인용한 문헌과 원자료는 각 저작자의 것이며 이 라이선스의 대상이 아니다.
+
+## Bambara result files · 밤바라어 결과 파일 (`data/bambara-ud/`, `data/bambara-bamadaba/`)
+
+These folders are not under CC BY 4.0. Each carries its own `LICENSE.txt`:
+이 두 폴더는 CC BY 4.0 이 아니다. 폴더마다 `LICENSE.txt` 가 있다.
+
+- `data/bambara-ud/` — CC BY-SA 4.0 (derived from UD_Bambara-CRB) · UD_Bambara-CRB 에서 만든 파생 자료
+- `data/bambara-bamadaba/` — CC BY-NC-SA 3.0 FR (derived from Bamadaba) · Bamadaba 에서 만든 파생 자료, 비상업
+
+The two licenses are incompatible; do not combine the two folders into one dataset. The column guide
+`data/bambara-columns.md` is under CC BY 4.0, and `code/hangul_bambara.py` under MIT.
+두 라이선스는 서로 맞지 않으니 한 자료로 합치지 않는다. 열 설명 `data/bambara-columns.md` 는 CC BY 4.0, `code/hangul_bambara.py` 는 MIT.

@@ -1,0 +1,519 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>밤바라어 — 방법과 경과 — 한글로 적으면 무엇이 남고 무엇이 빠지나</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/style.css"></head><body class="p-bambara-method"><header><div class="top"><a class="site" href="index.html">한글로 적으면 무엇이 남고 무엇이 빠지나</a><span class="lang"><a href="../ko/bambara-method.html" class="on">한국어</a><a href="../en/bambara-method.html">English</a><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a></span></div><nav><a href="index.html">첫 면</a><a href="method.html">방법</a><a href="results.html">결과</a><a href="table.html">표</a><a href="record.html">경과</a><a href="limits.html">한계</a><a href="bambara.html" class="on">밤바라어</a><a href="sources.html">출처</a></nav></header><main><h1>밤바라어 — 방법과 경과</h1><p class="sub">자료 · 규칙 · 지표, 미리 적은 예측과 판정, 독립 검증</p><ul class="summary">
+<li><strong>이 면은</strong> <a href="bambara.html">밤바라어</a> 면의 수가 어떤 자료와 규칙에서 나왔는지, 계산 전에 무엇을 적어 두었는지를 적는다.</li>
+<li><strong>보이는 것:</strong> 계산하기 전에 적어 둔 13개 가운데 계산 도구의 점검 4개는 모두 통과했고, 예측 9개 가운데 7개가 맞고 1개가 빗나갔으며 1개는 판정할 수 없었다. 다른 AI 모델이 세 차례 다시 계산했고, 첫 차례에 도구의 잘못 셋이 나와 고쳤다(합류 수와 예측 판정은 바뀌지 않았다).</li>
+<li><strong>조심할 것:</strong> 성조는 음절마다의 실제 성조가 아니라 사전 성조 부호의 열로 견주었다(4절).</li>
+</ul>
+<nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#data">1. 자료</a></li><li><a href="#sample">2. 표본 — 무엇을 걸렀나</a></li><li><a href="#segments">3. 낱말을 소리로</a></li><li><a href="#tone">4. 성조 — 왜 부호 열로 견주었나</a></li><li><a href="#notation-rules">5. 표기 넷의 규칙</a></li><li><a href="#measures">6. 지표</a></li><li><a href="#predictions">7. 미리 적은 예측과 판정</a></li><li><a href="#other-values">8. 그 밖의 값</a></li><li><a href="#record">9. 경과와 독립 검증</a></li><li><a href="#reproducing">10. 다시 만들기</a></li><li><a href="#sources">11. 출처</a></li></ul></nav><h2 id="data">1. 자료<a class="hx" href="#data" aria-label="‘1. 자료’ 절로 바로 가는 링크">#</a></h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>자료</th>
+<th>판</th>
+<th>쓴 것</th>
+<th>라이선스</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UD_Bambara-CRB</strong> — Universal Dependencies 의 밤바라어 말뭉치. Corpus Bambara de Référence 의 일부다</td>
+<td>저장소 <code>UniversalDependencies/UD_Bambara-CRB</code> 커밋 <code>5e3767b</code>, 파일 <code>bm_crb-ud-test.conllu</code></td>
+<td>표제형(LEMMA — 성조 부호가 붙은 로마자), 품사(UPOS), 글에 쓰인 철자(FORM — 변이 지표에만). 문서 16개</td>
+<td>CC BY-SA 4.0</td>
+</tr>
+<tr>
+<td><strong>Bamadaba</strong> — 밤바라어–프랑스어 전자 사전</td>
+<td>저장소 <code>maslinych/bamadaba</code> 커밋 <code>0e950f4</code>(2019-12-06), 파일 <code>bamadaba.txt</code></td>
+<td>표제어 줄(<code>\lx</code>) 13,135줄. 낱말 빈도가 없어 종 단위 값만 낸다</td>
+<td>CC BY-NC-SA 3.0 FR</td>
+</tr>
+<tr>
+<td><strong>세종 표기 판 3.2</strong> 의 규칙과 대응표</td>
+<td>저장소 <code>BowonKwon/Legal-Language-Handbooks</code> 의 <code>sejong/data/rules.md</code> · <code>mapping.csv</code>(마지막 변경 커밋 <code>4d712be</code>)</td>
+<td>한글안 H0 · H1 의 글자</td>
+<td>CC BY 4.0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>UD 말뭉치의 안내문은 장르를 「nonfiction news」로 적는다. 인용은 안내문이 요청하는 Aplonova, K. &amp; Tyers, F. M. 2018. Towards a dependency treebank for Bambara. <em>Proceedings of the 16th Conference on Treebanks and Linguistic Theories</em>, 138–146 이다(안내문의 서지를 옮겼고 논문은 열어 보지 않았다).</li>
+<li>Bamadaba 저장소에는 라이선스 표시가 없다. 사전 누리집(cormand.huma-num.fr/bamadaba.html)이 사전을 CC BY-NC-SA 3.0 FR 로 내놓는다고 적고 있어 그 문구를 근거로 삼았다. 누리집이 적는 인용: Bailleul, Charles &amp; Davydov, Artem &amp; Erman, Anna &amp; Maslinksy, Kirill &amp; Méric, Jean Jacques &amp; Vydrin, Valentin. <em>Bamadaba : Dictionnaire électronique bambara-français, avec un index français-bambara.</em> 2011–2020. 저장소 판(2019-12)은 누리집 판의 한 시점이다.</li>
+<li>두 자료의 라이선스(BY-SA 와 BY-NC-SA)는 서로 맞지 않는다. 그래서 공개하는 결과 파일은 두 표본을 섞지 않고 저장소의 <code>data/bambara-ud/</code>(CC BY-SA 4.0)와 <code>data/bambara-bamadaba/</code>(CC BY-NC-SA 3.0 FR)에 따로 둔다. 두 면의 표는 두 표본의 요약 수를 나란히 싣는다. 도구가 실행할 때 층마다 함께 쓰는 예측 파일(<code>predictions.json</code>)은 저장소에 싣지 않았다. 분절층의 것은 두 표본의 값을 함께 담는다. 원자료 자체는 싣지 않고 받는 곳과 SHA-256 을 <code>data/SOURCES.md</code> 에 적었다.</li>
+</ul>
+<h2 id="sample">2. 표본 — 무엇을 걸렀나<a class="hx" href="#sample" aria-label="‘2. 표본 — 무엇을 걸렀나’ 절로 바로 가는 링크">#</a></h2>
+<p>UD 말뭉치는 낱말(토큰)마다, 사전은 표제어 줄마다 아래 순서로 걸렀다. 표제형은 NFC · 소문자로 바꾸고 형태소 경계 <code>.</code> 와 줄표 <code>-</code> 를 지운 문자열이다. 품사만 다른 같은 문자열은 한 종으로 본다. UD 는 번호가 정수인 낱말 행만 쓴다. 아래 1 ~ 3 단계는 원래의 표제형에, 그 뒤 단계는 위처럼 바꾼 문자열에 적용했다. 한 모음에 같은 부호가 겹쳐 적힌 것은 하나로 줄이고 그 표제형을 기록해 두었다(<code>dedup-marks.tsv</code>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>UD 말뭉치(토큰)</th>
+<th>사전(표제어 줄)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>출발</td>
+<td>13,823</td>
+<td>13,135</td>
+</tr>
+<tr>
+<td>문장 부호 · 표제형 없음</td>
+<td>−2,303</td>
+<td>—</td>
+</tr>
+<tr>
+<td>띄어 쓴 표제어</td>
+<td>—</td>
+<td>−5</td>
+</tr>
+<tr>
+<td>줄표로 시작하거나 끝나는 접사</td>
+<td>—</td>
+<td>−1</td>
+</tr>
+<tr>
+<td>고유 명사 · 대문자</td>
+<td>−313</td>
+<td>−16</td>
+</tr>
+<tr>
+<td>대응표 밖 글자</td>
+<td>−7</td>
+<td>−6</td>
+</tr>
+<tr>
+<td>같은 모음 셋 이상</td>
+<td>−2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>한 모음에 다른 성조 부호 둘</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>성조 부호가 하나도 없음(기능어가 아닌 것)</td>
+<td>−863</td>
+<td>−159</td>
+</tr>
+<tr>
+<td>같은 문자열의 줄을 한 종으로</td>
+<td>—</td>
+<td>−1,805</td>
+</tr>
+<tr>
+<td>한글안으로 적지 못한 낱말(렌더 오류)</td>
+<td>−77</td>
+<td>−124</td>
+</tr>
+<tr>
+<td><strong>남은 표본</strong></td>
+<td><strong>10,258</strong> (628종)</td>
+<td><strong>11,019</strong>종</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>성조 부호가 하나도 없는 표제형</strong>(표제형 어디에도 성조 부호가 없다. 부호 자리가 맞는지는 음절을 나눌 때 따로 본다). 기능어(품사가 ADP · AUX · PART · CCONJ · SCONJ · DET · PRON)면 「성조 없음(∅)」으로 남기고, 그 밖이면 뺐다(UD 230종 · 863토큰). 근거는 Donaldson(2017: xv)의 「라틴 문자로 적은 만딩어 낱말에 부호가 없으면 그 어휘소에 기저 성조가 없거나 성조가 분명하지 않다」는 관례다. 사전은 빈도와 품사로 기능어를 가를 수 없어 부호 없는 표제어를 모두 뺐다.</li>
+<li><strong>한글안으로 적지 못한 낱말.</strong> 판 3.2 에 선례가 없는 결합은 새 규칙을 만들지 않고 「렌더 오류」로 세어 모든 표기의 비교에서 뺐다. UD 는 14종 · 77토큰이고, 그 가운데 9종 · 71토큰이 낱말 끝 w(복수 <code>-w</code> 가 붙은 꼴과 대명사 <code>áw</code>)다. 사전은 124종(자음 잇달음 · 모음 없는 자음 77, wɔ 42, 모음 뒤 m 4, 그 밖 1)이다.</li>
+<li>남은 표본은 UD <strong>628종 · 10,258토큰</strong>, 사전 <strong>11,019종</strong>이다.</li>
+</ul>
+<h2 id="segments">3. 낱말을 소리로<a class="hx" href="#segments" aria-label="‘3. 낱말을 소리로’ 절로 바로 가는 링크">#</a></h2>
+<p>표제형 철자를 음소와 음절로 바꾼 것이 비교의 바탕이다(분절 표상).</p>
+<ul>
+<li>글자 → 음소: 자음 글자는 대개 같은 음소이고, c 는 /tʃ/, j 는 /dʒ/, y 는 /j/(PHOIBLE 의 밤바라어 목록 238 · 664), r 은 /ɾ/(Donaldson 2017: xiv). 모음은 a e ɛ i o ɔ u 일곱이다.</li>
+<li>같은 모음 글자 둘이 잇달면 부호가 달라도 긴 모음 하나다(Donaldson 2017: xv — 길이는 모음을 겹쳐 적는다). 다른 모음 둘이 잇달면 두 음절이다.</li>
+<li>모음 뒤의 n 이 모음 앞이 아니면(y · w 앞도 모음 앞이 아니다) 그 모음의 비음 표시다(같은 쪽 — 낱말 끝 n 으로 비음을 적는다: <code>bón</code> /bõ/).</li>
+<li>낱말 첫 n 이 자음 앞에 오거나 표제형이 n 하나면 성절 비음이다(같은 책 xiv · xvi).</li>
+<li>첫소리는 자음 하나, 또는 자음 + y · w 다. 그 밖의 자음 잇달음은 렌더 오류로 뺐다. 모음 뒤 m 다음에 모음이 오지 않으면 첫소리로 읽기 전에 렌더 오류로 뺐다(그래서 모음 뒤 m + y 가 빠진다 — 결과 면의 다음 판 후보 3).</li>
+<li>그래서 한 음절은 (첫소리, 모음 음질, 길이, 비음)과 모라마다의 성조로 적히고, 성절 비음은 따로 한 음절이다.</li>
+</ul>
+<h2 id="tone">4. 성조 — 왜 부호 열로 견주었나<a class="hx" href="#tone" aria-label="‘4. 성조 — 왜 부호 열로 견주었나’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>표기 관례.</strong> UD 말뭉치의 표제형은 Corpus Bambara de Référence 의 성조 표기 관례를 따른다. 그 누리집의 「Notation tonale dans un texte normalisé bambara」 면에 따르면 예음 부호(á)는 높은 성조, 억음 부호(à)는 낮은 성조를 적는다. 반곡절(ǎ)은 몇몇 소수 성조 부류에서 높은 성조 앞의 오름 성조에만 쓰는 드문 부호다. 곡절(â)은 떠다니는 낮은 성조가 어휘 성조에 속하는 낱말에서만, 낱말 끝 높은 성조와 뒤따르는 그 낮은 성조의 결합을 적는다. 주요 성조 부류의 낱말은 길이와 상관없이 <strong>첫 음절의 성조만</strong> 적는다(규칙 1). 어휘소의 10% 가 안 되는 소수 성조 부류는 그 면의 표가 부류마다 정한 자리에 부호를 더 적는다(규칙 4).</p>
+<p><strong>처음 계획과 달라진 것.</strong> 처음에는 Donaldson(2017: xv)의 관례 「부호 없는 모음은 그 앞의 마지막 부호 있는 모음과 같은 성조를 가진다」로 부호 없는 음절을 채우려 했다. 그것은 Donaldson 이 자기 논문의 전사에 쓴 관례이고, 위 관례에는 맞지 않는다. 같은 면의 성조 부류 표에서 보기를 들면 다음과 같다.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>사전 표기</th>
+<th>같은 면이 적은 완전 표기</th>
+<th>앞 부호를 이어 채우면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bámànan</code> (「밤바라」)</td>
+<td><code>bámànán</code> — 높음 · 낮음 · 높음</td>
+<td>높음 · 낮음 · <strong>낮음</strong></td>
+</tr>
+<tr>
+<td><code>wánjàlaka</code> (「기린」)</td>
+<td><code>wánjàlàká</code> — 높음 · 낮음 · 낮음 · 높음</td>
+<td>높음 · 낮음 · 낮음 · <strong>낮음</strong></td>
+</tr>
+<tr>
+<td><code>làalà</code> (「아마」)</td>
+<td><code>làálà</code> — 오름 · 낮음</td>
+<td><strong>낮음</strong> · 낮음</td>
+</tr>
+</tbody>
+</table></div>
+<p>부호 없는 음절의 실제 성조는 성조 부류와 낱말의 짜임(합성 · 접두 · 중첩)에 달려 있고, 표제형 철자만으로 음절마다 되살릴 규칙을 이 자료로는 세울 수 없었다. 그래서 <strong>부호 열</strong>로 견주었다. 모라마다 부호를 높음 · 낮음 · 곡절 · 반곡절 · 무표 다섯 값 그대로 두고, 「같은 사전 성조는 늘 같은 부호 열로 적힌다」는 전제 아래 부호 열이 다르면 성조가 다르다고 본다. 성조가 없는 기능어(∅)는 모든 칸이 무표인 열이다. 모음 뒤 비음 표시 n 위에 부호가 있으면(사전 표본에만 있다) 그 부호는 그 음절 부호 열의 덧칸으로 넣는다. 이 비교는 실제 음절 성조를 되살린 것이 아니다. 이 전제가 맞지 않는 경우도 있다. 그 면의 규칙 5 는 합성어 일부가 성분의 성조를 유지한 꼴과 압축된 꼴(<code>táakàsègin</code> · <code>táakasegin</code>) 어느 쪽으로도 적힐 수 있다고 적는다. 그런 낱말은 한 낱말이 두 종으로 갈려 합류로 세어질 수 있고, 이 비교는 그것을 가려내지 않았다.</p>
+<p><strong>한글안의 방점 — 부호 옮김.</strong> 판 3.2 의 방점은 원래 음절의 실제 성조값을 적는다(1점 · 2점 · 무점). 밤바라어에서는 실제 성조를 얻을 수 없으므로 부호가 있는 자리만 방점으로 옮겼다. 예음 · 곡절은 1점, 반곡절은 2점, 억음과 무표는 무점이다. 긴 모음은 핵 음절 하나에 두 모라의 값을 펼쳐서, 첫 값이 높음이면 1점, 첫 값은 높음이 아닌데 높음이 들어 있으면 2점, 그 밖은 무점이다. 긴 모음의 첫 모라에 부호가 있고 둘째 모라가 무표면, 같은 음절 안에서 둘째 모라가 첫 모라 값의 끝(곡절이면 낮음, 반곡절이면 높음)을 잇는다. 비모음 표시 n 위의 부호는 방점에 쓰지 않는다.</p>
+<p><strong>부호 옮김 방점은 실제 성조가 아니다.</strong> 실제로 높은 음절도 사전에 부호가 없으면 방점이 없다. <code>làalà</code> 는 위 표처럼 성조 부류 표가 완전 표기를 <code>làálà</code> 로 적어 첫 긴 모음이 낮음 → 높음인 소수 부류인데, 사전 표제어는 첫 긴 모음의 첫 모라에만 낮음 부호가 있고 둘째 모라가 무표여서 위 규칙대로 H0 에서 「랄라」(무점)가 된다. 실제 성조를 따랐다면 2점이 붙을 자리다. 그래서 한글안의 성조 손실에는 방점 세 값의 한계와 함께, 부호 없는 자리를 무점으로 옮긴 탓이 섞여 있다.</p>
+<p><strong>성절 비음의 성조</strong>는 한글안에 적히지 않는다. 성절 비음은 판 3.2 대로 작은 「<small>ㄴ</small>」으로 적고, 음절핵이 아니라 방점을 받지 않는다. 사전 표본의 <code>nkò</code> 와 <code>ńko</code> 가 H0 · H1 에서 함께 「<small>ㄴ</small>꼬」가 되는 것이 이 때문이다.</p>
+<p>문장 안에서 바뀌는 성조와 떠다니는 낮은 성조는 표제형에 없으므로 재지 않았다.</p>
+<h2 id="notation-rules">5. 표기 넷의 규칙<a class="hx" href="#notation-rules" aria-label="‘5. 표기 넷의 규칙’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>공식 로마자(R0).</strong> 표제형에서 성조 부호 넷(억음 · 예음 · 곡절 · 반곡절)만 지운 문자열이다. 길이(겹글자)와 비모음(모음 + n), ɛ · ɔ · ɲ · ŋ 은 그대로 둔다. 근거는 1982 년 말리 대통령령(Décret n° 159 PG-RM) 4조(길이는 글자를 겹쳐 적는다) · 5조(비모음은 모음 + n) · 6조(성조 표기는 언어마다 장관령으로 정한다)인데, 관보 원문이 아니라 라발 대학 누리집 「L'aménagement linguistique dans le monde」의 전재본으로 보았다. 밤바라어의 장관령은 찾지 못했다. 성조를 적지 않는다는 것은 이 전재본과, 실제 글의 철자(FORM)에 성조 부호가 거의 없다는 사실에 기댄다.</p>
+<p><strong>은코(N) — 자질 수준.</strong> 은코가 어느 대립을 서로 다른 꼴로 적는지만 정했다. 자음과 모음 일곱은 글자마다 따로 적고, 비음은 아래 점(kánnadiyalan), 성절 비음은 제 글자, 성조와 길이는 위에 얹는 부호(kánmasere)로 적는다(Donaldson 2017: xiii–xvi, 152). 성조층에서는 사전의 성조 부호 열을 그대로 은코의 자질 열에 넣었다. 은코가 그 차이를 모두 적는다고 둔 모형이고, 부호 하나하나를 은코 글자와 맞춰 보지는 않았다. 밤바라어의 g · ŋ · z 는 은코 기본 글자에 U+07ED 를 얹은 결합 꼴로 적으며(유니코드 18.0 핵심 사양(Core Specification) 19.4 절 표 19-3), 기본 글자와 다른 꼴로 셌다. 은코는 실제 성조를 적으므로 성조 없음(∅)에 정해진 값이 없어, ∅ 가 낀 쌍은 은코 비교에서만 뺐다. 실제 은코 문자열(코드 포인트)과 모음 생략 규칙(gbàralí)은 음절마다의 실제 성조가 있어야 정해지므로 이번 판에서 만들지 않았다.</p>
+<p><strong>한글안 H0.</strong> 판 3.2 의 대응표와 규칙을 쓰고 새 장치를 더하지 않는다. 판 3.2 에 밤바라어 절은 없으므로, 다른 언어의 절에 이미 있는 결합만 옮겼다. 대응표에 없는 dʒ 는 가까운 ㅈ 으로 적었고(아래), 방점은 4절의 부호 옮김이다.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>소리</th>
+<th>한글</th>
+<th>소리</th>
+<th>한글</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p · t · k</td>
+<td>ㅃ · ㄸ · ㄲ</td>
+<td>b · d · g</td>
+<td>ㅂ · ㄷ · ㄱ</td>
+</tr>
+<tr>
+<td>c (tʃ) · j (dʒ)</td>
+<td>ㅉ · ㅈ</td>
+<td>f · s · z · h</td>
+<td>ᅗ · ㅅ · ᅀ · ㅎ</td>
+</tr>
+<tr>
+<td>m · n · ŋ</td>
+<td>ㅁ · ㄴ · ᅌ</td>
+<td>ɲ</td>
+<td>ㄴ + 뒤 모음의 ㅣ계</td>
+</tr>
+<tr>
+<td>r</td>
+<td>ㄹ</td>
+<td>l</td>
+<td>낱말 첫 ㄹ, 모음 사이 ㄹ.ㄹ(앞 음절 받침 ㄹ)</td>
+</tr>
+<tr>
+<td>a · e · ɛ · i</td>
+<td>ㅏ · ㅔ · ㅐ · ㅣ</td>
+<td>o · ɔ · u</td>
+<td>ㅗ · ㆍ · ㅜ</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>y · ɲ 뒤 모음은 ㅣ계(ㅑ · ㅖ · ㅒ · ㅛ · ㅠ)로 적는다. ɔ 의 ㅣ계 「ᆝ」는 판 3.2 의 베트남어 행을 빌려 썼다. 그래서 판 3.2 에서처럼 yi 와 i, ɲi 와 ni 가 같은 꼴이 된다.</li>
+<li>w 뒤 모음은 ㅘ · ㅞ · ㅙ · ㅟ · ㅝ 로 적는다. wɔ 는 판 3.2 에 선례가 없어 렌더 오류로 셌다.</li>
+<li>dʒ 는 판 3.2 대응표의 공통 행에 없어 ㅈ 으로 적었다.</li>
+<li>길이와 비음은 적지 않는다. 판 3.2 에 장치가 없다.</li>
+</ul>
+<p><strong>한글안 H1.</strong> H0 에 두 장치만 더하고 나머지는 한 글자도 바꾸지 않았다. 그래야 H0 과 H1 의 차이가 두 장치의 몫으로 읽힌다.</p>
+<ul>
+<li><strong>길이 — 같은 모음을 작게 거듭.</strong> 긴 모음의 둘째 몫을 같은 모음의 음절(초성 ㅇ)로 작게 붙인다(바<small>아</small>). 작은 글자는 판 3.2 에서 음절 덩이 수에 들지 않는다. 같은 모음을 거듭 적는 방식은 1948 년 「들온말 적는 법」의 보기 「스따알린」에 선례가 있다(이경숙 2016: 116 이 인용). 판 3.2 의 작은 덧글자는 원래 음절핵이 아닌 소리에 쓰는 꼴이라, 핵의 일부인 긴 모음의 둘째 몫에 쓰는 것은 새 꼴은 아니지만 새 용법이다. 작은 음절의 모음은 ㅣ계 · w계가 아닌 기본 값으로 적는다(<code>yaa</code> 는 야<small>아</small>). 긴 비모음이면 받침 ㅇ 은 작은 음절에 붙는다. 모음 사이 l 의 받침 ㄹ 은 앞이 긴 모음이면 작은 음절에 붙이고, 그 받침 자리가 이미 차 있으면 붙이지 않는다(결과 면의 다음 판 후보 2).</li>
+<li><strong>비모음 — 받침 ㅇ.</strong> 비모음의 핵 음절에 받침 ㅇ 을 붙인다(<code>bán</code> → 방). 현행 외래어 표기법의 국제 음성 기호 대조표가 프랑스어 비모음 ɑ̃ 을 「앙」으로 적는 것(국어연구소 1986: 142)과 같은 원리다. 로마자처럼 받침 ㄴ 으로 적지 않은 것은 설계상의 선택이다. 한국어에서 받침 ㄴ 은 뒤에 모음이 오면 다음 음절의 첫소리로 이어 읽히므로(「안아」는 [아나]), 비모음 뒤에 모음이 오는 밤바라어 낱말이 n 첫소리 낱말처럼 읽힐 수 있다. 받침 ㅇ 은 밤바라어에 ŋ 받침이 없고 이 2층 한글안에서 첫소리 ŋ 은 ᅌ 이라 겹치지 않는다. 실제 독자의 읽기는 재지 않았다. 받침 ㄴ 으로 바꿔도 이 면이 재는 값은 바뀌지 않는다(받침 하나가 다른 받침 하나로 바뀔 뿐이다).</li>
+</ul>
+<p><strong>1층(현대 한글만, 보조).</strong> 판 3.2 의 1층 값(ɔ → ㅗ, f → ㅍ, z → ㅈ, ŋ → ㅇ, 방점 없음)으로 적은 H0-1 · H1-1 도 셌다. 표에만 싣는다.</p>
+<h2 id="measures">6. 지표<a class="hx" href="#measures" aria-label="‘6. 지표’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>합류.</strong> 표기마다, 그 층에서 표상이 다른 두 표제형(분절층은 분절 표상이, 성조층은 분절 표상이나 성조 부호 열이 다르다)이 같은 글자열이 되는 쌍. 한글안은 작은 글자를 구별한 NFC 문자열로 견주고, 은코는 글자열 대신 적는 자질의 열을 견준다. 합류에 든 표제형의 종 수와, 그 표제형들이 글에 나온 토큰 수를 센다. 한 표제형이 합류에 들면 그 토큰은 모두 센다 — 그래서 자주 쓰이는 짧은 기능어 몇 쌍이 큰 몫을 차지한다.</li>
+<li><strong>원인.</strong> 합류한 쌍마다 두 표제형이 무엇에서 다른지: 성조 · 길이 · 비음 · 모음 음질 · 자음(활음 포함) · 구조(음절 수가 다르거나 한쪽만 성절 비음) · 둘 이상(위 가운데 둘 이상에서 함께 다름). 실제 합류 쌍에 「구조」는 나오지 않았고, 「모음 음질」은 ɔ 와 o 를 같은 ㅗ 로 적는 1층(5절 끝)에서만 나온다.</li>
+<li><strong>95% 구간.</strong> 토큰 비율은 문서를 단위로 2,000번 다시 뽑아(시드 20261117) 얻은 값들의 가운데 95% 범위다. 합류 여부는 전체 표본에서 정한 값으로 고정하고 문서만 다시 뽑는다. 문서가 16개뿐이라 구간이 거칠다. 사전 표본은 구간을 내지 않는다.</li>
+<li><strong>분절층과 성조층.</strong> 분절층은 성조를 빼고 견준 값이다(성조만 다른 두 표제형은 같은 표상이라 쌍이 되지 않는다). 성조층은 성조 부호 열까지 견준 값이다. 성조층은 분절층에 더한 값이 아니다 — 성조까지 다른 쌍을 따로 보므로, 분절층에서 합쳐진 쌍이 성조층에서는 방점으로 갈리기도 한다.</li>
+<li><strong>한 자질만 바꾼 가상 낱말(치환쌍).</strong> 표본의 낱말마다 길이 · 비음 · 모음 음질 · 첫소리 자음 하나(첫소리 자음이 있는 음절만 — 첫소리 활음과 성절 비음은 바꾸지 않는다)를 바꾼 가상 형을 만들고, 원래 낱말과 갈리는지 본다. 성조층에서는 모라 하나(성절 비음 포함)의 부호를 높음 · 낮음 · 무표 가운데 다른 값으로 바꾼 가상 형도 만든다(비모음 표시 n 위의 덧칸은 바꾸지 않는다). 가상 형을 한글안으로 적지 못하면 그 쌍을 모든 표기의 분모에서 함께 뺐다(규칙은 그런 쌍을 빼라고 정했지만, 모든 표기에서 함께 빼는지는 정하지 않았다 — 결과 면의 다음 판 후보 4). 은코는 성조 없음(∅) 낱말에서 나온 쌍도 분모에서 뺐다.</li>
+<li><strong>되살릴 수 있는 낱말.</strong> 같은 글자열을 내는 표상이 표본 안에 하나뿐인 표제형의 비율(표본 안에서만 따진다).</li>
+<li><strong>덩이 수와 음절 수.</strong> 한글안의 음절 덩이 수(작은 글자는 세지 않는다)가 음운 음절 수(성절 비음 포함)와 같은 낱말의 비율.</li>
+<li><strong>길이.</strong> 낱말 하나를 적는 글자 수. 로마자는 글자 수, 한글안은 덩이 · 낱자 · 코드 포인트 수다. 여기서는 위와 달리 작은 글자도 한 덩이로 세고, 방점은 코드 포인트에만 넣는다.</li>
+<li><strong>변이.</strong> 같은 표제형이 글(FORM)에서 둘 이상의 철자로 쓰이는 비율. 옛 관례(열린 모음 ɛ · ɔ 를 è · ò 로, ɲ 을 ny 로 적는 글)를 새 관례로 바꾼 뒤의 값도 센다. 옛 관례 문서는 문서마다 그 문서의 모든 낱말 철자로 가르고(è · ò 가 있으면 옛 관례), 값은 거른 표본의 철자를 NFC · 소문자로 맞추고 생략 부호(')가 붙은 꼴을 뺀 뒤 센다. 바꾸기는 옛 관례 문서의 철자에만 하고, ny 는 모음 앞에서만 ɲ 으로 바꾼다.</li>
+</ul>
+<h2 id="predictions">7. 미리 적은 예측과 판정<a class="hx" href="#predictions" aria-label="‘7. 미리 적은 예측과 판정’ 절로 바로 가는 링크">#</a></h2>
+<p>계산하기 전에 규칙 · 예측 · 도구를 얼리고 그 파일들과 원자료의 SHA-256 을 적은 뒤에 셌다. 분절층과 성조층을 따로 얼렸다. 성조층은 성조 표기 관례의 원문을 확인한 뒤에 얼렸다. 통과와 탈락을 가르는 기준은 두지 않았다. 언어 하나를 기술하는 일이고, 예측은 결과를 본 뒤에 설명을 맞추지 않으려고 적었다. 빗나간 예측은 고치지 않는다.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>미리 적은 예측</th>
+<th>층</th>
+<th>값</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td>공식 로마자에서 합류의 원인은 성조(성조 없음 포함)뿐이다</td>
+<td>분절 · 성조</td>
+<td>성조 밖 원인 0쌍 · 성조 71쌍</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>H1 에는 길이 · 비음 때문인 합류가 없다</td>
+<td>분절</td>
+<td>길이 0 · 비음 0</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>H1 의 「덩이 수 = 음절 수」 비율은 H0 과 같다</td>
+<td>분절</td>
+<td>H0 620/628 · H1 620/628</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>한글안 문자열의 형식 위반 0, NFC 로 바꿔도 그대로</td>
+<td>분절</td>
+<td>0</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>PB1</td>
+<td>공식 로마자의 합류 토큰 비율 ≥ 0.40</td>
+<td>성조</td>
+<td>0.571 (0.542–0.598)</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>PB2</td>
+<td>H0 의 합류 토큰 비율 &lt; 공식 로마자의 것</td>
+<td>성조</td>
+<td>3,270 &lt; 5,856 토큰</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>PB3</td>
+<td>H0 의 합류에 성조만 다른 쌍이 있다</td>
+<td>성조</td>
+<td>14쌍</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>PB4</td>
+<td>H1 의 합류 토큰 비율 ≤ H0 의 것의 절반</td>
+<td>성조</td>
+<td>1,326 / 3,270 = 0.41</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>PB5</td>
+<td>H0 의 렌더 오류 토큰 비율 &lt; 0.02</td>
+<td>분절</td>
+<td>0.007</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>PB6</td>
+<td>H0 의 「덩이 수 = 음절 수」 비율(종) ≥ 0.95</td>
+<td>분절</td>
+<td>0.987</td>
+<td>적중</td>
+</tr>
+<tr>
+<td>PB7</td>
+<td>글에서 철자가 둘 이상인 토큰 가운데 옛 관례를 새 관례로 바꾸면 사라지는 몫 ≥ 절반</td>
+<td>분절</td>
+<td>0.073</td>
+<td><strong>빗나감</strong></td>
+</tr>
+<tr>
+<td>PB8</td>
+<td>은코의 합류는 0 이고, 되살리지 못하는 낱말은 모음 생략과 g · ŋ · z 가정에 기대는 낱말에서만 난다</td>
+<td>성조</td>
+<td>—</td>
+<td><strong>판정할 수 없음</strong></td>
+</tr>
+<tr>
+<td>PB9</td>
+<td>사전 표본의 H0 길이 · 비음 원인 합류 종 수가 UD 표본의 5배 이상</td>
+<td>분절</td>
+<td>1,416 / 134 = 10.6</td>
+<td>적중</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>C1 ~ C4 는 규칙표만 읽어도 나오는 값이라 예측이라기보다 계산 도구의 점검이다.</li>
+<li>PB1 은 표본을 정하기 전에 본 예비 값(글의 철자에서 성조로만 갈리는 철자의 토큰 비율)을 본 뒤에 적었다. PB7 도 예비 값(글의 철자가 「표제형에서 부호만 뺀 꼴」과 다른 토큰의 비율)을 본 뒤에 적었는데 빗나갔다. 그 예비 값에는 옛 관례 철자와 활용 꼴, 그 밖의 표기 변이가 섞여 있었고, v1 에서는 옛 관례 철자의 몫이 작게 나왔다.</li>
+<li>PB3 도 예비로 본 보기(<code>ma</code> · <code>mà</code> 류)를 본 뒤에 적었다. 사실상 확실한 예측이었다.</li>
+<li>PB8(은코의 「되살리지 못하는 낱말」이 어디서 나는가)은 은코 문자열과 모음 생략 규칙을 만들지 않았으므로 판정할 수 없었다.</li>
+</ul>
+<h2 id="other-values">8. 그 밖의 값<a class="hx" href="#other-values" aria-label="‘8. 그 밖의 값’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>한 자질만 바꾼 가상 낱말이 갈리는 비율</strong>(UD 표본, 성조층 — 갈린 쌍 / 전체 쌍).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>바꾼 자질</th>
+<th>공식 로마자</th>
+<th>은코(자질 수준)</th>
+<th>한글안 H0</th>
+<th>한글안 H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>성조</td>
+<td>0 / 2,859 (0%)</td>
+<td>2,837 / 2,837 (100%)</td>
+<td>1,740 / 2,859 (60.9%)</td>
+<td>1,740 / 2,859 (60.9%)</td>
+</tr>
+<tr>
+<td>길이</td>
+<td>1,393 / 1,393 (100%)</td>
+<td>1,382 / 1,382 (100%)</td>
+<td>0 / 1,393 (0%)</td>
+<td>1,393 / 1,393 (100%)</td>
+</tr>
+<tr>
+<td>비음</td>
+<td>1,393 / 1,393 (100%)</td>
+<td>1,382 / 1,382 (100%)</td>
+<td>0 / 1,393 (0%)</td>
+<td>1,393 / 1,393 (100%)</td>
+</tr>
+<tr>
+<td>모음 음질</td>
+<td>8,334 / 8,334 (100%)</td>
+<td>8,268 / 8,268 (100%)</td>
+<td>8,334 / 8,334 (100%)</td>
+<td>8,334 / 8,334 (100%)</td>
+</tr>
+<tr>
+<td>자음</td>
+<td>21,913 / 21,913 (100%)</td>
+<td>21,777 / 21,777 (100%)</td>
+<td>21,844 / 21,913 (99.7%)</td>
+<td>21,843 / 21,913 (99.7%)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>두 표본에서 한글안(2층)이 성조 치환에서 잃는 쌍은 넷으로 나눌 수 있다. 성절 비음의 부호가 바뀐 경우(성절 비음은 방점을 받지 않는다), 긴 모음의 둘째 모라만 바뀌어 방점이 그대로인 경우, 그 밖의 낮음 ↔ 무표(둘 다 무점), 짧은 모음의 곡절이 예음으로 바뀐 경우(둘 다 1점)다. 둘에 걸치는 쌍은 앞의 것에 넣는다.</li>
+<li>첫소리 한 자리만 다르고 적어도 한쪽의 그 자음이 g · ŋ · z 인 쌍(은코는 이 셋을 기본 글자에 결합 부호를 더한 꼴로 적는다)은 UD 실제 쌍 35 · 가상 쌍 5,439, 사전 실제 쌍 925 · 가상 쌍 147,540다(분절층). 실제 쌍은 ∅ 아닌 표제형들의 서로 다른 분절 표상을 짝지어 세고(같은 표상의 표제형이 여럿이어도 한 번), 가상 쌍은 ∅ 아닌 출발 낱말 · 바꾼 자리 · 바꾼 자음마다 한글안으로 적을 수 있는 것을 센다. 세 결합 꼴을 기본 글자로 합쳤을 때 생길 합류를 추정한 값은 아니다.</li>
+<li><strong>덩이 수와 음절 수.</strong> H0 · H1 모두 UD 표제형 620/628종(98.7%), 토큰 9,951/10,258(97.0%)에서 같다. 어긋난 낱말은 모두 성절 비음이 든 낱말이다.</li>
+<li><strong>길이</strong>(UD 토큰 평균). 공식 로마자 2.63글자. H0 1.35덩이 · 2.72낱자 · 코드 포인트 1.53(방점을 넣으면 1.98). H1 1.36덩이 · 2.91낱자 · 코드 포인트 1.57(방점을 넣으면 2.02). 은코의 길이는 은코 문자열을 만들지 않아 내지 않는다.</li>
+<li><strong>변이.</strong> 표제형 628종 가운데 글에서 철자가 둘 이상인 종이 62종(토큰 4,057/10,241 — 생략 부호로 줄여 쓴 철자는 뺐다)이고, 옛 관례를 새 관례로 바꾼 뒤에는 47종(토큰 3,762)이다. 바꾸어 사라지는 몫은 변이 토큰의 7.3% 다.</li>
+</ul>
+<p><strong>사전 표본의 원인별 합류</strong>(종, 성조층).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>원인</th>
+<th>공식 로마자</th>
+<th>한글안 H0</th>
+<th>한글안 H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>성조</td>
+<td>1,225종 · 644쌍</td>
+<td>268종 · 134쌍</td>
+<td>268종 · 134쌍</td>
+</tr>
+<tr>
+<td>길이</td>
+<td>—</td>
+<td>228종 · 117쌍</td>
+<td>—</td>
+</tr>
+<tr>
+<td>비음</td>
+<td>—</td>
+<td>600종 · 312쌍</td>
+<td>—</td>
+</tr>
+<tr>
+<td>자음</td>
+<td>—</td>
+<td>4종 · 2쌍</td>
+<td>4종 · 2쌍</td>
+</tr>
+<tr>
+<td>둘 이상</td>
+<td>—</td>
+<td>217종 · 115쌍</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>합류 전체</strong></td>
+<td><strong>1,225</strong>종 · 644쌍</td>
+<td><strong>1,168</strong>종 · 680쌍</td>
+<td><strong>272</strong>종 · 136쌍</td>
+</tr>
+</tbody>
+</table></div>
+<p>한 표제어가 원인이 다른 여러 쌍에 들 수 있으므로, 원인별 종 수를 더하면 「합류 전체」보다 클 수 있다(H0). 쌍 수는 원인별 수를 더한 것과 같다.</p>
+<h2 id="record">9. 경과와 독립 검증<a class="hx" href="#record" aria-label="‘9. 경과와 독립 검증’ 절로 바로 가는 링크">#</a></h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>무엇을 했나</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>자료 고정 (2026. 11. 14., 해시 재확인 11. 17.)</td>
+<td>UD 말뭉치의 판을 고정하고, 자료가 쓸 만한지 예비 값을 보았다</td>
+<td>위 7절의 예비 값 둘</td>
+</tr>
+<tr>
+<td>분절층 v1 동결 · 계산 (12. 3.)</td>
+<td>성조 표기 관례의 원문을 확인하기 전이라, 성조가 들지 않는 분절층만 먼저 얼려 셌다</td>
+<td>예측 여덟 판정, 다섯은 보류</td>
+</tr>
+<tr>
+<td>독립 재계산 1</td>
+<td>다른 AI 모델에게 얼린 규칙 · 원자료 · 결과만 주고 다시 세게 했다</td>
+<td>합류 쌍(원인까지)과 예측 판정이 같았다. 표본 · 거르기 · 렌더 오류에서 어긋난 값은 사전 표제어 끝의 빈칸과 <code>ḿm</code> 의 처리, 그리고 규칙이 순서를 정하지 않은 모음 뒤 m + y 에서 나왔다. 치환쌍의 분모에는 표본 구성, 한글안으로 적지 못한 가상 낱말을 어느 표기에서 빼는지, 은코의 ∅ 쌍 제외 누락(아래 (가))이 함께 영향을 주었다. 도구의 잘못 셋을 찾았다(아래)</td>
+</tr>
+<tr>
+<td>v1.0.1</td>
+<td>규칙은 그대로 두고 도구만 규칙에 맞춰 고쳐 다시 셌다</td>
+<td>합류 표와 예측 판정은 바뀌지 않았다(표본 · 합류 쌍 · 렌더 오류 파일이 바이트까지 같다)</td>
+</tr>
+<tr>
+<td>독립 재계산 2</td>
+<td>고친 판의 바뀐 값을 다시 세게 했다</td>
+<td>바뀐 값이 일치했다. 은코에서 뺀 ∅ 쌍의 수를 따로 밝히라는 것(실제 합류 쌍은 두 표본 모두 0, 가상 쌍은 UD 224 · 사전 0)과, g · ŋ · z 에 기대는 쌍을 세는 단위가 규칙에 정해져 있지 않다는 점이 남았다(다음 판 후보 5)</td>
+</tr>
+<tr>
+<td>성조층 동결 · 계산 (12. 3.)</td>
+<td>CRB 면과 유니코드 표준의 은코 절을 확인한 뒤, 부호 열 비교와 부호 옮김 방점을 얼려 셌다</td>
+<td>보류했던 다섯과 C1 의 성조 부분을 판정했다(다섯 적중, PB8 은 판정할 수 없음)</td>
+</tr>
+<tr>
+<td>독립 재계산 3</td>
+<td>성조층을 같은 방식으로 다시 세게 했다</td>
+<td>UD 표본의 합류와 예측 판정이 같았고, 두 표본의 공통 표본(UD 628종 · 사전 11,019종)에서 한글안 문자열이 모두 같았다. 구간의 끝은 다시 뽑기의 구현이 달라 비율로 최대 0.00162 달랐다. 표본과 치환표의 어긋남은 두 갈래였다. 검증자가 사전의 모음 뒤 m + y 낱말 네 종을 첫소리로 읽은 것과, 한글안으로 적지 못한 가상 낱말을 모든 표기의 분모에서 함께 빼는지다. 두 가지를 맞추자 치환쌍 표, 되읽을 수 있는 종 수, 공개한 길이 평균이 같아졌고, 이 대조에서 도구의 잘못은 나오지 않았다. 구간 끝의 차이와 은코 실제 글자 수(판정 보류)는 남았다. <code>làalà</code> 의 한계와 부호 열 비교의 전제를 짚었다(4절)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>도구의 잘못 셋(재계산 1).</strong> (가) 은코의 가상 낱말 쌍에서 성조 없음(∅) 낱말의 쌍을 빼지 않았다. 규칙은 빼라고 적었다. (나) 옛 관례 글을 가르는 문서 묶음을 걸러 낸 뒤의 토큰으로 정했다. 규칙은 문서의 철자 전체로 정한다. (다) 은코의 g · ŋ · z 에 기대는 쌍을 따로 세지 않았다. v1 결과는 지우지 않고 기록으로 두었고, 고친 판이 v1.0.1 이다. 바뀐 값은 문서 묶음(이제 옛 관례 13 · 새 관례 3)과 그 묶음별 변이 수, 은코의 가상 낱말 쌍(∅ 낱말의 쌍 224개를 뺌), 새로 센 g · ŋ · z 수 넷(두 자료의 실제 · 가상 쌍)이다. 면에 싣는 전체 변이 값은 바뀌지 않았다.</p>
+<p><strong>이 검증이 확인하지 않은 것.</strong> 검증자는 정해진 규칙대로 계산했는지를 확인했다. 규칙 자체가 밤바라어 음운론으로 옳은지(음절 나누기, 성조 부호 열의 전제), 은코 · 로마자 표기의 실제 쓰임과 맞는지는 확인하지 않았다.</p>
+<h2 id="reproducing">10. 다시 만들기<a class="hx" href="#reproducing" aria-label="‘10. 다시 만들기’ 절로 바로 가는 링크">#</a></h2>
+<p>원자료를 <code>data/SOURCES.md</code> 의 판으로 받은 뒤:</p>
+<p><code>python code/hangul_bambara.py run --ud bm_crb-ud-test.conllu --bamadaba bamadaba.txt --mapping mapping.csv --out OUT_SEG --layer seg
+python code/hangul_bambara.py run --ud bm_crb-ud-test.conllu --bamadaba bamadaba.txt --mapping mapping.csv --out OUT_TONE --layer tone</code></p>
+<p><code>--layer seg</code> 가 분절층(v1.0.1), <code>--layer tone</code> 이 성조층이다. 표준 라이브러리만 쓴다. 나오는 TSV 파일은 저장소의 <code>data/bambara-ud/</code> · <code>data/bambara-bamadaba/</code> 와 바이트 단위로 같다. <code>metrics.json</code> 은 값이 같고 <code>inputs</code> 칸만 다르다. 그 칸에는 넘겨준 입력 경로와 실제로 돌린 도구 파일의 해시가 적히는데, 저장소 사본은 경로를 파일 이름만 남겼고, 도구 해시는 그 사본을 만든 도구의 것이다. 공개한 도구는 머리 설명 · 주석과 예측 파일의 설명 문구 몇 곳을 정리해 해시가 다르다(<code>data/SOURCES.md</code>). Windows 에서는 <code>metrics.json</code> 의 줄 끝이 CRLF 로 나온다. 도구가 함께 쓰는 한 줄짜리 <code>LICENSE.txt</code> 와 층마다 쓰는 <code>predictions.json</code> 은 저장소에 싣지 않았다. 저장소에는 자료 폴더마다 두 언어로 쓴 라이선스 고지를 따로 두었다.</p>
+<h2 id="sources">11. 출처<a class="hx" href="#sources" aria-label="‘11. 출처’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li>Aplonova, K. &amp; Tyers, F. M. 2018. Towards a dependency treebank for Bambara. <em>Proceedings of the 16th Conference on Treebanks and Linguistic Theories</em>, 138–146. — UD_Bambara-CRB 안내문의 서지.</li>
+<li>Bailleul, Charles 외. <em>Bamadaba : Dictionnaire électronique bambara-français, avec un index français-bambara.</em> 2011–2020. <a href="https://cormand.huma-num.fr/bamadaba.html">누리집</a></li>
+<li>Corpus Bambara de Référence. 「Notation tonale dans un texte normalisé bambara」(누리집 면, 2026. 12. 열람).</li>
+<li>Donaldson, Coleman. 2017. <em>Clear Language: Script, Register and the N'ko Movement of Manding-Speaking West Africa.</em> PhD dissertation, University of Pennsylvania. — 표기 관례(xiii–xviii), 은코의 성조 · 길이 부호(152).</li>
+<li>The Unicode Consortium. <em>The Unicode Standard, Version 18.0 — Core Specification</em>, 19장 19.4 「N'Ko」(표 19-3 · 19-4).</li>
+<li>Décret n° 159 PG-RM du 19 juillet 1982 fixant l'alphabet pour la transcription des langues nationales — 라발 대학 누리집 「L'aménagement linguistique dans le monde」의 <a href="https://axl.cefan.ulaval.ca/afrique/mali-decret1982.htm">전재본</a>(관보 원문이 아니다).</li>
+<li>PHOIBLE — 밤바라어 음운 목록 238 · 664(이 사이트의 <a href="sources.html">출처</a> 면의 PHOIBLE 판).</li>
+<li>국어연구소. 1986. 『외래어 표기법 해설』. — 142쪽 표 1 「국제 음성 기호와 한글 대조표」(ɑ̃ → 앙).</li>
+<li>이경숙. 2016. 「문교부의 '외래어 표기법' 변천 과정과 수용 양상」. 『정신문화연구』 39(1).</li>
+<li>「세종의 글자로 보는 외래어 표기」 판 3.2 — <a href="https://bowonkwon.github.io/Legal-Language-Handbooks/sejong/">누리집</a></li>
+</ul><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></main><footer>한글로 적으면 무엇이 남고 무엇이 빠지나 · 밤바라어 v1 · 사이트 판 1.1.0 · 생성일 2026-12-03 · <a href="https://github.com/BowonKwon/Hangul-Notation-Conditions">GitHub</a> · 공개 자료 전체 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a><br>원자료: UD_Bambara-CRB(CC BY-SA 4.0) · Bamadaba(CC BY-NC-SA 3.0 FR) · 세종 표기 판 3.2 대응표(CC BY 4.0). 글 CC BY-NC 4.0 · 결과 파일은 원자료의 라이선스를 따른다 · 도구 MIT.</footer><script src="../assets/nav.js"></script></body></html>

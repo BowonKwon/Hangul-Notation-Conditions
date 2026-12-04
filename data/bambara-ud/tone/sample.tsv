@@ -1,0 +1,629 @@
+표제형	토큰	음절 수	R0	N	H0	H1	H0-1	H1-1
+bà	1	1	ba	b||a|||TL	바	바	바	바
+bàa	4	1	baa	b||a|L||TL,0	바	바<small>아</small>	바	바<small>아</small>
+bàba	10	2	baba	b||a|||TL b||a|||T0	바바	바바	바바	바바
+bàlabala	1	4	balabala	b||a|||TL l||a|||T0 b||a|||T0 l||a|||T0	발라발라	발라발라	발라발라	발라발라
+bàna	3	2	bana	b||a|||TL n||a|||T0	바나	바나	바나	바나
+bàra	6	2	bara	b||a|||TL ɾ||a|||T0	바라	바라	바라	바라
+bàro	1	2	baro	b||a|||TL ɾ||o|||T0	바로	바로	바로	바로
+bá	71	1	ba	b||a|||TH	바〮	바〮	바	바
+báasi	5	2	baasi	b||a|L||TH,0 s||i|||T0	바〮시	바〮<small>아</small>시	바시	바<small>아</small>시
+báda	4	2	bada	b||a|||TH d||a|||T0	바〮다	바〮다	바다	바다
+báji	1	2	baji	b||a|||TH dʒ||i|||T0	바〮지	바〮지	바지	바지
+bála	3	2	bala	b||a|||TH l||a|||T0	발〮라	발〮라	발라	발라
+bálo	3	2	balo	b||a|||TH l||o|||T0	발〮로	발〮로	발로	발로
+bámuso	11	3	bamuso	b||a|||TH m||u|||T0 s||o|||T0	바〮무소	바〮무소	바무소	바무소
+bámusosinkelentigɛ	1	8	bamusosinkelentigɛ	b||a|||TH m||u|||T0 s||o|||T0 s||i||~|T0 k||e|||T0 l||e||~|T0 t||i|||T0 ɡ||ɛ|||T0	바〮무소시껠레띠개	바〮무소싱껠렝띠개	바무소시껠레띠개	바무소싱껠렝띠개
+bán	3	1	ban	b||a||~|TH	바〮	방〮	바	방
+báni	1	2	bani	b||a|||TH n||i|||T0	바〮니	바〮니	바니	바니
+bára	4	2	bara	b||a|||TH ɾ||a|||T0	바〮라	바〮라	바라	바라
+báramuso	7	4	baramuso	b||a|||TH ɾ||a|||T0 m||u|||T0 s||o|||T0	바〮라무소	바〮라무소	바라무소	바라무소
+bárisa	2	3	barisa	b||a|||TH ɾ||i|||T0 s||a|||T0	바〮리사	바〮리사	바리사	바리사
+báwò	1	2	bawo	b||a|||TH |w|o|||TL	바〮워	바〮워	바워	바워
+bèlebele	1	4	belebele	b||e|||TL l||e|||T0 b||e|||T0 l||e|||T0	벨레벨레	벨레벨레	벨레벨레	벨레벨레
+bé	1	1	be	b||e|||TH	베〮	베〮	베	베
+bére	5	2	bere	b||e|||TH ɾ||e|||T0	베〮레	베〮레	베레	베레
+béreke	1	3	bereke	b||e|||TH ɾ||e|||T0 k||e|||T0	베〮레께	베〮레께	베레께	베레께
+bì	3	1	bi	b||i|||TL	비	비	비	비
+bìla	24	2	bila	b||i|||TL l||a|||T0	빌라	빌라	빌라	빌라
+bìlen	17	2	bilen	b||i|||TL l||e||~|T0	빌레	빌렝	빌레	빌렝
+bìn	4	1	bin	b||i||~|TL	비	빙	비	빙
+bìsimila	1	4	bisimila	b||i|||TL s||i|||T0 m||i|||T0 l||a|||T0	비시밀라	비시밀라	비시밀라	비시밀라
+bíli	2	2	bili	b||i|||TH l||i|||T0	빌〮리	빌〮리	빌리	빌리
+bín	17	1	bin	b||i||~|TH	비〮	빙〮	비	빙
+bíri	4	2	biri	b||i|||TH ɾ||i|||T0	비〮리	비〮리	비리	비리
+bò	2	1	bo	b||o|||TL	보	보	보	보
+bòli	8	2	boli	b||o|||TL l||i|||T0	볼리	볼리	볼리	볼리
+bòn	8	1	bon	b||o||~|TL	보	봉	보	봉
+bònya	3	2	bonya	b||o||~|TL |j|a|||T0	보야	봉야	보야	봉야
+bònyɛ	1	2	bonyɛ	b||o||~|TL |j|ɛ|||T0	보얘	봉얘	보얘	봉얘
+bólo	67	2	bolo	b||o|||TH l||o|||T0	볼〮로	볼〮로	볼로	볼로
+bùgu	2	2	bugu	b||u|||TL ɡ||u|||T0	부구	부구	부구	부구
+bùguda	1	3	buguda	b||u|||TL ɡ||u|||T0 d||a|||T0	부구다	부구다	부구다	부구다
+bùguri	8	3	buguri	b||u|||TL ɡ||u|||T0 ɾ||i|||T0	부구리	부구리	부구리	부구리
+bùgɔ	5	2	bugɔ	b||u|||TL ɡ||ɔ|||T0	부ᄀᆞ	부ᄀᆞ	부고	부고
+búlu	2	2	bulu	b||u|||TH l||u|||T0	불〮루	불〮루	불루	불루
+búranmuso	2	4	buranmuso	b||u|||TH ɾ||a||~|T0 m||u|||T0 s||o|||T0	부〮라무소	부〮랑무소	부라무소	부랑무소
+bɔ̀	6	1	bɔ	b||ɔ|||TL	ᄇᆞ	ᄇᆞ	보	보
+bɔ̀n	1	1	bɔn	b||ɔ||~|TL	ᄇᆞ	ᄇᆞᆼ	보	봉
+bɔ̀nɛ	1	2	bɔnɛ	b||ɔ|||TL n||ɛ|||T0	ᄇᆞ내	ᄇᆞ내	보내	보내
+bɔ̀rɔ	1	2	bɔrɔ	b||ɔ|||TL ɾ||ɔ|||T0	ᄇᆞᄅᆞ	ᄇᆞᄅᆞ	보로	보로
+bɔ̀tu	13	2	bɔtu	b||ɔ|||TL t||u|||T0	ᄇᆞ뚜	ᄇᆞ뚜	보뚜	보뚜
+bɔ́	24	1	bɔ	b||ɔ|||TH	ᄇᆞ〮	ᄇᆞ〮	보	보
+bɛ	270	1	bɛ	b||ɛ|||T0	배	배	배	배
+bɛ̀lɛdenninkisɛnin	1	7	bɛlɛdenninkisɛnin	b||ɛ|||TL l||ɛ|||T0 d||e||~|T0 n_woloso||i||~|T0 k||i|||T0 s||ɛ|||T0 n||i||~|T0	밸래데니끼새니	밸래뎅닝끼새닝	밸래데니끼새니	밸래뎅닝끼새닝
+bɛ̀lɛ̀dennin	1	4	bɛlɛdennin	b||ɛ|||TL l||ɛ|||TL d||e||~|T0 n_woloso||i||~|T0	밸래데니	밸래뎅닝	밸래데니	밸래뎅닝
+bɛ̀n	6	1	bɛn	b||ɛ||~|TL	배	뱅	배	뱅
+bɛ́	84	1	bɛ	b||ɛ|||TH	배〮	배〮	배	배
+bɛ́na	6	2	bɛna	b||ɛ|||TH n||a|||T0	배〮나	배〮나	배나	배나
+bɛ́ɛ	62	1	bɛɛ	b||ɛ|L||TH,0	배〮	배〮<small>애</small>	배	배<small>애</small>
+càngara	1	3	cangara	tʃ||a||~|TL ɡ||a|||T0 ɾ||a|||T0	짜가라	짱가라	짜가라	짱가라
+cá	1	1	ca	tʃ||a|||TH	짜〮	짜〮	짜	짜
+cáman	6	2	caman	tʃ||a|||TH m||a||~|T0	짜〮마	짜〮망	짜마	짜망
+cé	3	1	ce	tʃ||e|||TH	쩨〮	쩨〮	쩨	쩨
+cì	11	1	ci	tʃ||i|||TL	찌	찌	찌	찌
+cí	1	1	ci	tʃ||i|||TH	찌〮	찌〮	찌	찌
+cógo	9	2	cogo	tʃ||o|||TH ɡ||o|||T0	쪼〮고	쪼〮고	쪼고	쪼고
+cógoya	6	3	cogoya	tʃ||o|||TH ɡ||o|||T0 |j|a|||T0	쪼〮고야	쪼〮고야	쪼고야	쪼고야
+cɛ̀	15	1	cɛ	tʃ||ɛ|||TL	째	째	째	째
+cɛ̀kɔrɔba	10	4	cɛkɔrɔba	tʃ||ɛ|||TL k||ɔ|||T0 ɾ||ɔ|||T0 b||a|||T0	째ᄁᆞᄅᆞ바	째ᄁᆞᄅᆞ바	째꼬로바	째꼬로바
+cɛ̀nin	15	2	cɛnin	tʃ||ɛ|||TL n||i||~|T0	째니	째닝	째니	째닝
+cɛ́	2	1	cɛ	tʃ||ɛ|||TH	째〮	째〮	째	째
+cɛ́mancɛ	2	3	cɛmancɛ	tʃ||ɛ|||TH m||a||~|T0 tʃ||ɛ|||T0	째〮마째	째〮망째	째마째	째망째
+dàba	1	2	daba	d||a|||TL b||a|||T0	다바	다바	다바	다바
+dàga	6	2	daga	d||a|||TL ɡ||a|||T0	다가	다가	다가	다가
+dàn	1	1	dan	d||a||~|TL	다	당	다	당
+dá	54	1	da	d||a|||TH	다〮	다〮	다	다
+dáfɛ̀	1	2	dafɛ	d||a|||TH f||ɛ|||TL	다〮ᅗᅢ	다〮ᅗᅢ	다패	다패
+dála	1	2	dala	d||a|||TH l||a|||T0	달〮라	달〮라	달라	달라
+dálajɛ̀	1	3	dalajɛ	d||a|||TH l||a|||T0 dʒ||ɛ|||TL	달〮라재	달〮라재	달라재	달라재
+dámìnɛ	1	3	daminɛ	d||a|||TH m||i|||TL n||ɛ|||T0	다〮미내	다〮미내	다미내	다미내
+dánda	1	2	danda	d||a||~|TH d||a|||T0	다〮다	당〮다	다다	당다
+dára	4	2	dara	d||a|||TH ɾ||a|||T0	다〮라	다〮라	다라	다라
+dátugu	1	3	datugu	d||a|||TH t||u|||T0 ɡ||u|||T0	다〮뚜구	다〮뚜구	다뚜구	다뚜구
+dáyɔ́rɔ	1	3	dayɔrɔ	d||a|||TH |j|ɔ|||TH ɾ||ɔ|||T0	다〮ᄋᆝ〮ᄅᆞ	다〮ᄋᆝ〮ᄅᆞ	다요로	다요로
+dè	75	1	de	d||e|||TL	데	데	데	데
+dèli	1	2	deli	d||e|||TL l||i|||T0	델리	델리	델리	델리
+déli	2	2	deli	d||e|||TH l||i|||T0	델〮리	델〮리	델리	델리
+dén	60	1	den	d||e||~|TH	데〮	뎅〮	데	뎅
+dénkɛ	18	2	denkɛ	d||e||~|TH k||ɛ|||T0	데〮깨	뎅〮깨	데깨	뎅깨
+dénmuso	4	3	denmuso	d||e||~|TH m||u|||T0 s||o|||T0	데〮무소	뎅〮무소	데무소	뎅무소
+dénnin	43	2	dennin	d||e||~|TH n_woloso||i||~|T0	데〮니	뎅〮닝	데니	뎅닝
+dì	2	1	di	d||i|||TL	디	디	디	디
+dìyé	15	2	diye	d||i|||TL |j|e|||TH	디예〮	디예〮	디예	디예
+dí	70	1	di	d||i|||TH	디〮	디〮	디	디
+díla	2	2	dila	d||i|||TH l||a|||T0	딜〮라	딜〮라	딜라	딜라
+dílan	2	2	dilan	d||i|||TH l||a||~|T0	딜〮라	딜〮랑	딜라	딜랑
+dími	1	2	dimi	d||i|||TH m||i|||T0	디〮미	디〮미	디미	디미
+dísìrife	1	4	disirife	d||i|||TH s||i|||TL ɾ||i|||T0 f||e|||T0	디〮시리ᅗᅦ	디〮시리ᅗᅦ	디시리페	디시리페
+díya	2	2	diya	d||i|||TH |j|a|||T0	디〮야	디〮야	디야	디야
+dò	1	1	do	d||o|||TL	도	도	도	도
+dògo	1	2	dogo	d||o|||TL ɡ||o|||T0	도고	도고	도고	도고
+dòn	30	1	don	d||o||~|TL	도	동	도	동
+dòni	1	2	doni	d||o|||TL n||i|||T0	도니	도니	도니	도니
+dón	4	1	don	d||o||~|TH	도〮	동〮	도	동
+dùgu	39	2	dugu	d||u|||TL ɡ||u|||T0	두구	두구	두구	두구
+dùguba	1	3	duguba	d||u|||TL ɡ||u|||T0 b||a|||T0	두구바	두구바	두구바	두구바
+dùgujɛ	3	3	dugujɛ	d||u|||TL ɡ||u|||T0 dʒ||ɛ|||T0	두구재	두구재	두구재	두구재
+dùgukolo	3	4	dugukolo	d||u|||TL ɡ||u|||T0 k||o|||T0 l||o|||T0	두구꼴로	두구꼴로	두구꼴로	두구꼴로
+dùgumasa	3	4	dugumasa	d||u|||TL ɡ||u|||T0 m||a|||T0 s||a|||T0	두구마사	두구마사	두구마사	두구마사
+dùgutilama	3	5	dugutilama	d||u|||TL ɡ||u|||T0 t||i|||T0 l||a|||T0 m||a|||T0	두구띨라마	두구띨라마	두구띨라마	두구띨라마
+dùlɔki	3	3	dulɔki	d||u|||TL l||ɔ|||T0 k||i|||T0	둘ᄅᆞ끼	둘ᄅᆞ끼	둘로끼	둘로끼
+dùn	11	1	dun	d||u||~|TL	두	둥	두	둥
+dú	3	1	du	d||u|||TH	두〮	두〮	두	두
+dúkɛnɛ	1	3	dukɛnɛ	d||u|||TH k||ɛ|||T0 n||ɛ|||T0	두〮깨내	두〮깨내	두깨내	두깨내
+dúmuni	16	3	dumuni	d||u|||TH m||u|||T0 n||i|||T0	두〮무니	두〮무니	두무니	두무니
+dún	61	1	dun	d||u||~|TH	두〮	둥〮	두	둥
+dúniya	1	3	duniya	d||u|||TH n||i|||T0 |j|a|||T0	두〮니야	두〮니야	두니야	두니야
+dɔ̀lɔmin	2	3	dɔlɔmin	d||ɔ|||TL l||ɔ|||T0 m||i||~|T0	ᄃᆞᆯᄅᆞ미	ᄃᆞᆯᄅᆞ밍	돌로미	돌로밍
+dɔ̀n	2	1	dɔn	d||ɔ||~|TL	ᄃᆞ	ᄃᆞᆼ	도	동
+dɔ̀nkili	2	3	dɔnkili	d||ɔ||~|TL k||i|||T0 l||i|||T0	ᄃᆞ낄리	ᄃᆞᆼ낄리	도낄리	동낄리
+dɔ́	66	1	dɔ	d||ɔ|||TH	ᄃᆞ〮	ᄃᆞ〮	도	도
+dɔ́gɔ	25	2	dɔgɔ	d||ɔ|||TH ɡ||ɔ|||T0	ᄃᆞ〮ᄀᆞ	ᄃᆞ〮ᄀᆞ	도고	도고
+dɔ́gɔnin	8	3	dɔgɔnin	d||ɔ|||TH ɡ||ɔ|||T0 n||i||~|T0	ᄃᆞ〮ᄀᆞ니	ᄃᆞ〮ᄀᆞ닝	도고니	도고닝
+dɔ́gɔɲini	1	4	dɔgɔɲini	d||ɔ|||TH ɡ||ɔ|||T0 ɲ||i|||T0 n||i|||T0	ᄃᆞ〮ᄀᆞ니니	ᄃᆞ〮ᄀᆞ니니	도고니니	도고니니
+dɔ́gɔɲiniyɔrɔ	1	6	dɔgɔɲiniyɔrɔ	d||ɔ|||TH ɡ||ɔ|||T0 ɲ||i|||T0 n||i|||T0 |j|ɔ|||T0 ɾ||ɔ|||T0	ᄃᆞ〮ᄀᆞ니니ᄋᆝᄅᆞ	ᄃᆞ〮ᄀᆞ니니ᄋᆝᄅᆞ	도고니니요로	도고니니요로
+dɔ́gɔɲíniyɔ́rɔ	2	6	dɔgɔɲiniyɔrɔ	d||ɔ|||TH ɡ||ɔ|||T0 ɲ||i|||TH n||i|||T0 |j|ɔ|||TH ɾ||ɔ|||T0	ᄃᆞ〮ᄀᆞ니〮니ᄋᆝ〮ᄅᆞ	ᄃᆞ〮ᄀᆞ니〮니ᄋᆝ〮ᄅᆞ	도고니니요로	도고니니요로
+dɔ́n	13	1	dɔn	d||ɔ||~|TH	ᄃᆞ〮	ᄃᆞᆼ〮	도	동
+dɔ́rɔn	22	2	dɔrɔn	d||ɔ|||TH ɾ||ɔ||~|T0	ᄃᆞ〮ᄅᆞ	ᄃᆞ〮ᄅᆞᆼ	도로	도롱
+dɔ́ɔnin	6	2	dɔɔnin	d||ɔ|L||TH,0 n||i||~|T0	ᄃᆞ〮니	ᄃᆞ〮<small>ᄋᆞ</small>닝	도니	도<small>오</small>닝
+dɛ́	31	1	dɛ	d||ɛ|||TH	대〮	대〮	대	대
+dɛ́ndɛ	1	2	dɛndɛ	d||ɛ||~|TH d||ɛ|||T0	대〮대	댕〮대	대대	댕대
+dɛ́rɛn	13	2	dɛrɛn	d||ɛ|||TH ɾ||ɛ||~|T0	대〮래	대〮랭	대래	대랭
+dɛ́sɛ	1	2	dɛsɛ	d||ɛ|||TH s||ɛ|||T0	대〮새	대〮새	대새	대새
+epi	1	2	epi	||e|||T0 p||i|||T0	에삐	에삐	에삐	에삐
+fà	27	1	fa	f||a|||TL	ᅗᅡ	ᅗᅡ	파	파
+fàama	6	2	faama	f||a|L||TL,0 m||a|||T0	ᅗᅡ마	ᅗᅡ<small>아</small>마	파마	파<small>아</small>마
+fàamuya	2	3	faamuya	f||a|L||TL,0 m||u|||T0 |j|a|||T0	ᅗᅡ무야	ᅗᅡ<small>아</small>무야	파무야	파<small>아</small>무야
+fàga	19	2	faga	f||a|||TL ɡ||a|||T0	ᅗᅡ가	ᅗᅡ가	파가	파가
+fàkɛ	2	2	fakɛ	f||a|||TL k||ɛ|||T0	ᅗᅡ깨	ᅗᅡ깨	파깨	파깨
+fàlen	2	2	falen	f||a|||TL l||e||~|T0	ᅗᅡᆯ레	ᅗᅡᆯ렝	팔레	팔렝
+fàn	1	1	fan	f||a||~|TL	ᅗᅡ	ᅗᅡᆼ	파	팡
+fàra	2	2	fara	f||a|||TL ɾ||a|||T0	ᅗᅡ라	ᅗᅡ라	파라	파라
+fàso	1	2	faso	f||a|||TL s||o|||T0	ᅗᅡ소	ᅗᅡ소	파소	파소
+fá	23	1	fa	f||a|||TH	ᅗᅡ〮	ᅗᅡ〮	파	파
+fájiri	2	3	fajiri	f||a|||TH dʒ||i|||T0 ɾ||i|||T0	ᅗᅡ〮지리	ᅗᅡ〮지리	파지리	파지리
+fán	1	1	fan	f||a||~|TH	ᅗᅡ〮	ᅗᅡᆼ〮	파	팡
+fána	63	2	fana	f||a|||TH n||a|||T0	ᅗᅡ〮나	ᅗᅡ〮나	파나	파나
+fìla	22	2	fila	f||i|||TL l||a|||T0	ᅗᅵᆯ라	ᅗᅵᆯ라	필라	필라
+fìlanan	1	3	filanan	f||i|||TL l||a|||T0 n||a||~|T0	ᅗᅵᆯ라나	ᅗᅵᆯ라낭	필라나	필라낭
+fìli	3	2	fili	f||i|||TL l||i|||T0	ᅗᅵᆯ리	ᅗᅵᆯ리	필리	필리
+fìn	1	1	fin	f||i||~|TL	ᅗᅵ	ᅗᅵᆼ	피	핑
+fìniko	2	3	finiko	f||i|||TL n||i|||T0 k||o|||T0	ᅗᅵ니꼬	ᅗᅵ니꼬	피니꼬	피니꼬
+fílen	17	2	filen	f||i|||TH l||e||~|T0	ᅗᅵᆯ〮레	ᅗᅵᆯ〮렝	필레	필렝
+fílɛ	19	2	filɛ	f||i|||TH l||ɛ|||T0	ᅗᅵᆯ〮래	ᅗᅵᆯ〮래	필래	필래
+fíyentɔ	1	3	fiyentɔ	f||i|||TH |j|e||~|T0 t||ɔ|||T0	ᅗᅵ〮예ᄄᆞ	ᅗᅵ〮옝ᄄᆞ	피예또	피옝또
+fíyentɔjigin	1	5	fiyentɔjigin	f||i|||TH |j|e||~|T0 t||ɔ|||T0 dʒ||i|||T0 ɡ||i||~|T0	ᅗᅵ〮예ᄄᆞ지기	ᅗᅵ〮옝ᄄᆞ지깅	피예또지기	피옝또지깅
+fíyɛn	2	2	fiyɛn	f||i|||TH |j|ɛ||~|T0	ᅗᅵ〮얘	ᅗᅵ〮얭	피얘	피얭
+fò	1	1	fo	f||o|||TL	ᅗᅩ	ᅗᅩ	포	포
+fòli	1	2	foli	f||o|||TL l||i|||T0	ᅗᅩᆯ리	ᅗᅩᆯ리	폴리	폴리
+fòro	2	2	foro	f||o|||TL ɾ||o|||T0	ᅗᅩ로	ᅗᅩ로	포로	포로
+fòronto	1	3	foronto	f||o|||TL ɾ||o||~|T0 t||o|||T0	ᅗᅩ로또	ᅗᅩ롱또	포로또	포롱또
+fó	44	1	fo	f||o|||TH	ᅗᅩ〮	ᅗᅩ〮	포	포
+fósi	2	2	fosi	f||o|||TH s||i|||T0	ᅗᅩ〮시	ᅗᅩ〮시	포시	포시
+fóyi	4	2	foyi	f||o|||TH |j|i|||T0	ᅗᅩ〮이	ᅗᅩ〮이	포이	포이
+fóyì	1	2	foyi	f||o|||TH |j|i|||TL	ᅗᅩ〮이	ᅗᅩ〮이	포이	포이
+fù	1	1	fu	f||u|||TL	ᅗᅮ	ᅗᅮ	푸	푸
+fùruba	1	3	furuba	f||u|||TL ɾ||u|||T0 b||a|||T0	ᅗᅮ루바	ᅗᅮ루바	푸루바	푸루바
+fúra	12	2	fura	f||u|||TH ɾ||a|||T0	ᅗᅮ〮라	ᅗᅮ〮라	푸라	푸라
+fúrakɛ	4	3	furakɛ	f||u|||TH ɾ||a|||T0 k||ɛ|||T0	ᅗᅮ〮라깨	ᅗᅮ〮라깨	푸라깨	푸라깨
+fúrakɛli	1	4	furakɛli	f||u|||TH ɾ||a|||T0 k||ɛ|||T0 l||i|||T0	ᅗᅮ〮라깰리	ᅗᅮ〮라깰리	푸라깰리	푸라깰리
+fúran	1	2	furan	f||u|||TH ɾ||a||~|T0	ᅗᅮ〮라	ᅗᅮ〮랑	푸라	푸랑
+fúru	18	2	furu	f||u|||TH ɾ||u|||T0	ᅗᅮ〮루	ᅗᅮ〮루	푸루	푸루
+fɔ̀nhɔn	9	2	fɔnhɔn	f||ɔ||~|TL h||ɔ||~|T0	ᅗᆞᄒᆞ	ᅗᆞᆼᄒᆞᆼ	포호	퐁홍
+fɔ́	70	1	fɔ	f||ɔ|||TH	ᅗᆞ〮	ᅗᆞ〮	포	포
+fɔ́cogo	1	3	fɔcogo	f||ɔ|||TH tʃ||o|||T0 ɡ||o|||T0	ᅗᆞ〮쪼고	ᅗᆞ〮쪼고	포쪼고	포쪼고
+fɔ́lɔ	5	2	fɔlɔ	f||ɔ|||TH l||ɔ|||T0	ᅗᆞᆯ〮ᄅᆞ	ᅗᆞᆯ〮ᄅᆞ	폴로	폴로
+fɔ́lɔfɔlɔ	1	4	fɔlɔfɔlɔ	f||ɔ|||TH l||ɔ|||T0 f||ɔ|||T0 l||ɔ|||T0	ᅗᆞᆯ〮ᄅᆞᅗᆞᆯᄅᆞ	ᅗᆞᆯ〮ᄅᆞᅗᆞᆯᄅᆞ	폴로폴로	폴로폴로
+fɛ̀	69	1	fɛ	f||ɛ|||TL	ᅗᅢ	ᅗᅢ	패	패
+fɛ̀ɛrɛ	1	2	fɛɛrɛ	f||ɛ|L||TL,0 ɾ||ɛ|||T0	ᅗᅢ래	ᅗᅢ<small>애</small>래	패래	패<small>애</small>래
+fɛ́n	12	1	fɛn	f||ɛ||~|TH	ᅗᅢ〮	ᅗᅢᆼ〮	패	팽
+fɛ́nkɛ	1	2	fɛnkɛ	f||ɛ||~|TH k||ɛ|||T0	ᅗᅢ〮깨	ᅗᅢᆼ〮깨	패깨	팽깨
+gàlomuso	6	4	galomuso	ɡ||a|||TL l||o|||T0 m||u|||T0 s||o|||T0	갈로무소	갈로무소	갈로무소	갈로무소
+gáari	4	2	gaari	ɡ||a|L||TH,0 ɾ||i|||T0	가〮리	가〮<small>아</small>리	가리	가<small>아</small>리
+gánsan	3	2	gansan	ɡ||a||~|TH s||a||~|T0	가〮사	강〮상	가사	강상
+gèniju	3	3	geniju	ɡ||e|||TL n||i|||T0 dʒ||u|||T0	게니주	게니주	게니주	게니주
+gírin	1	2	girin	ɡ||i|||TH ɾ||i||~|T0	기〮리	기〮링	기리	기링
+gòsi	2	2	gosi	ɡ||o|||TL s||i|||T0	고시	고시	고시	고시
+gùrubaguruba	1	6	gurubaguruba	ɡ||u|||TL ɾ||u|||T0 b||a|||T0 ɡ||u|||T0 ɾ||u|||T0 b||a|||T0	구루바구루바	구루바구루바	구루바구루바	구루바구루바
+gɔ̀tɛ	2	2	gɔtɛ	ɡ||ɔ|||TL t||ɛ|||T0	ᄀᆞ때	ᄀᆞ때	고때	고때
+gɔ̀tɛmuso	3	4	gɔtɛmuso	ɡ||ɔ|||TL t||ɛ|||T0 m||u|||T0 s||o|||T0	ᄀᆞ때무소	ᄀᆞ때무소	고때무소	고때무소
+gɛ̀lɛn	3	2	gɛlɛn	ɡ||ɛ|||TL l||ɛ||~|T0	갤래	갤랭	갤래	갤랭
+gɛ̀rɛ	2	2	gɛrɛ	ɡ||ɛ|||TL ɾ||ɛ|||T0	개래	개래	개래	개래
+gɛ́n	29	1	gɛn	ɡ||ɛ||~|TH	개〮	갱〮	개	갱
+gɛ́ngɛn	1	2	gɛngɛn	ɡ||ɛ||~|TH ɡ||ɛ||~|T0	개〮개	갱〮갱	개개	갱갱
+hàramuya	1	4	haramuya	h||a|||TL ɾ||a|||T0 m||u|||T0 |j|a|||T0	하라무야	하라무야	하라무야	하라무야
+háli	2	2	hali	h||a|||TH l||i|||T0	할〮리	할〮리	할리	할리
+hálì	3	2	hali	h||a|||TH l||i|||TL	할〮리	할〮리	할리	할리
+hán	2	1	han	h||a||~|TH	하〮	항〮	하	항
+hén	1	1	hen	h||e||~|TH	헤〮	헹〮	헤	헹
+hɛ̀n	1	1	hɛn	h||ɛ||~|TL	해	행	해	행
+hɛ́ra	3	2	hɛra	h||ɛ|||TH ɾ||a|||T0	해〮라	해〮라	해라	해라
+hɛ́rɛ	1	2	hɛrɛ	h||ɛ|||TH ɾ||ɛ|||T0	해〮래	해〮래	해래	해래
+jàa	13	1	jaa	dʒ||a|L||TL,0	자	자<small>아</small>	자	자<small>아</small>
+jàlan	3	2	jalan	dʒ||a|||TL l||a||~|T0	잘라	잘랑	잘라	잘랑
+jàlenba	1	3	jalenba	dʒ||a|||TL l||e||~|T0 b||a|||T0	잘레바	잘렝바	잘레바	잘렝바
+jàma	1	2	jama	dʒ||a|||TL m||a|||T0	자마	자마	자마	자마
+jàmanatigi	10	5	jamanatigi	dʒ||a|||TL m||a|||T0 n||a|||T0 t||i|||T0 ɡ||i|||T0	자마나띠기	자마나띠기	자마나띠기	자마나띠기
+jàmani	1	3	jamani	dʒ||a|||TL m||a|||T0 n||i|||T0	자마니	자마니	자마니	자마니
+jànya	1	2	janya	dʒ||a||~|TL |j|a|||T0	자야	장야	자야	장야
+jèli	4	2	jeli	dʒ||e|||TL l||i|||T0	젤리	젤리	젤리	젤리
+jèlikɛ	8	3	jelikɛ	dʒ||e|||TL l||i|||T0 k||ɛ|||T0	젤리깨	젤리깨	젤리깨	젤리깨
+jèni	7	2	jeni	dʒ||e|||TL n||i|||T0	제니	제니	제니	제니
+jéle	1	2	jele	dʒ||e|||TH l||e|||T0	젤〮레	젤〮레	젤레	젤레
+jìgin	6	2	jigin	dʒ||i|||TL ɡ||i||~|T0	지기	지깅	지기	지깅
+jìra	3	2	jira	dʒ||i|||TL ɾ||a|||T0	지라	지라	지라	지라
+jí	24	1	ji	dʒ||i|||TH	지〮	지〮	지	지
+jínɛ	2	2	jinɛ	dʒ||i|||TH n||ɛ|||T0	지〮내	지〮내	지내	지내
+jínɛjugu	1	4	jinɛjugu	dʒ||i|||TH n||ɛ|||T0 dʒ||u|||T0 ɡ||u|||T0	지〮내주구	지〮내주구	지내주구	지내주구
+jínɛmuso	8	4	jinɛmuso	dʒ||i|||TH n||ɛ|||T0 m||u|||T0 s||o|||T0	지〮내무소	지〮내무소	지내무소	지내무소
+jínɛmusokɔrɔba	3	7	jinɛmusokɔrɔba	dʒ||i|||TH n||ɛ|||T0 m||u|||T0 s||o|||T0 k||ɔ|||T0 ɾ||ɔ|||T0 b||a|||T0	지〮내무소ᄁᆞᄅᆞ바	지〮내무소ᄁᆞᄅᆞ바	지내무소꼬로바	지내무소꼬로바
+jíri	13	2	jiri	dʒ||i|||TH ɾ||i|||T0	지〮리	지〮리	지리	지리
+jírisun	2	3	jirisun	dʒ||i|||TH ɾ||i|||T0 s||u||~|T0	지〮리수	지〮리숭	지리수	지리숭
+jùkɔrɔ	4	3	jukɔrɔ	dʒ||u|||TL k||ɔ|||T0 ɾ||ɔ|||T0	주ᄁᆞᄅᆞ	주ᄁᆞᄅᆞ	주꼬로	주꼬로
+jùkɔrɔla	1	4	jukɔrɔla	dʒ||u|||TL k||ɔ|||T0 ɾ||ɔ|||T0 l||a|||T0	주ᄁᆞᄅᆞᆯ라	주ᄁᆞᄅᆞᆯ라	주꼬롤라	주꼬롤라
+jùmɛn	1	2	jumɛn	dʒ||u|||TL m||ɛ||~|T0	주매	주맹	주매	주맹
+júgu	3	2	jugu	dʒ||u|||TH ɡ||u|||T0	주〮구	주〮구	주구	주구
+jɔ̀	5	1	jɔ	dʒ||ɔ|||TL	ᄌᆞ	ᄌᆞ	조	조
+jɔ̀n	6	1	jɔn	dʒ||ɔ||~|TL	ᄌᆞ	ᄌᆞᆼ	조	종
+jɔ̀nya	1	2	jɔnya	dʒ||ɔ||~|TL |j|a|||T0	ᄌᆞ야	ᄌᆞᆼ야	조야	종야
+jɔ́n	3	1	jɔn	dʒ||ɔ||~|TH	ᄌᆞ〮	ᄌᆞᆼ〮	조	종
+jɔ́nì	1	2	jɔni	dʒ||ɔ|||TH n||i|||TL	ᄌᆞ〮니	ᄌᆞ〮니	조니	조니
+jɔ́sɔn	1	2	jɔsɔn	dʒ||ɔ|||TH s||ɔ||~|T0	ᄌᆞ〮ᄉᆞ	ᄌᆞ〮ᄉᆞᆼ	조소	조송
+jɛ̀	1	1	jɛ	dʒ||ɛ|||TL	재	재	재	재
+jɛ́	11	1	jɛ	dʒ||ɛ|||TH	재〮	재〮	재	재
+jɛ́gɛ	7	2	jɛgɛ	dʒ||ɛ|||TH ɡ||ɛ|||T0	재〮개	재〮개	재개	재개
+jɛ́lenba	1	3	jɛlenba	dʒ||ɛ|||TH l||e||~|T0 b||a|||T0	잴〮레바	잴〮렝바	잴레바	잴렝바
+ka	575	1	ka	k||a|||T0	까	까	까	까
+kà	1	1	ka	k||a|||TL	까	까	까	까
+kàbini	9	3	kabini	k||a|||TL b||i|||T0 n||i|||T0	까비니	까비니	까비니	까비니
+kàla	2	2	kala	k||a|||TL l||a|||T0	깔라	깔라	깔라	깔라
+kàlakari	14	4	kalakari	k||a|||TL l||a|||T0 k||a|||T0 ɾ||i|||T0	깔라까리	깔라까리	깔라까리	깔라까리
+kàlakariyɔrɔ	1	6	kalakariyɔrɔ	k||a|||TL l||a|||T0 k||a|||T0 ɾ||i|||T0 |j|ɔ|||T0 ɾ||ɔ|||T0	깔라까리ᄋᆝᄅᆞ	깔라까리ᄋᆝᄅᆞ	깔라까리요로	깔라까리요로
+kàlama	1	3	kalama	k||a|||TL l||a|||T0 m||a|||T0	깔라마	깔라마	깔라마	깔라마
+kàn	48	1	kan	k||a||~|TL	까	깡	까	깡
+kàna	12	2	kana	k||a|||TL n||a|||T0	까나	까나	까나	까나
+kànliba	6	3	kanliba	k||a||~|TL l||i|||T0 b||a|||T0	깔리바	깡리바	깔리바	깡리바
+kàrafe	1	3	karafe	k||a|||TL ɾ||a|||T0 f||e|||T0	까라ᅗᅦ	까라ᅗᅦ	까라페	까라페
+kàsi	13	2	kasi	k||a|||TL s||i|||T0	까시	까시	까시	까시
+kàso	2	2	kaso	k||a|||TL s||o|||T0	까소	까소	까소	까소
+ká	60	1	ka	k||a|||TH	까〮	까〮	까	까
+kába	15	2	kaba	k||a|||TH b||a|||T0	까〮바	까〮바	까바	까바
+kábako	1	3	kabako	k||a|||TH b||a|||T0 k||o|||T0	까〮바꼬	까〮바꼬	까바꼬	까바꼬
+kála	11	2	kala	k||a|||TH l||a|||T0	깔〮라	깔〮라	깔라	깔라
+kámalenkɔrɔ	1	5	kamalenkɔrɔ	k||a|||TH m||a|||T0 l||e||~|T0 k||ɔ|||T0 ɾ||ɔ|||T0	까〮말레ᄁᆞᄅᆞ	까〮말렝ᄁᆞᄅᆞ	까말레꼬로	까말렝꼬로
+kámà	4	2	kama	k||a|||TH m||a|||TL	까〮마	까〮마	까마	까마
+kán	2	1	kan	k||a||~|TH	까〮	깡〮	까	깡
+kántigɛ	1	3	kantigɛ	k||a||~|TH t||i|||T0 ɡ||ɛ|||T0	까〮띠개	깡〮띠개	까띠개	깡띠개
+kánto	15	2	kanto	k||a||~|TH t||o|||T0	까〮또	깡〮또	까또	깡또
+kári	10	2	kari	k||a|||TH ɾ||i|||T0	까〮리	까〮리	까리	까리
+kègunman	1	3	kegunman	k||e|||TL ɡ||u||~|T0 m||a||~|T0	께구마	께궁망	께구마	께궁망
+kègunya	4	3	kegunya	k||e|||TL ɡ||u||~|T0 |j|a|||T0	께구야	께궁야	께구야	께궁야
+kélen	44	2	kelen	k||e|||TH l||e||~|T0	껠〮레	껠〮렝	껠레	껠렝
+kìsɛ	1	2	kisɛ	k||i|||TL s||ɛ|||T0	끼새	끼새	끼새	끼새
+kíli	1	2	kili	k||i|||TH l||i|||T0	낄〮리	낄〮리	낄리	낄리
+kín	1	1	kin	k||i||~|TH	끼〮	낑〮	끼	낑
+kísi	2	2	kisi	k||i|||TH s||i|||T0	끼〮시	끼〮시	끼시	끼시
+kò	20	1	ko	k||o|||TL	꼬	꼬	꼬	꼬
+kòlon	2	2	kolon	k||o|||TL l||o||~|T0	꼴로	꼴롱	꼴로	꼴롱
+kòlonkala	2	4	kolonkala	k||o|||TL l||o||~|T0 k||a|||T0 l||a|||T0	꼴로깔라	꼴롱깔라	꼴로깔라	꼴롱깔라
+kó	619	1	ko	k||o|||TH	꼬〮	꼬〮	꼬	꼬
+kógo	1	2	kogo	k||o|||TH ɡ||o|||T0	꼬〮고	꼬〮고	꼬고	꼬고
+kólo	4	2	kolo	k||o|||TH l||o|||T0	꼴〮로	꼴〮로	꼴로	꼴로
+kólon	1	2	kolon	k||o|||TH l||o||~|T0	꼴〮로	꼴〮롱	꼴로	꼴롱
+kómi	4	2	komi	k||o|||TH m||i|||T0	꼬〮미	꼬〮미	꼬미	꼬미
+kósɛbɛ	5	3	kosɛbɛ	k||o|||TH s||ɛ|||T0 b||ɛ|||T0	꼬〮새배	꼬〮새배	꼬새배	꼬새배
+kóyi	1	2	koyi	k||o|||TH |j|i|||T0	꼬〮이	꼬〮이	꼬이	꼬이
+kùn	16	1	kun	k||u||~|TL	꾸	꿍	꾸	꿍
+kùnbɛ̀n	3	2	kunbɛn	k||u||~|TL b||ɛ||~|TL	꾸배	꿍뱅	꾸배	꿍뱅
+kùnjɛ	8	2	kunjɛ	k||u||~|TL dʒ||ɛ|||T0	꾸재	꿍재	꾸재	꿍재
+kùnkolo	13	3	kunkolo	k||u||~|TL k||o|||T0 l||o|||T0	꾸꼴로	꿍꼴로	꾸꼴로	꿍꼴로
+kùnna	1	2	kunna	k||u||~|TL n_woloso||a|||T0	꾸나	꿍나	꾸나	꿍나
+kùnná	1	2	kunna	k||u||~|TL n_woloso||a|||TH	꾸나〮	꿍나〮	꾸나	꿍나
+kùnsigi	1	3	kunsigi	k||u||~|TL s||i|||T0 ɡ||i|||T0	꾸시기	꿍시기	꾸시기	꿍시기
+kùnun	1	2	kunun	k||u|||TL n||u||~|T0	꾸누	꾸눙	꾸누	꾸눙
+kùru	1	2	kuru	k||u|||TL ɾ||u|||T0	꾸루	꾸루	꾸루	꾸루
+kùrun	3	2	kurun	k||u|||TL ɾ||u||~|T0	꾸루	꾸룽	꾸루	꾸룽
+kú	1	1	ku	k||u|||TH	꾸〮	꾸〮	꾸	꾸
+kúle	2	2	kule	k||u|||TH l||e|||T0	꿀〮레	꿀〮레	꿀레	꿀레
+kúma	20	2	kuma	k||u|||TH m||a|||T0	꾸〮마	꾸〮마	꾸마	꾸마
+kúngo	5	2	kungo	k||u||~|TH ɡ||o|||T0	꾸〮고	꿍〮고	꾸고	꿍고
+kúngokolon	1	4	kungokolon	k||u||~|TH ɡ||o|||T0 k||o|||T0 l||o||~|T0	꾸〮고꼴로	꿍〮고꼴롱	꾸고꼴로	꿍고꼴롱
+kúngowùlu	1	4	kungowulu	k||u||~|TH ɡ||o|||T0 |w|u|||TL l||u|||T0	꾸〮고울루	꿍〮고울루	꾸고울루	꿍고울루
+kúnun	1	2	kunun	k||u|||TH n||u||~|T0	꾸〮누	꾸〮눙	꾸누	꾸눙
+kúra	2	2	kura	k||u|||TH ɾ||a|||T0	꾸〮라	꾸〮라	꾸라	꾸라
+kúrakúra	1	4	kurakura	k||u|||TH ɾ||a|||T0 k||u|||TH ɾ||a|||T0	꾸〮라꾸〮라	꾸〮라꾸〮라	꾸라꾸라	꾸라꾸라
+kɔ̀	3	1	kɔ	k||ɔ|||TL	ᄁᆞ	ᄁᆞ	꼬	꼬
+kɔ̀gɔ	9	2	kɔgɔ	k||ɔ|||TL ɡ||ɔ|||T0	ᄁᆞᄀᆞ	ᄁᆞᄀᆞ	꼬고	꼬고
+kɔ̀gɔji	11	3	kɔgɔji	k||ɔ|||TL ɡ||ɔ|||T0 dʒ||i|||T0	ᄁᆞᄀᆞ지	ᄁᆞᄀᆞ지	꼬고지	꼬고지
+kɔ̀lɔn	7	2	kɔlɔn	k||ɔ|||TL l||ɔ||~|T0	ᄁᆞᆯᄅᆞ	ᄁᆞᆯᄅᆞᆼ	꼴로	꼴롱
+kɔ̀lɔsi	1	3	kɔlɔsi	k||ɔ|||TL l||ɔ|||T0 s||i|||T0	ᄁᆞᆯᄅᆞ시	ᄁᆞᆯᄅᆞ시	꼴로시	꼴로시
+kɔ̀mɔn	4	2	kɔmɔn	k||ɔ|||TL m||ɔ||~|T0	ᄁᆞᄆᆞ	ᄁᆞᄆᆞᆼ	꼬모	꼬몽
+kɔ̀ni	8	2	kɔni	k||ɔ|||TL n||i|||T0	ᄁᆞ니	ᄁᆞ니	꼬니	꼬니
+kɔ̀nɔ	24	2	kɔnɔ	k||ɔ|||TL n||ɔ|||T0	ᄁᆞᄂᆞ	ᄁᆞᄂᆞ	꼬노	꼬노
+kɔ̀nɔntɔn	7	3	kɔnɔntɔn	k||ɔ|||TL n||ɔ||~|T0 t||ɔ||~|T0	ᄁᆞᄂᆞᄄᆞ	ᄁᆞᄂᆞᆼᄄᆞᆼ	꼬노또	꼬농똥
+kɔ̀nɔ̀kɔ̀nɔ̀nin	1	5	kɔnɔkɔnɔnin	k||ɔ|||TL n||ɔ|||TL k||ɔ|||TL n||ɔ|||TL n||i||~|T0	ᄁᆞᄂᆞᄁᆞᄂᆞ니	ᄁᆞᄂᆞᄁᆞᄂᆞ닝	꼬노꼬노니	꼬노꼬노닝
+kɔ̀rɔ	4	2	kɔrɔ	k||ɔ|||TL ɾ||ɔ|||T0	ᄁᆞᄅᆞ	ᄁᆞᄅᆞ	꼬로	꼬로
+kɔ̀rɔkɛ	22	3	kɔrɔkɛ	k||ɔ|||TL ɾ||ɔ|||T0 k||ɛ|||T0	ᄁᆞᄅᆞ깨	ᄁᆞᄅᆞ깨	꼬로깨	꼬로깨
+kɔ́	24	1	kɔ	k||ɔ|||TH	ᄁᆞ〮	ᄁᆞ〮	꼬	꼬
+kɔ́fɛla	1	3	kɔfɛla	k||ɔ|||TH f||ɛ|||T0 l||a|||T0	ᄁᆞ〮ᅗᅢᆯ라	ᄁᆞ〮ᅗᅢᆯ라	꼬팰라	꼬팰라
+kɔ́fɛ̀	6	2	kɔfɛ	k||ɔ|||TH f||ɛ|||TL	ᄁᆞ〮ᅗᅢ	ᄁᆞ〮ᅗᅢ	꼬패	꼬패
+kɔ́nɔ	43	2	kɔnɔ	k||ɔ|||TH n||ɔ|||T0	ᄁᆞ〮ᄂᆞ	ᄁᆞ〮ᄂᆞ	꼬노	꼬노
+kɔ́nɔma	1	3	kɔnɔma	k||ɔ|||TH n||ɔ|||T0 m||a|||T0	ᄁᆞ〮ᄂᆞ마	ᄁᆞ〮ᄂᆞ마	꼬노마	꼬노마
+kɔ́rɔ	20	2	kɔrɔ	k||ɔ|||TH ɾ||ɔ|||T0	ᄁᆞ〮ᄅᆞ	ᄁᆞ〮ᄅᆞ	꼬로	꼬로
+kɔ́ɔri	1	2	kɔɔri	k||ɔ|L||TH,0 ɾ||i|||T0	ᄁᆞ〮리	ᄁᆞ〮<small>ᄋᆞ</small>리	꼬리	꼬<small>오</small>리
+kɔ́ɔrimúgu	4	4	kɔɔrimugu	k||ɔ|L||TH,0 ɾ||i|||T0 m||u|||TH ɡ||u|||T0	ᄁᆞ〮리무〮구	ᄁᆞ〮<small>ᄋᆞ</small>리무〮구	꼬리무구	꼬<small>오</small>리무구
+kɔ́ɔɲa	1	2	kɔɔɲa	k||ɔ|L||TH,0 ɲ||a|||T0	ᄁᆞ〮냐	ᄁᆞ〮<small>ᄋᆞ</small>냐	꼬냐	꼬<small>오</small>냐
+kɔ́ɲɛ	1	2	kɔɲɛ	k||ɔ|||TH ɲ||ɛ|||T0	ᄁᆞ〮냬	ᄁᆞ〮냬	꼬냬	꼬냬
+kɛ̀rɛ	2	2	kɛrɛ	k||ɛ|||TL ɾ||ɛ|||T0	깨래	깨래	깨래	깨래
+kɛ̀rɛfɛ̀	1	3	kɛrɛfɛ	k||ɛ|||TL ɾ||ɛ|||T0 f||ɛ|||TL	깨래ᅗᅢ	깨래ᅗᅢ	깨래패	깨래패
+kɛ́	96	1	kɛ	k||ɛ|||TH	깨〮	깨〮	깨	깨
+kɛ́ndɛ	1	2	kɛndɛ	k||ɛ||~|TH d||ɛ|||T0	깨〮대	깽〮대	깨대	깽대
+kɛ́nɛ	12	2	kɛnɛ	k||ɛ|||TH n||ɛ|||T0	깨〮내	깨〮내	깨내	깨내
+kɛ́nɛya	3	3	kɛnɛya	k||ɛ|||TH n||ɛ|||T0 |j|a|||T0	깨〮내야	깨〮내야	깨내야	깨내야
+kɛ́ra	1	2	kɛra	k||ɛ|||TH ɾ||a|||T0	깨〮라	깨〮라	깨라	깨라
+làfyɛ	1	2	lafyɛ	l||a|||TL f|j|ɛ|||T0	라ᅗᅤ	라ᅗᅤ	라퍠	라퍠
+lá	114	1	la	l||a|||TH	라〮	라〮	라	라
+lábɔ	5	2	labɔ	l||a|||TH b||ɔ|||T0	라〮ᄇᆞ	라〮ᄇᆞ	라보	라보
+lájìgin	4	3	lajigin	l||a|||TH dʒ||i|||TL ɡ||i||~|T0	라〮지기	라〮지깅	라지기	라지깅
+lájɛ	3	2	lajɛ	l||a|||TH dʒ||ɛ|||T0	라〮재	라〮재	라재	라재
+lámìnɛ	1	3	laminɛ	l||a|||TH m||i|||TL n||ɛ|||T0	라〮미내	라〮미내	라미내	라미내
+látila	1	3	latila	l||a|||TH t||i|||T0 l||a|||T0	라〮띨라	라〮띨라	라띨라	라띨라
+lènburu	2	3	lenburu	l||e||~|TL b||u|||T0 ɾ||u|||T0	레부루	렝부루	레부루	렝부루
+lìmɔgɔbarafa	1	6	limɔgɔbarafa	l||i|||TL m||ɔ|||T0 ɡ||ɔ|||T0 b||a|||T0 ɾ||a|||T0 f||a|||T0	리ᄆᆞᄀᆞ바라ᅗᅡ	리ᄆᆞᄀᆞ바라ᅗᅡ	리모고바라파	리모고바라파
+límɔgɔ	1	3	limɔgɔ	l||i|||TH m||ɔ|||T0 ɡ||ɔ|||T0	리〮ᄆᆞᄀᆞ	리〮ᄆᆞᄀᆞ	리모고	리모고
+límɔgɔbara	1	5	limɔgɔbara	l||i|||TH m||ɔ|||T0 ɡ||ɔ|||T0 b||a|||T0 ɾ||a|||T0	리〮ᄆᆞᄀᆞ바라	리〮ᄆᆞᄀᆞ바라	리모고바라	리모고바라
+límɔgɔbarafa	1	6	limɔgɔbarafa	l||i|||TH m||ɔ|||T0 ɡ||ɔ|||T0 b||a|||T0 ɾ||a|||T0 f||a|||T0	리〮ᄆᆞᄀᆞ바라ᅗᅡ	리〮ᄆᆞᄀᆞ바라ᅗᅡ	리모고바라파	리모고바라파
+lɔ́	1	1	lɔ	l||ɔ|||TH	ᄅᆞ〮	ᄅᆞ〮	로	로
+ma	72	1	ma	m||a|||T0	마	마	마	마
+mun	1	1	mun	m||u||~|T0	무	뭉	무	뭉
+mà	93	1	ma	m||a|||TL	마	마	마	마
+màa	6	1	maa	m||a|L||TL,0	마	마<small>아</small>	마	마<small>아</small>
+màaninfin	5	3	maaninfin	m||a|L||TL,0 n||i||~|T0 f||i||~|T0	마니ᅗᅵ	마<small>아</small>닝ᅗᅵᆼ	마니피	마<small>아</small>닝핑
+màfilɛ	1	3	mafilɛ	m||a|||TL f||i|||T0 l||ɛ|||T0	마ᅗᅵᆯ래	마ᅗᅵᆯ래	마필래	마필래
+màgo	1	2	mago	m||a|||TL ɡ||o|||T0	마고	마고	마고	마고
+màgɔ̀si	1	3	magɔsi	m||a|||TL ɡ||ɔ|||TL s||i|||T0	마ᄀᆞ시	마ᄀᆞ시	마고시	마고시
+màjìra	1	3	majira	m||a|||TL dʒ||i|||TL ɾ||a|||T0	마지라	마지라	마지라	마지라
+màsa	8	2	masa	m||a|||TL s||a|||T0	마사	마사	마사	마사
+màsakɛ	4	3	masakɛ	m||a|||TL s||a|||T0 k||ɛ|||T0	마사깨	마사깨	마사깨	마사깨
+màsaso	5	3	masaso	m||a|||TL s||a|||T0 s||o|||T0	마사소	마사소	마사소	마사소
+má	20	1	ma	m||a|||TH	마〮	마〮	마	마
+máma	9	2	mama	m||a|||TH m||a|||T0	마〮마	마〮마	마마	마마
+mán	1	1	man	m||a||~|TH	마〮	망〮	마	망
+mána	9	2	mana	m||a|||TH n||a|||T0	마〮나	마〮나	마나	마나
+mángala	1	3	mangala	m||a||~|TH ɡ||a|||T0 l||a|||T0	마〮갈라	망〮갈라	마갈라	망갈라
+máŋala	3	3	maŋala	m||a|||TH ŋ||a|||T0 l||a|||T0	마〮ᅌᅡᆯ라	마〮ᅌᅡᆯ라	마알라	마알라
+mè	2	1	me	m||e|||TL	메	메	메	메
+mìn	3	1	min	m||i||~|TL	미	밍	미	밍
+mìnnɔgɔ	2	3	minnɔgɔ	m||i||~|TL n_woloso||ɔ|||T0 ɡ||ɔ|||T0	미ᄂᆞᄀᆞ	밍ᄂᆞᄀᆞ	미노고	밍노고
+mìnɛ	30	2	minɛ	m||i|||TL n||ɛ|||T0	미내	미내	미내	미내
+mìnɛn	1	2	minɛn	m||i|||TL n||ɛ||~|T0	미내	미냉	미내	미냉
+mìsi	1	2	misi	m||i|||TL s||i|||T0	미시	미시	미시	미시
+mín	54	1	min	m||i||~|TH	미〮	밍〮	미	밍
+míniɲan	9	3	miniɲan	m||i|||TH n||i|||T0 ɲ||a||~|T0	미〮니냐	미〮니냥	미니냐	미니냥
+mínkɛ	10	2	minkɛ	m||i||~|TH k||ɛ|||T0	미〮깨	밍〮깨	미깨	밍깨
+mîn	26	1	min	m||i||~|THL	미〮	밍〮	미	밍
+mùn	24	1	mun	m||u||~|TL	무	뭉	무	뭉
+mùnna	1	2	munna	m||u||~|TL n_woloso||a|||T0	무나	뭉나	무나	뭉나
+mùru	23	2	muru	m||u|||TL ɾ||u|||T0	무루	무루	무루	무루
+mùso	36	2	muso	m||u|||TL s||o|||T0	무소	무소	무소	무소
+mùsokɔrɔnin	5	5	musokɔrɔnin	m||u|||TL s||o|||T0 k||ɔ|||T0 ɾ||ɔ|||T0 n||i||~|T0	무소ᄁᆞᄅᆞ니	무소ᄁᆞᄅᆞ닝	무소꼬로니	무소꼬로닝
+múnumunu	1	4	munumunu	m||u|||TH n||u|||T0 m||u|||T0 n||u|||T0	무〮누무누	무〮누무누	무누무누	무누무누
+mɔ̀gɔ	20	2	mɔgɔ	m||ɔ|||TL ɡ||ɔ|||T0	ᄆᆞᄀᆞ	ᄆᆞᄀᆞ	모고	모고
+mɛ́n	5	1	mɛn	m||ɛ||~|TH	매〮	맹〮	매	맹
+mɛ́nɛku	2	3	mɛnɛku	m||ɛ|||TH n||ɛ|||T0 k||u|||T0	매〮내꾸	매〮내꾸	매내꾸	매내꾸
+mɛ́nɛmɛnɛ	1	4	mɛnɛmɛnɛ	m||ɛ|||TH n||ɛ|||T0 m||ɛ|||T0 n||ɛ|||T0	매〮내매내	매〮내매내	매내매내	매내매내
+mɛ́tɛmɛtɛ	2	4	mɛtɛmɛtɛ	m||ɛ|||TH t||ɛ|||T0 m||ɛ|||T0 t||ɛ|||T0	매〮때매때	매〮때매때	매때매때	매때매때
+na	5	1	na	n||a|||T0	나	나	나	나
+ncínin	1	3	ncinin	N|T0 tʃ||i|||TH n||i||~|T0	<small>ㄴ</small>찌〮니	<small>ㄴ</small>찌〮닝	<small>ㄴ</small>찌니	<small>ㄴ</small>찌닝
+ni	36	1	ni	n||i|||T0	니	니	니	니
+nkàlon	1	3	nkalon	N|T0 k||a|||TL l||o||~|T0	<small>ㄴ</small>깔로	<small>ㄴ</small>깔롱	<small>ㄴ</small>깔로	<small>ㄴ</small>깔롱
+nsíiri	1	3	nsiiri	N|T0 s||i|L||TH,0 ɾ||i|||T0	<small>ㄴ</small>시〮리	<small>ㄴ</small>시〮<small>이</small>리	<small>ㄴ</small>시리	<small>ㄴ</small>시<small>이</small>리
+nsíirin	4	3	nsiirin	N|T0 s||i|L||TH,0 ɾ||i||~|T0	<small>ㄴ</small>시〮리	<small>ㄴ</small>시〮<small>이</small>링	<small>ㄴ</small>시리	<small>ㄴ</small>시<small>이</small>링
+nsíirinnin	8	4	nsiirinnin	N|T0 s||i|L||TH,0 ɾ||i||~|T0 n_woloso||i||~|T0	<small>ㄴ</small>시〮리니	<small>ㄴ</small>시〮<small>이</small>링닝	<small>ㄴ</small>시리니	<small>ㄴ</small>시<small>이</small>링닝
+ntàlen	4	3	ntalen	N|T0 t||a|||TL l||e||~|T0	<small>ㄴ</small>딸레	<small>ㄴ</small>딸렝	<small>ㄴ</small>딸레	<small>ㄴ</small>딸렝
+ntàman	2	3	ntaman	N|T0 t||a|||TL m||a||~|T0	<small>ㄴ</small>따마	<small>ㄴ</small>따망	<small>ㄴ</small>따마	<small>ㄴ</small>따망
+nà	84	1	na	n||a|||TL	나	나	나	나
+nàamu	1	2	naamu	n||a|L||TL,0 m||u|||T0	나무	나<small>아</small>무	나무	나<small>아</small>무
+nàlen	1	2	nalen	n||a|||TL l||e||~|T0	날레	날렝	날레	날렝
+nàna	3	2	nana	n||a|||TL n||a|||T0	나나	나나	나나	나나
+ná	129	1	na	n||a|||TH	나〮	나〮	나	나
+né	54	1	ne	n||e|||TH	네〮	네〮	네	네
+nê	29	1	ne	n||e|||THL	네〮	네〮	네	네
+nìn	184	1	nin	n||i||~|TL	니	닝	니	닝
+ní	133	1	ni	n||i|||TH	니〮	니〮	니	니
+nùgurɛ	1	3	nugurɛ	n||u|||TL ɡ||u|||T0 ɾ||ɛ|||T0	누구래	누구래	누구래	누구래
+nùmukɛ	3	3	numukɛ	n||u|||TL m||u|||T0 k||ɛ|||T0	누무깨	누무깨	누무깨	누무깨
+nùmukɛkakilitigɛ	1	8	numukɛkakilitigɛ	n||u|||TL m||u|||T0 k||ɛ|||T0 k||a|||T0 k||i|||T0 l||i|||T0 t||i|||T0 ɡ||ɛ|||T0	누무깨까낄리띠개	누무깨까낄리띠개	누무깨까낄리띠개	누무깨까낄리띠개
+nùmukɛkíli	1	5	numukɛkili	n||u|||TL m||u|||T0 k||ɛ|||T0 k||i|||TH l||i|||T0	누무깨낄〮리	누무깨낄〮리	누무깨낄리	누무깨낄리
+nɔ̀	6	1	nɔ	n||ɔ|||TL	ᄂᆞ	ᄂᆞ	노	노
+nɔ̀fɛ	1	2	nɔfɛ	n||ɔ|||TL f||ɛ|||T0	ᄂᆞᅗᅢ	ᄂᆞᅗᅢ	노패	노패
+nɔ̀fɛ̀	4	2	nɔfɛ	n||ɔ|||TL f||ɛ|||TL	ᄂᆞᅗᅢ	ᄂᆞᅗᅢ	노패	노패
+nɔ̀gɔya	1	3	nɔgɔya	n||ɔ|||TL ɡ||ɔ|||T0 |j|a|||T0	ᄂᆞᄀᆞ야	ᄂᆞᄀᆞ야	노고야	노고야
+nɔ́rɔ	1	2	nɔrɔ	n||ɔ|||TH ɾ||ɔ|||T0	ᄂᆞ〮ᄅᆞ	ᄂᆞ〮ᄅᆞ	노로	노로
+nɛ̀gɛ	2	2	nɛgɛ	n||ɛ|||TL ɡ||ɛ|||T0	내개	내개	내개	내개
+nɛ́gɛn	1	2	nɛgɛn	n||ɛ|||TH ɡ||ɛ||~|T0	내〮개	내〮갱	내개	내갱
+nɛ́nɛ	2	2	nɛnɛ	n||ɛ|||TH n||ɛ|||T0	내〮내	내〮내	내내	내내
+pá	1	1	pa	p||a|||TH	빠〮	빠〮	빠	빠
+pán	2	1	pan	p||a||~|TH	빠〮	빵〮	빠	빵
+pári	1	2	pari	p||a|||TH ɾ||i|||T0	빠〮리	빠〮리	빠리	빠리
+páyi	1	2	payi	p||a|||TH |j|i|||T0	빠〮이	빠〮이	빠이	빠이
+pí	1	1	pi	p||i|||TH	삐〮	삐〮	삐	삐
+pó	1	1	po	p||o|||TH	뽀〮	뽀〮	뽀	뽀
+póyi	1	2	poyi	p||o|||TH |j|i|||T0	뽀〮이	뽀〮이	뽀이	뽀이
+rá	1	1	ra	ɾ||a|||TH	라〮	라〮	라	라
+rɔ́	9	1	rɔ	ɾ||ɔ|||TH	ᄅᆞ〮	ᄅᆞ〮	로	로
+syɛ̀	1	1	syɛ	s|j|ɛ|||TL	섀	섀	섀	섀
+syɛ̀fan	10	2	syɛfan	s|j|ɛ|||TL f||a||~|T0	섀ᅗᅡ	섀ᅗᅡᆼ	섀파	섀팡
+syɛ́n	1	1	syɛn	s|j|ɛ||~|TH	섀〮	섕〮	섀	섕
+sà	8	1	sa	s||a|||TL	사	사	사	사
+sàba	6	2	saba	s||a|||TL b||a|||T0	사바	사바	사바	사바
+sàga	1	2	saga	s||a|||TL ɡ||a|||T0	사가	사가	사가	사가
+sàgagɛnna	1	4	sagagɛnna	s||a|||TL ɡ||a|||T0 ɡ||ɛ||~|T0 n_woloso||a|||T0	사가개나	사가갱나	사가개나	사가갱나
+sàma	12	2	sama	s||a|||TL m||a|||T0	사마	사마	사마	사마
+sàn	2	1	san	s||a||~|TL	사	상	사	상
+sàra	2	2	sara	s||a|||TL ɾ||a|||T0	사라	사라	사라	사라
+sá	18	1	sa	s||a|||TH	사〮	사〮	사	사
+sábanan	1	3	sabanan	s||a|||TH b||a|||T0 n||a||~|T0	사〮바나	사〮바낭	사바나	사바낭
+sán	6	1	san	s||a||~|TH	사〮	상〮	사	상
+sánfɛla	1	3	sanfɛla	s||a||~|TH f||ɛ|||T0 l||a|||T0	사〮ᅗᅢᆯ라	상〮ᅗᅢᆯ라	사팰라	상팰라
+sánfɛ̀	5	2	sanfɛ	s||a||~|TH f||ɛ|||TL	사〮ᅗᅢ	상〮ᅗᅢ	사패	상패
+sáni	8	2	sani	s||a|||TH n||i|||T0	사〮니	사〮니	사니	사니
+sánkanso	1	3	sankanso	s||a||~|TH k||a||~|T0 s||o|||T0	사〮까소	상〮깡소	사까소	상깡소
+sègi	21	2	segi	s||e|||TL ɡ||i|||T0	세기	세기	세기	세기
+sègin	13	2	segin	s||e|||TL ɡ||i||~|T0	세기	세깅	세기	세깅
+sèn	4	1	sen	s||e||~|TL	세	셍	세	셍
+sènkala	1	3	senkala	s||e||~|TL k||a|||T0 l||a|||T0	세깔라	셍깔라	세깔라	셍깔라
+sé	49	1	se	s||e|||TH	세〮	세〮	세	세
+ségin	7	2	segin	s||e|||TH ɡ||i||~|T0	세〮기	세〮깅	세기	세깅
+sì	3	1	si	s||i|||TL	시	시	시	시
+sìgi	25	2	sigi	s||i|||TL ɡ||i|||T0	시기	시기	시기	시기
+sìgilen	1	3	sigilen	s||i|||TL ɡ||i|||T0 l||e||~|T0	시길레	시길렝	시길레	시길렝
+sìginɔnɔ	1	4	siginɔnɔ	s||i|||TL ɡ||i|||T0 n||ɔ|||T0 n||ɔ|||T0	시기ᄂᆞᄂᆞ	시기ᄂᆞᄂᆞ	시기노노	시기노노
+sìginɔnɔkɛnɛ	2	6	siginɔnɔkɛnɛ	s||i|||TL ɡ||i|||T0 n||ɔ|||T0 n||ɔ|||T0 k||ɛ|||T0 n||ɛ|||T0	시기ᄂᆞᄂᆞ깨내	시기ᄂᆞᄂᆞ깨내	시기노노깨내	시기노노깨내
+sìnamuso	9	4	sinamuso	s||i|||TL n||a|||T0 m||u|||T0 s||o|||T0	시나무소	시나무소	시나무소	시나무소
+sìri	12	2	siri	s||i|||TL ɾ||i|||T0	시리	시리	시리	시리
+sìrife	1	3	sirife	s||i|||TL ɾ||i|||T0 f||e|||T0	시리ᅗᅦ	시리ᅗᅦ	시리페	시리페
+sí	22	1	si	s||i|||TH	시〮	시〮	시	시
+sín	8	1	sin	s||i||~|TH	시〮	싱〮	시	싱
+síni	1	2	sini	s||i|||TH n||i|||T0	시〮니	시〮니	시니	시니
+síra	20	2	sira	s||i|||TH ɾ||a|||T0	시〮라	시〮라	시라	시라
+sírafara	1	4	sirafara	s||i|||TH ɾ||a|||T0 f||a|||T0 ɾ||a|||T0	시〮라ᅗᅡ라	시〮라ᅗᅡ라	시라파라	시라파라
+sísan	8	2	sisan	s||i|||TH s||a||~|T0	시〮사	시〮상	시사	시상
+sísannìnnɔ́	1	4	sisanninnɔ	s||i|||TH s||a||~|T0 n_woloso||i||~|TL n_woloso||ɔ|||TH	시〮사니ᄂᆞ〮	시〮상닝ᄂᆞ〮	시사니노	시상닝노
+sísàn	5	2	sisan	s||i|||TH s||a||~|TL	시〮사	시〮상	시사	시상
+sò	31	1	so	s||o|||TL	소	소	소	소
+sògo	5	2	sogo	s||o|||TL ɡ||o|||T0	소고	소고	소고	소고
+sòli	3	2	soli	s||o|||TL l||i|||T0	솔리	솔리	솔리	솔리
+sònsan	1	2	sonsan	s||o||~|TL s||a||~|T0	소사	송상	소사	송상
+sòsobara	1	4	sosobara	s||o|||TL s||o|||T0 b||a|||T0 ɾ||a|||T0	소소바라	소소바라	소소바라	소소바라
+sòsobarafa	2	5	sosobarafa	s||o|||TL s||o|||T0 b||a|||T0 ɾ||a|||T0 f||a|||T0	소소바라ᅗᅡ	소소바라ᅗᅡ	소소바라파	소소바라파
+sòsobatafa	2	5	sosobatafa	s||o|||TL s||o|||T0 b||a|||T0 t||a|||T0 f||a|||T0	소소바따ᅗᅡ	소소바따ᅗᅡ	소소바따파	소소바따파
+só	16	1	so	s||o|||TH	소〮	소〮	소	소
+sùnɔgɔ	13	3	sunɔgɔ	s||u|||TL n||ɔ|||T0 ɡ||ɔ|||T0	수ᄂᆞᄀᆞ	수ᄂᆞᄀᆞ	수노고	수노고
+sùrunya	1	3	surunya	s||u|||TL ɾ||u||~|T0 |j|a|||T0	수루야	수룽야	수루야	수룽야
+sùsu	6	2	susu	s||u|||TL s||u|||T0	수수	수수	수수	수수
+sú	17	1	su	s||u|||TH	수〮	수〮	수	수
+súbaga	6	3	subaga	s||u|||TH b||a|||T0 ɡ||a|||T0	수〮바가	수〮바가	수바가	수바가
+súbagaya	1	4	subagaya	s||u|||TH b||a|||T0 ɡ||a|||T0 |j|a|||T0	수〮바가야	수〮바가야	수바가야	수바가야
+súgu	1	2	sugu	s||u|||TH ɡ||u|||T0	수〮구	수〮구	수구	수구
+súguya	1	3	suguya	s||u|||TH ɡ||u|||T0 |j|a|||T0	수〮구야	수〮구야	수구야	수구야
+súma	2	2	suma	s||u|||TH m||a|||T0	수〮마	수〮마	수마	수마
+súngurun	1	3	sungurun	s||u||~|TH ɡ||u|||T0 ɾ||u||~|T0	수〮구루	숭〮구룽	수구루	숭구룽
+súruku	7	3	suruku	s||u|||TH ɾ||u|||T0 k||u|||T0	수〮루꾸	수〮루꾸	수루꾸	수루꾸
+súrɔ	2	2	surɔ	s||u|||TH ɾ||ɔ|||T0	수〮ᄅᆞ	수〮ᄅᆞ	수로	수로
+súya	2	2	suya	s||u|||TH |j|a|||T0	수〮야	수〮야	수야	수야
+sɔ̀gɔma	2	3	sɔgɔma	s||ɔ|||TL ɡ||ɔ|||T0 m||a|||T0	ᄉᆞᄀᆞ마	ᄉᆞᄀᆞ마	소고마	소고마
+sɔ̀gɔmà	2	3	sɔgɔma	s||ɔ|||TL ɡ||ɔ|||T0 m||a|||TL	ᄉᆞᄀᆞ마	ᄉᆞᄀᆞ마	소고마	소고마
+sɔ̀n	7	1	sɔn	s||ɔ||~|TL	ᄉᆞ	ᄉᆞᆼ	소	송
+sɔ̀rɔ	60	2	sɔrɔ	s||ɔ|||TL ɾ||ɔ|||T0	ᄉᆞᄅᆞ	ᄉᆞᄅᆞ	소로	소로
+sɔ̀sɔ	2	2	sɔsɔ	s||ɔ|||TL s||ɔ|||T0	ᄉᆞᄉᆞ	ᄉᆞᄉᆞ	소소	소소
+sɔ́n	14	1	sɔn	s||ɔ||~|TH	ᄉᆞ〮	ᄉᆞᆼ〮	소	송
+sɛ̀bɛ	2	2	sɛbɛ	s||ɛ|||TL b||ɛ|||T0	새배	새배	새배	새배
+sɛ̀gɛn	1	2	sɛgɛn	s||ɛ|||TL ɡ||ɛ||~|T0	새개	새갱	새개	새갱
+sɛ̀gɛnna	1	3	sɛgɛnna	s||ɛ|||TL ɡ||ɛ||~|T0 n_woloso||a|||T0	새개나	새갱나	새개나	새갱나
+sɛ̀mɛ	1	2	sɛmɛ	s||ɛ|||TL m||ɛ|||T0	새매	새매	새매	새매
+sɛ̀mɛkala	2	4	sɛmɛkala	s||ɛ|||TL m||ɛ|||T0 k||a|||T0 l||a|||T0	새매깔라	새매깔라	새매깔라	새매깔라
+sɛ̀nɛ	1	2	sɛnɛ	s||ɛ|||TL n||ɛ|||T0	새내	새내	새내	새내
+sɛ́gɛ	7	2	sɛgɛ	s||ɛ|||TH ɡ||ɛ|||T0	새〮개	새〮개	새개	새개
+tà	41	1	ta	t||a|||TL	따	따	따	따
+tàfo	1	2	tafo	t||a|||TL f||o|||T0	따ᅗᅩ	따ᅗᅩ	따포	따포
+tàma	1	2	tama	t||a|||TL m||a|||T0	따마	따마	따마	따마
+tàramuso	1	4	taramuso	t||a|||TL ɾ||a|||T0 m||u|||T0 s||o|||T0	따라무소	따라무소	따라무소	따라무소
+tá	21	1	ta	t||a|||TH	따〮	따〮	따	따
+táa	2	1	taa	t||a|L||TH,0	따〮	따〮<small>아</small>	따	따<small>아</small>
+táama	2	2	taama	t||a|L||TH,0 m||a|||T0	따〮마	따〮<small>아</small>마	따마	따<small>아</small>마
+táara	4	2	taara	t||a|L||TH,0 ɾ||a|||T0	따〮라	따〮<small>아</small>라	따라	따<small>아</small>라
+tábale	2	3	tabale	t||a|||TH b||a|||T0 l||e|||T0	따〮발레	따〮발레	따발레	따발레
+tága	120	2	taga	t||a|||TH ɡ||a|||T0	따〮가	따〮가	따가	따가
+tán	5	1	tan	t||a||~|TH	따〮	땅〮	따	땅
+tánnan	1	2	tannan	t||a||~|TH n_woloso||a||~|T0	따〮나	땅〮낭	따나	땅낭
+tásuma	3	3	tasuma	t||a|||TH s||u|||T0 m||a|||T0	따〮수마	따〮수마	따수마	따수마
+tèn	10	1	ten	t||e||~|TL	떼	뗑	떼	뗑
+tènninnɔ	1	3	tenninnɔ	t||e||~|TL n_woloso||i||~|T0 n_woloso||ɔ|||T0	떼니ᄂᆞ	뗑닝ᄂᆞ	떼니노	뗑닝노
+térikɛ	2	3	terikɛ	t||e|||TH ɾ||i|||T0 k||ɛ|||T0	떼〮리깨	떼〮리깨	떼리깨	떼리깨
+tìgi	6	2	tigi	t||i|||TL ɡ||i|||T0	띠기	띠기	띠기	띠기
+tìgɛ	30	2	tigɛ	t||i|||TL ɡ||ɛ|||T0	띠개	띠개	띠개	띠개
+tìle	3	2	tile	t||i|||TL l||e|||T0	띨레	띨레	띨레	띨레
+tìlegan	3	3	tilegan	t||i|||TL l||e|||T0 ɡ||a||~|T0	띨레가	띨레강	띨레가	띨레강
+tìlelafana	2	5	tilelafana	t||i|||TL l||e|||T0 l||a|||T0 f||a|||T0 n||a|||T0	띨렐라ᅗᅡ나	띨렐라ᅗᅡ나	띨렐라파나	띨렐라파나
+tìn	1	1	tin	t||i||~|TL	띠	띵	띠	띵
+tí	10	1	ti	t||i|||TH	띠〮	띠〮	띠	띠
+tíla	1	2	tila	t||i|||TH l||a|||T0	띨〮라	띨〮라	띨라	띨라
+tò	2	1	to	t||o|||TL	또	또	또	또
+tó	51	1	to	t||o|||TH	또〮	또〮	또	또
+tóbi	5	2	tobi	t||o|||TH b||i|||T0	또〮비	또〮비	또비	또비
+tóbili	4	3	tobili	t||o|||TH b||i|||T0 l||i|||T0	또〮빌리	또〮빌리	또빌리	또빌리
+tóni	1	2	toni	t||o|||TH n||i|||T0	또〮니	또〮니	또니	또니
+tùgu	3	2	tugu	t||u|||TL ɡ||u|||T0	뚜구	뚜구	뚜구	뚜구
+tùma	52	2	tuma	t||u|||TL m||a|||T0	뚜마	뚜마	뚜마	뚜마
+tùn	39	1	tun	t||u||~|TL	뚜	뚱	뚜	뚱
+tùtù	1	2	tutu	t||u|||TL t||u|||TL	뚜뚜	뚜뚜	뚜뚜	뚜뚜
+túgu	3	2	tugu	t||u|||TH ɡ||u|||T0	뚜〮구	뚜〮구	뚜구	뚜구
+túgun	7	2	tugun	t||u|||TH ɡ||u||~|T0	뚜〮구	뚜〮궁	뚜구	뚜궁
+túguni	5	3	tuguni	t||u|||TH ɡ||u|||T0 n||i|||T0	뚜〮구니	뚜〮구니	뚜구니	뚜구니
+túlo	1	2	tulo	t||u|||TH l||o|||T0	뚤〮로	뚤〮로	뚤로	뚤로
+túlu	13	2	tulu	t||u|||TH l||u|||T0	뚤〮루	뚤〮루	뚤루	뚤루
+túnu	1	2	tunu	t||u|||TH n||u|||T0	뚜〮누	뚜〮누	뚜누	뚜누
+túnun	1	2	tunun	t||u|||TH n||u||~|T0	뚜〮누	뚜〮눙	뚜누	뚜눙
+túru	2	2	turu	t||u|||TH ɾ||u|||T0	뚜〮루	뚜〮루	뚜루	뚜루
+tɔ̀	4	1	tɔ	t||ɔ|||TL	ᄄᆞ	ᄄᆞ	또	또
+tɔ̀gɔ	1	2	tɔgɔ	t||ɔ|||TL ɡ||ɔ|||T0	ᄄᆞᄀᆞ	ᄄᆞᄀᆞ	또고	또고
+tɔ̀mɔn	5	2	tɔmɔn	t||ɔ|||TL m||ɔ||~|T0	ᄄᆞᄆᆞ	ᄄᆞᄆᆞᆼ	또모	또몽
+tɔ́gɔ	34	2	tɔgɔ	t||ɔ|||TH ɡ||ɔ|||T0	ᄄᆞ〮ᄀᆞ	ᄄᆞ〮ᄀᆞ	또고	또고
+tɛ	90	1	tɛ	t||ɛ|||T0	때	때	때	때
+tɛ̀mɛ	3	2	tɛmɛ	t||ɛ|||TL m||ɛ|||T0	때매	때매	때매	때매
+tɛ̀mɛn	5	2	tɛmɛn	t||ɛ|||TL m||ɛ||~|T0	때매	때맹	때매	때맹
+tɛ́	35	1	tɛ	t||ɛ|||TH	때〮	때〮	때	때
+tɛ́na	1	2	tɛna	t||ɛ|||TH n||a|||T0	때〮나	때〮나	때나	때나
+wà	15	1	wa	|w|a|||TL	와	와	와	와
+wáa	1	1	waa	|w|a|L||TH,0	와〮	와〮<small>아</small>	와	와<small>아</small>
+wáraba	1	3	waraba	|w|a|||TH ɾ||a|||T0 b||a|||T0	와〮라바	와〮라바	와라바	와라바
+wárakalan	1	4	warakalan	|w|a|||TH ɾ||a|||T0 k||a|||T0 l||a||~|T0	와〮라깔라	와〮라깔랑	와라깔라	와라깔랑
+wáraninkalan	5	5	waraninkalan	|w|a|||TH ɾ||a|||T0 n||i||~|T0 k||a|||T0 l||a||~|T0	와〮라니깔라	와〮라닝깔랑	와라니깔라	와라닝깔랑
+wéle	15	2	wele	|w|e|||TH l||e|||T0	웰〮레	웰〮레	웰레	웰레
+wòlo	6	2	wolo	|w|o|||TL l||o|||T0	월로	월로	월로	월로
+wòo	2	1	woo	|w|o|L||TL,0	워	워<small>오</small>	워	워<small>오</small>
+wòro	2	2	woro	|w|o|||TL ɾ||o|||T0	워로	워로	워로	워로
+wó	2	1	wo	|w|o|||TH	워〮	워〮	워	워
+wólo	23	2	wolo	|w|o|||TH l||o|||T0	월〮로	월〮로	월로	월로
+wóloden	1	3	woloden	|w|o|||TH l||o|||T0 d||e||~|T0	월〮로데	월〮로뎅	월로데	월로뎅
+wólonfìla	1	4	wolonfila	|w|o|||TH l||o||~|T0 f||i|||TL l||a|||T0	월〮로ᅗᅵᆯ라	월〮롱ᅗᅵᆯ라	월로필라	월롱필라
+wólowolo	3	4	wolowolo	|w|o|||TH l||o|||T0 |w|o|||T0 l||o|||T0	월〮로월로	월〮로월로	월로월로	월로월로
+wùlu	2	2	wulu	|w|u|||TL l||u|||T0	울루	울루	울루	울루
+wùtala	4	3	wutala	|w|u|||TL t||a|||T0 l||a|||T0	우딸라	우딸라	우딸라	우딸라
+wúlaba	2	3	wulaba	|w|u|||TH l||a|||T0 b||a|||T0	울〮라바	울〮라바	울라바	울라바
+wúli	3	2	wuli	|w|u|||TH l||i|||T0	울〮리	울〮리	울리	울리
+wɛ́rɛ	3	2	wɛrɛ	|w|ɛ|||TH ɾ||ɛ|||T0	왜〮래	왜〮래	왜래	왜래
+ye	379	1	ye	|j|e|||T0	예	예	예	예
+yàfa	1	2	yafa	|j|a|||TL f||a|||T0	야ᅗᅡ	야ᅗᅡ	야파	야파
+yàn	15	1	yan	|j|a||~|TL	야	양	야	양
+yànnìnnɔ́	1	3	yanninnɔ	|j|a||~|TL n_woloso||i||~|TL n_woloso||ɔ|||TH	야니ᄂᆞ〮	양닝ᄂᆞ〮	야니노	양닝노
+yála	1	2	yala	|j|a|||TH l||a|||T0	얄〮라	얄〮라	얄라	얄라
+yèn	66	1	yen	|j|e||~|TL	예	옝	예	옝
+yènninɔ	1	3	yenninɔ	|j|e||~|TL n_woloso||i|||T0 n||ɔ|||T0	예니ᄂᆞ	옝니ᄂᆞ	예니노	옝니노
+yènnìnnɔ́	1	3	yenninnɔ	|j|e||~|TL n_woloso||i||~|TL n_woloso||ɔ|||TH	예니ᄂᆞ〮	옝닝ᄂᆞ〮	예니노	옝닝노
+yé	239	1	ye	|j|e|||TH	예〮	예〮	예	예
+yó	13	1	yo	|j|o|||TH	요〮	요〮	요	요
+yúguyugu	2	4	yuguyugu	|j|u|||TH ɡ||u|||T0 |j|u|||T0 ɡ||u|||T0	유〮구유구	유〮구유구	유구유구	유구유구
+yɔ́rɔ	28	2	yɔrɔ	|j|ɔ|||TH ɾ||ɔ|||T0	ᄋᆝ〮ᄅᆞ	ᄋᆝ〮ᄅᆞ	요로	요로
+yɛ̀lɛma	8	3	yɛlɛma	|j|ɛ|||TL l||ɛ|||T0 m||a|||T0	얠래마	얠래마	얠래마	얠래마
+yɛ̀lɛn	17	2	yɛlɛn	|j|ɛ|||TL l||ɛ||~|T0	얠래	얠랭	얠래	얠랭
+yɛ̀rɛ	39	2	yɛrɛ	|j|ɛ|||TL ɾ||ɛ|||T0	얘래	얘래	얘래	얘래
+yɛ̀rɛ̂	2	2	yɛrɛ	|j|ɛ|||TL ɾ||ɛ|||THL	얘래〮	얘래〮	얘래	얘래
+yɛ́lɛ	15	2	yɛlɛ	|j|ɛ|||TH l||ɛ|||T0	얠〮래	얠〮래	얠래	얠래
+à	1150	1	a	||a|||TL	아	아	아	아
+àle	21	2	ale	||a|||TL l||e|||T0	알레	알레	알레	알레
+àlê	18	2	ale	||a|||TL l||e|||THL	알레〮	알레〮	알레	알레
+àni	12	2	ani	||a|||TL n||i|||T0	아니	아니	아니	아니
+àyi	4	2	ayi	||a|||TL |j|i|||T0	아이	아이	아이	아이
+á	8	1	a	||a|||TH	아〮	아〮	아	아
+ábada	2	3	abada	||a|||TH b||a|||T0 d||a|||T0	아〮바다	아〮바다	아바다	아바다
+án	26	1	an	||a||~|TH	아〮	앙〮	아	앙
+áwà	1	2	awa	||a|||TH |w|a|||TL	아〮와	아〮와	아와	아와
+áyiwa	26	3	ayiwa	||a|||TH |j|i|||T0 |w|a|||T0	아〮이와	아〮이와	아이와	아이와
+áà	1	1	aa	||a|L||TH,L	아〮	아〮<small>아</small>	아	아<small>아</small>
+é	52	1	e	||e|||TH	에〮	에〮	에	에
+ée	35	1	ee	||e|L||TH,0	에〮	에〮<small>에</small>	에	에<small>에</small>
+ê	18	1	e	||e|||THL	에〮	에〮	에	에
+ìn	2	1	in	||i||~|TL	이	잉	이	잉
+í	192	1	i	||i|||TH	이〮	이〮	이	이
+íko	3	2	iko	||i|||TH k||o|||T0	이〮꼬	이〮꼬	이꼬	이꼬
+ò	306	1	o	||o|||TL	오	오	오	오
+òlú	22	2	olu	||o|||TL l||u|||TH	올루〮	올루〮	올루	올루
+òlû	6	2	olu	||o|||TL l||u|||THL	올루〮	올루〮	올루	올루
+ó	6	1	o	||o|||TH	오〮	오〮	오	오
+ô	9	1	o	||o|||THL	오〮	오〮	오	오
+ù	179	1	u	||u|||TL	우	우	우	우
+ùnhun	7	2	unhun	||u||~|TL h||u||~|T0	우후	웅훙	우후	웅훙
+ń	286	1	n	N|TH	<small>ㄴ</small>	<small>ㄴ</small>	<small>ㄴ</small>	<small>ㄴ</small>
+ŋála	10	2	ŋala	ŋ||a|||TH l||a|||T0	ᅌᅡᆯ〮라	ᅌᅡᆯ〮라	알라	알라
+ŋúnuma	2	3	ŋunuma	ŋ||u|||TH n||u|||T0 m||a|||T0	ᅌᅮ〮누마	ᅌᅮ〮누마	우누마	우누마
+ɔn	1	1	ɔn	||ɔ||~|T0	ᄋᆞ	ᄋᆞᆼ	오	옹
+ɔ̀nhɔn	1	2	ɔnhɔn	||ɔ||~|TL h||ɔ||~|T0	ᄋᆞᄒᆞ	ᄋᆞᆼᄒᆞᆼ	오호	옹홍
+ɔ̀nhɔ́n	7	2	ɔnhɔn	||ɔ||~|TL h||ɔ||~|TH	ᄋᆞᄒᆞ〮	ᄋᆞᆼᄒᆞᆼ〮	오호	옹홍
+ɛndutìgɛninkuru	3	7	ɛndutigɛninkuru	||ɛ||~|T0 d||u|||T0 t||i|||TL ɡ||ɛ|||T0 n||i||~|T0 k||u|||T0 ɾ||u|||T0	애두띠개니꾸루	앵두띠개닝꾸루	애두띠개니꾸루	앵두띠개닝꾸루
+ɛ́	6	1	ɛ	||ɛ|||TH	애〮	애〮	애	애
+ɲì	2	1	ɲi	ɲ||i|||TL	니	니	니	니
+ɲìninka	4	3	ɲininka	ɲ||i|||TL n||i||~|T0 k||a|||T0	니니까	니닝까	니니까	니닝까
+ɲìninkali	2	4	ɲininkali	ɲ||i|||TL n||i||~|T0 k||a|||T0 l||i|||T0	니니깔리	니닝깔리	니니깔리	니닝깔리
+ɲími	7	2	ɲimi	ɲ||i|||TH m||i|||T0	니〮미	니〮미	니미	니미
+ɲín	2	1	ɲin	ɲ||i||~|TH	니〮	닝〮	니	닝
+ɲíni	37	2	ɲini	ɲ||i|||TH n||i|||T0	니〮니	니〮니	니니	니니
+ɲùman	3	2	ɲuman	ɲ||u|||TL m||a||~|T0	뉴마	뉴망	뉴마	뉴망
+ɲùmanɲùman	1	4	ɲumanɲuman	ɲ||u|||TL m||a||~|T0 ɲ_woloso||u|||TL m||a||~|T0	뉴마뉴마	뉴망뉴망	뉴마뉴마	뉴망뉴망
+ɲún	3	1	ɲun	ɲ||u||~|TH	뉴〮	늉〮	뉴	늉
+ɲɔ̀gɔn	6	2	ɲɔgɔn	ɲ||ɔ|||TL ɡ||ɔ||~|T0	ᄂᆝᄀᆞ	ᄂᆝᄀᆞᆼ	뇨고	뇨공
+ɲɔ̀mugufyɛyɔrɔ	1	6	ɲɔmugufyɛyɔrɔ	ɲ||ɔ|||TL m||u|||T0 ɡ||u|||T0 f|j|ɛ|||T0 |j|ɔ|||T0 ɾ||ɔ|||T0	ᄂᆝ무구ᅗᅤᄋᆝᄅᆞ	ᄂᆝ무구ᅗᅤᄋᆝᄅᆞ	뇨무구퍠요로	뇨무구퍠요로
+ɲɔ́gɔn	17	2	ɲɔgɔn	ɲ||ɔ|||TH ɡ||ɔ||~|T0	ᄂᆝ〮ᄀᆞ	ᄂᆝ〮ᄀᆞᆼ	뇨고	뇨공
+ɲɛ̀ko	1	2	ɲɛko	ɲ||ɛ|||TL k||o|||T0	냬꼬	냬꼬	냬꼬	냬꼬
+ɲɛ́	7	1	ɲɛ	ɲ||ɛ|||TH	냬〮	냬〮	냬	냬
+ɲɛ́fò	1	2	ɲɛfo	ɲ||ɛ|||TH f||o|||TL	냬〮ᅗᅩ	냬〮ᅗᅩ	냬포	냬포
+ɲɛ́fɔ	6	2	ɲɛfɔ	ɲ||ɛ|||TH f||ɔ|||T0	냬〮ᅗᆞ	냬〮ᅗᆞ	냬포	냬포
+ɲɛ́fɛ̀	1	2	ɲɛfɛ	ɲ||ɛ|||TH f||ɛ|||TL	냬〮ᅗᅢ	냬〮ᅗᅢ	냬패	냬패
+ɲɛ́gɛnɛ	1	3	ɲɛgɛnɛ	ɲ||ɛ|||TH ɡ||ɛ|||T0 n||ɛ|||T0	냬〮개내	냬〮개내	냬개내	냬개내
+ɲɛ́kili	8	3	ɲɛkili	ɲ||ɛ|||TH k||i|||T0 l||i|||T0	냬〮낄리	냬〮낄리	냬낄리	냬낄리
+ɲɛ́kɔrɔ	1	3	ɲɛkɔrɔ	ɲ||ɛ|||TH k||ɔ|||T0 ɾ||ɔ|||T0	냬〮ᄁᆞᄅᆞ	냬〮ᄁᆞᄅᆞ	냬꼬로	냬꼬로
+ɲɛ́mɔgɔsanba	4	5	ɲɛmɔgɔsanba	ɲ||ɛ|||TH m||ɔ|||T0 ɡ||ɔ|||T0 s||a||~|T0 b||a|||T0	냬〮ᄆᆞᄀᆞ사바	냬〮ᄆᆞᄀᆞ상바	냬모고사바	냬모고상바
+ɲɛ́na	1	2	ɲɛna	ɲ||ɛ|||TH n||a|||T0	냬〮나	냬〮나	냬나	냬나
+ɲɛ́nama	2	3	ɲɛnama	ɲ||ɛ|||TH n||a|||T0 m||a|||T0	냬〮나마	냬〮나마	냬나마	냬나마

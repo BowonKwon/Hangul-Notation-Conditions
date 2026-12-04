@@ -4,7 +4,7 @@
 
 3,886개 언어 단위의 형식 조건표 — 탐색판 1 (2026. 11.) · A formal-condition table of 3,886 language units — exploratory edition 1 (November 2026)
 
-사이트 판 1.0.2 (2026-11-24). 표는 탐색판 1 그대로다. · Site version 1.0.2 (2026-11-24); the table is that of exploratory edition 1.
+사이트 판 1.1.0 (2026-12-03). 표는 탐색판 1 그대로다. 1.1.0 에서 언어 하나(밤바라어)를 깊이 본 면 둘을 더했다. · Site version 1.1.0 (2026-12-03); the table is that of exploratory edition 1. Version 1.1.0 adds two pages that look at one language, Bambara, in depth.
 
 공개 음운 자료(PHOIBLE · WALS · Lexibank · Glottolog · ABVD)를 가지고, 한 언어의 소리를 [세종 표기 판 3.2](https://bowonkwon.github.io/Legal-Language-Handbooks/sejong/)의 규약으로 적을 때, 음운 목록에 적힌 소리들이 이 분류에서 같은 글자 칸으로 합쳐지는 자리와 글자가 없는 자리를 언어 단위마다 센 표다. 한 행은 원자료가 코드 하나로 묶은 단위이고, 3,886행 가운데 3,843행이 Glottolog 가 언어로 분류한 단위다(사이트의 「방법」 면).
 
@@ -22,7 +22,8 @@ A table that counts, unit by unit and from public phonological data (PHOIBLE, WA
 
 - `docs/` 사이트(GitHub Pages) · the site
 - `data/` 표 `hangul-conditions-ed1.tsv`(3,886행 · 34열), `summary.json`, 지도의 좌표 표 `map-points.tsv`, 열 설명 `columns.md`, 원자료의 판과 해시 `SOURCES.md` · the table, a summary, the coordinates behind the map, the column guide, and the versions and hashes of the source data
-- `code/` 계산 도구 · the computation tool
+- `data/bambara-ud/` · `data/bambara-bamadaba/` 밤바라어 결과 파일(분절층 · 성조층, 원자료의 라이선스 CC BY-SA 4.0 · CC BY-NC-SA 3.0 FR 을 따른다), 열 설명 `bambara-columns.md` · the Bambara result files (segmental and tone layers, under the licenses of their source data), with a column guide
+- `code/` 계산 도구(`hangul_fit.py` 조건표, `hangul_bambara.py` 밤바라어) · the computation tools (the table; Bambara)
 
 ## 다시 만들기 · Reproducing
 
@@ -41,7 +42,7 @@ What Hangul writes and what it misses: a formal-condition table of 3,886 languag
 
 ## 라이선스 · License
 
-글 CC BY-NC 4.0 · 표 CC BY 4.0 · 도구 MIT. 자세한 것은 `LICENSE.md`. · Text CC BY-NC 4.0; table CC BY 4.0; tool MIT. See `LICENSE.md`.
+글 CC BY-NC 4.0 · 표 CC BY 4.0 · 도구 MIT. 밤바라어 결과 파일은 원자료의 라이선스를 따른다. 자세한 것은 `LICENSE.md`. · Text CC BY-NC 4.0; table CC BY 4.0; tool MIT. The Bambara result files follow the licenses of their source data. See `LICENSE.md`.
 
 생성형 AI와 함께 만들었다. 틀린 값을 찾으면 [Issues](https://github.com/BowonKwon/Hangul-Notation-Conditions/issues)로 알려 주시기 바란다. 엮은이 개인의 작업이며 소속 기관과 관계가 없다.
 Compiled with generative AI. Please report errors in [Issues](https://github.com/BowonKwon/Hangul-Notation-Conditions/issues). This is the compiler's personal work and is unrelated to any institution.

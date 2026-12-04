@@ -1,0 +1,331 @@
+{
+ "version": "v1.0.1-seg",
+ "inputs": {
+  "ud": [
+   "bm_crb-ud-test.conllu",
+   "2ddaf8eafa8adf310820f7f6438600a2d2d7f8747430f7796c479d40658ddb1d"
+  ],
+  "bamadaba": [
+   "bamadaba.txt",
+   "ffbd273fb7f739838948754283f8c33f64ce5d1e38629c600f4da21e0284496b"
+  ],
+  "mapping": [
+   "mapping.csv",
+   "58ff621d01355b4d4534790b04ca402a920642a9d5ee0abf6e61261485f924ca"
+  ],
+  "tool": [
+   "hangul_bambara.py",
+   "f8e18505db6f7880f3c98a585c39c95c932e3547ed5d14f619af592cd19dace7"
+  ]
+ },
+ "metrics": {
+  "types": 11019,
+  "tokens": null,
+  "render_error": {
+   "types": 124,
+   "tokens": null
+  },
+  "R0": {
+   "merged_types": 0,
+   "pairs": 0,
+   "by_cause": {},
+   "reversible_types": 11019,
+   "length_types": {
+    "글자": 7.4686,
+    "코드 포인트": 7.4686
+   }
+  },
+  "N": {
+   "merged_types": 0,
+   "pairs": 0,
+   "by_cause": {},
+   "reversible_types": 11019,
+   "gzng_reliance": {
+    "real_pairs": 925,
+    "substitution_pairs": 147540
+   }
+  },
+  "H0": {
+   "merged_types": 1391,
+   "pairs": 1078,
+   "by_cause": {
+    "길이": {
+     "pairs": 253,
+     "types": 406,
+     "tokens": null
+    },
+    "둘 이상": {
+     "pairs": 162,
+     "types": 264,
+     "tokens": null
+    },
+    "비음": {
+     "pairs": 657,
+     "types": 1010,
+     "tokens": null
+    },
+    "자음": {
+     "pairs": 6,
+     "types": 10,
+     "tokens": null
+    }
+   },
+   "reversible_types": 9628,
+   "M1prime_types": [
+    10478,
+    11019
+   ],
+   "format_violations": 0,
+   "nfc_not_idempotent": 0,
+   "length_types": {
+    "덩이": 3.4466,
+    "낱자": 7.1976,
+    "코드 포인트": 4.0211
+   }
+  },
+  "H1": {
+   "merged_types": 10,
+   "pairs": 6,
+   "by_cause": {
+    "자음": {
+     "pairs": 6,
+     "types": 10,
+     "tokens": null
+    }
+   },
+   "reversible_types": 11009,
+   "M1prime_types": [
+    10478,
+    11019
+   ],
+   "format_violations": 0,
+   "nfc_not_idempotent": 0,
+   "length_types": {
+    "덩이": 3.5304,
+    "낱자": 7.9052,
+    "코드 포인트": 4.1936
+   }
+  },
+  "H0-1": {
+   "merged_types": 1683,
+   "pairs": 1471,
+   "by_cause": {
+    "길이": {
+     "pairs": 253,
+     "types": 406,
+     "tokens": null
+    },
+    "둘 이상": {
+     "pairs": 380,
+     "types": 538,
+     "tokens": null
+    },
+    "모음 음질": {
+     "pairs": 172,
+     "types": 272,
+     "tokens": null
+    },
+    "비음": {
+     "pairs": 657,
+     "types": 1010,
+     "tokens": null
+    },
+    "자음": {
+     "pairs": 9,
+     "types": 16,
+     "tokens": null
+    }
+   },
+   "reversible_types": 9336,
+   "M1prime_types": [
+    10478,
+    11019
+   ],
+   "format_violations": 0,
+   "nfc_not_idempotent": 0,
+   "length_types": {
+    "덩이": 3.4466,
+    "낱자": 7.1976,
+    "코드 포인트": 3.4466
+   }
+  },
+  "H1-1": {
+   "merged_types": 290,
+   "pairs": 182,
+   "by_cause": {
+    "둘 이상": {
+     "pairs": 1,
+     "types": 2,
+     "tokens": null
+    },
+    "모음 음질": {
+     "pairs": 172,
+     "types": 272,
+     "tokens": null
+    },
+    "자음": {
+     "pairs": 9,
+     "types": 16,
+     "tokens": null
+    }
+   },
+   "reversible_types": 10729,
+   "M1prime_types": [
+    10478,
+    11019
+   ],
+   "format_violations": 0,
+   "nfc_not_idempotent": 0,
+   "length_types": {
+    "덩이": 3.5304,
+    "낱자": 7.9052,
+    "코드 포인트": 3.5304
+   }
+  },
+  "substitution": {
+   "R0": {
+    "길이": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "모음 음질": {
+     "pairs": 224009,
+     "preserved": 224009,
+     "render_error": 613
+    },
+    "비음": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "자음": {
+     "pairs": 600353,
+     "preserved": 600353,
+     "render_error": 19
+    }
+   },
+   "N": {
+    "길이": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "모음 음질": {
+     "pairs": 224009,
+     "preserved": 224009,
+     "render_error": 613
+    },
+    "비음": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "자음": {
+     "pairs": 600353,
+     "preserved": 600353,
+     "render_error": 19
+    }
+   },
+   "H0": {
+    "길이": {
+     "pairs": 37437,
+     "preserved": 0,
+     "render_error": 0
+    },
+    "모음 음질": {
+     "pairs": 224009,
+     "preserved": 224009,
+     "render_error": 613
+    },
+    "비음": {
+     "pairs": 37437,
+     "preserved": 0,
+     "render_error": 0
+    },
+    "자음": {
+     "pairs": 600353,
+     "preserved": 599008,
+     "render_error": 19
+    }
+   },
+   "H1": {
+    "길이": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "모음 음질": {
+     "pairs": 224009,
+     "preserved": 224009,
+     "render_error": 613
+    },
+    "비음": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "자음": {
+     "pairs": 600353,
+     "preserved": 599003,
+     "render_error": 19
+    }
+   },
+   "H0-1": {
+    "길이": {
+     "pairs": 37437,
+     "preserved": 0,
+     "render_error": 0
+    },
+    "모음 음질": {
+     "pairs": 224009,
+     "preserved": 216448,
+     "render_error": 613
+    },
+    "비음": {
+     "pairs": 37437,
+     "preserved": 0,
+     "render_error": 0
+    },
+    "자음": {
+     "pairs": 600353,
+     "preserved": 597734,
+     "render_error": 19
+    }
+   },
+   "H1-1": {
+    "길이": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "모음 음질": {
+     "pairs": 224009,
+     "preserved": 216448,
+     "render_error": 613
+    },
+    "비음": {
+     "pairs": 37437,
+     "preserved": 37437,
+     "render_error": 0
+    },
+    "자음": {
+     "pairs": 600353,
+     "preserved": 597729,
+     "render_error": 19
+    }
+   }
+  },
+  "filter_steps": {
+   "0 \\lx 줄": 13135,
+   "a 띄어 쓴 표제어": 5,
+   "b 줄표로 시작 · 끝나는 접사": 1,
+   "2 대문자": 16,
+   "3 표 밖 글자": 6,
+   "4 같은 모음 셋 이상": 0,
+   "5 한 모음에 다른 성조 부호 둘": 0,
+   "c 성조 부호 없음": 159
+  },
+  "distinct_after_filter": 11143
+ }
+}

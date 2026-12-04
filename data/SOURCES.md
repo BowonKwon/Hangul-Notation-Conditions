@@ -38,3 +38,39 @@ byte-identical to the two data files above. 위 명령이 만드는 두 파일�
 
 The repository's `.gitattributes` (`* -text`) keeps every file byte for byte, so these hashes also hold for a fresh clone.
 저장소의 `.gitattributes`(`* -text`)가 모든 파일을 줄 끝 변환 없이 두므로, 새로 내려받은 사본에서도 위 해시가 맞는다.
+
+## Bambara · 밤바라어 (site version 1.1.0)
+
+| Dataset | Version | File · SHA-256 | License |
+|---|---|---|---|
+| UD_Bambara-CRB — https://github.com/UniversalDependencies/UD_Bambara-CRB | commit `5e3767b89003c3c6c4fc4acbb90fc11dcaed830d` | `bm_crb-ud-test.conllu` `2ddaf8eafa8adf310820f7f6438600a2d2d7f8747430f7796c479d40658ddb1d` | CC BY-SA 4.0 |
+| Bamadaba — https://github.com/maslinych/bamadaba | commit `0e950f4ea9f23f4c138fe7958d14d6eb6e88f07d` (2019-12-06) | `bamadaba.txt` `ffbd273fb7f739838948754283f8c33f64ce5d1e38629c600f4da21e0284496b` | CC BY-NC-SA 3.0 FR (stated on https://cormand.huma-num.fr/bamadaba.html; the repository carries no license file) |
+| Sejong notation edition 3.2 — https://github.com/BowonKwon/Legal-Language-Handbooks (`sejong/data/`) | last changed in commit `4d712be` | `mapping.csv` `58ff621d01355b4d4534790b04ca402a920642a9d5ee0abf6e61261485f924ca` | CC BY 4.0 |
+
+`python code/hangul_bambara.py run --ud … --bamadaba … --mapping … --out OUT_SEG --layer seg` (and `--out OUT_TONE
+--layer tone`) writes `results-ud/` and `results-bamadaba/`. Their TSV files are byte-identical to those in
+`data/bambara-ud/` and `data/bambara-bamadaba/` (`segmental/` and `tone/`). `metrics.json` has the same values; only its
+`inputs` field differs, since it records the input paths as given and the hash of the tool file as run (the repository
+copies keep file names only, and the hash of the tool that produced them — see the table below). On Windows the tool
+writes `metrics.json` with CRLF line endings; the repository copies use LF. The tool's one-line `LICENSE.txt` is not the
+bilingual notice kept in each data folder of this repository. The tool also writes a `predictions.json` for each layer
+(the segmental one holds values from both samples); neither is included, and the method page gives the judgments and summary values in its prediction table.
+위 명령이 쓰는 TSV 파일은 `data/bambara-ud/` · `data/bambara-bamadaba/` 의 파일과 바이트 단위로 같다. `metrics.json` 은 값이
+같고 `inputs` 칸만 다르다. 그 칸에는 넘겨준 입력 경로와 실제로 돌린 도구 파일의 해시가 적히는데, 저장소 사본은 파일 이름만
+남겼고 해시는 그 사본을 만든 도구의 것이다(아래 표). Windows 에서는 `metrics.json` 의 줄 끝이 CRLF 로 나오고, 저장소 사본은
+LF 다. 도구가 쓰는 한 줄짜리 `LICENSE.txt` 는 이 저장소의 자료 폴더마다 둔 두 언어 고지와 다르다. 도구는 층마다
+`predictions.json` 을 쓰고 분절층의 것에는 두 표본의 값이 들어간다. 두 파일은 싣지 않았고, 판정과 요약값은 방법 면의 예측 표에 있다.
+
+| File | SHA-256 |
+|---|---|
+| `code/hangul_bambara.py` (this repository) | `9db91d0d95890e5c8a55e2cbbc8ccbe1de473a2d6f7ec07804b727aef05af216` |
+| tool as run for `segmental/` (hash in its `metrics.json`) | `f8e18505db6f7880f3c98a585c39c95c932e3547ed5d14f619af592cd19dace7` |
+| tool as run for `tone/` (hash in its `metrics.json`) | `ab7e819ba325c5147b61844cb3aa82b0ec7e3feb0888fea68bc3c933f6338234` |
+
+The published tool differs from the file that was run in its header description, in comments that named internal
+documents or work labels, and in the wording of a few prediction notes written to `predictions.json`; the computation
+is unchanged. The tool that produced `segmental/` is an earlier state of the same file; the published tool reproduces
+the TSV files of both layers byte for byte, and the values of `metrics.json` (checked when this version was built).
+공개한 도구는 실제로 돌린 파일과 머리 설명, 내부 문서 · 작업 표시를 가리키던 주석, `predictions.json` 에 쓰는 판정 설명 문구
+몇 곳만 다르고 계산은 같다. `segmental/` 을 만든 도구는 같은 파일의 앞 상태이며, 공개한 도구가 두 층의 TSV 파일을 바이트
+단위로, `metrics.json` 의 값을 그대로 다시 만든다(이 판을 만들 때 확인했다).

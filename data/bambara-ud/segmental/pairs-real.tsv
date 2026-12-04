@@ -1,0 +1,269 @@
+표기	문자열	종 1	종 2	원인
+H0	₍ㄴ₎시리	nsíiri	nsíirin	비음
+H0	데	dè	dén	비음
+H0	니	ni	nìn	비음
+H0	니	ni	ɲì	자음
+H0	니	ni	ɲín	둘 이상
+H0	니	nìn	ní	비음
+H0	니	nìn	ɲì	둘 이상
+H0	니	nìn	ɲín	자음
+H0	니	ní	ɲì	자음
+H0	니	ní	ɲín	둘 이상
+H0	니	ɲì	ɲín	비음
+H0	배	bɛ	bɛ̀n	비음
+H0	배	bɛ	bɛ́ɛ	길이
+H0	배	bɛ̀n	bɛ́	비음
+H0	배	bɛ̀n	bɛ́ɛ	둘 이상
+H0	배	bɛ́	bɛ́ɛ	길이
+H0	까	ka	kàn	비음
+H0	까	ka	kán	비음
+H0	까	kà	kàn	비음
+H0	까	kà	kán	비음
+H0	까	kàn	ká	비음
+H0	까	ká	kán	비음
+H0	예	ye	yèn	비음
+H0	예	yèn	yé	비음
+H0	마	ma	màa	길이
+H0	마	ma	mán	비음
+H0	마	mà	màa	길이
+H0	마	mà	mán	비음
+H0	마	màa	má	길이
+H0	마	màa	mán	둘 이상
+H0	마	má	mán	비음
+H0	아	à	án	비음
+H0	아	à	áà	길이
+H0	아	á	án	비음
+H0	아	á	áà	길이
+H0	아	án	áà	둘 이상
+H0	ᄃᆞ	dɔ̀n	dɔ́	비음
+H0	ᄃᆞ	dɔ́	dɔ́n	비음
+H0	라	lá	rá	자음
+H0	따	tà	táa	길이
+H0	따	tà	tán	비음
+H0	따	tá	táa	길이
+H0	따	tá	tán	비음
+H0	따	táa	tán	둘 이상
+H0	비	bì	bìn	비음
+H0	비	bì	bín	비음
+H0	두	dùn	dú	비음
+H0	두	dú	dún	비음
+H0	바	bà	bàa	길이
+H0	바	bà	bán	비음
+H0	바	bàa	bá	길이
+H0	바	bàa	bán	둘 이상
+H0	바	bá	bán	비음
+H0	에	é	ée	길이
+H0	에	ée	ê	길이
+H0	시	sì	sín	비음
+H0	시	sí	sín	비음
+H0	이	ìn	í	비음
+H0	보	bò	bòn	비음
+H0	사	sà	sàn	비음
+H0	사	sà	sán	비음
+H0	사	sàn	sá	비음
+H0	사	sá	sán	비음
+H0	때매	tɛ̀mɛ	tɛ̀mɛn	비음
+H0	ᅗᅡ	fà	fàn	비음
+H0	ᅗᅡ	fà	fán	비음
+H0	ᅗᅡ	fàn	fá	비음
+H0	ᅗᅡ	fá	fán	비음
+H0	꾸	kùn	kú	비음
+H0	뚜누	túnu	túnun	비음
+H0	얠래	yɛ̀lɛn	yɛ́lɛ	비음
+H0	ᄇᆞ	bɔ̀	bɔ̀n	비음
+H0	ᄇᆞ	bɔ̀n	bɔ́	비음
+H0	미내	mìnɛ	mìnɛn	비음
+H0	다	dàn	dá	비음
+H0	세	sèn	sé	비음
+H0	와	wà	wáa	길이
+H0	도	dò	dòn	비음
+H0	도	dò	dón	비음
+H0	ᅗᅢ	fɛ̀	fɛ́n	비음
+H0	띠	tìn	tí	비음
+H0	꾸루	kùru	kùrun	비음
+H0	딜라	díla	dílan	비음
+H0	ᄅᆞ	lɔ́	rɔ́	자음
+H0	워	wòo	wó	길이
+H0	빠	pá	pán	비음
+H0	내개	nɛ̀gɛ	nɛ́gɛn	비음
+H0	ᄌᆞ	jɔ̀	jɔ̀n	비음
+H0	ᄌᆞ	jɔ̀	jɔ́n	비음
+H0	뚜구	tùgu	túgun	비음
+H0	뚜구	túgu	túgun	비음
+H0	ᅗᅮ라	fúra	fúran	비음
+H0	꼴로	kòlon	kólo	비음
+H0	꼴로	kólo	kólon	비음
+H0	섀	syɛ̀	syɛ́n	비음
+H0	세기	sègi	sègin	비음
+H0	세기	sègi	ségin	비음
+H0	따마	tàma	táama	길이
+H0	새개	sɛ̀gɛn	sɛ́gɛ	비음
+H0	예니ᄂᆞ	yènninɔ	yènnìnnɔ́	비음
+H1	니	ni	ɲì	자음
+H1	니	ní	ɲì	자음
+H1	닝	nìn	ɲín	자음
+H1	라	lá	rá	자음
+H1	ᄅᆞ	lɔ́	rɔ́	자음
+H0-1	₍ㄴ₎시리	nsíiri	nsíirin	비음
+H0-1	데	dè	dén	비음
+H0-1	니	ni	nìn	비음
+H0-1	니	ni	ɲì	자음
+H0-1	니	ni	ɲín	둘 이상
+H0-1	니	nìn	ní	비음
+H0-1	니	nìn	ɲì	둘 이상
+H0-1	니	nìn	ɲín	자음
+H0-1	니	ní	ɲì	자음
+H0-1	니	ní	ɲín	둘 이상
+H0-1	니	ɲì	ɲín	비음
+H0-1	배	bɛ	bɛ̀n	비음
+H0-1	배	bɛ	bɛ́ɛ	길이
+H0-1	배	bɛ̀n	bɛ́	비음
+H0-1	배	bɛ̀n	bɛ́ɛ	둘 이상
+H0-1	배	bɛ́	bɛ́ɛ	길이
+H0-1	까	ka	kàn	비음
+H0-1	까	ka	kán	비음
+H0-1	까	kà	kàn	비음
+H0-1	까	kà	kán	비음
+H0-1	까	kàn	ká	비음
+H0-1	까	ká	kán	비음
+H0-1	예	ye	yèn	비음
+H0-1	예	yèn	yé	비음
+H0-1	마	ma	màa	길이
+H0-1	마	ma	mán	비음
+H0-1	마	mà	màa	길이
+H0-1	마	mà	mán	비음
+H0-1	마	màa	má	길이
+H0-1	마	màa	mán	둘 이상
+H0-1	마	má	mán	비음
+H0-1	아	à	án	비음
+H0-1	아	à	áà	길이
+H0-1	아	á	án	비음
+H0-1	아	á	áà	길이
+H0-1	아	án	áà	둘 이상
+H0-1	도	dò	dòn	비음
+H0-1	도	dò	dón	비음
+H0-1	도	dò	dɔ̀n	둘 이상
+H0-1	도	dò	dɔ́	모음 음질
+H0-1	도	dò	dɔ́n	둘 이상
+H0-1	도	dòn	dɔ̀n	모음 음질
+H0-1	도	dòn	dɔ́	둘 이상
+H0-1	도	dòn	dɔ́n	모음 음질
+H0-1	도	dón	dɔ̀n	모음 음질
+H0-1	도	dón	dɔ́	둘 이상
+H0-1	도	dón	dɔ́n	모음 음질
+H0-1	도	dɔ̀n	dɔ́	비음
+H0-1	도	dɔ́	dɔ́n	비음
+H0-1	또	tò	tɔ̀	모음 음질
+H0-1	또	tó	tɔ̀	모음 음질
+H0-1	라	lá	rá	자음
+H0-1	꼬	kò	kɔ̀	모음 음질
+H0-1	꼬	kò	kɔ́	모음 음질
+H0-1	꼬	kó	kɔ̀	모음 음질
+H0-1	꼬	kó	kɔ́	모음 음질
+H0-1	따	tà	táa	길이
+H0-1	따	tà	tán	비음
+H0-1	따	tá	táa	길이
+H0-1	따	tá	tán	비음
+H0-1	따	táa	tán	둘 이상
+H0-1	비	bì	bìn	비음
+H0-1	비	bì	bín	비음
+H0-1	포	fò	fɔ́	모음 음질
+H0-1	포	fó	fɔ́	모음 음질
+H0-1	두	dùn	dú	비음
+H0-1	두	dú	dún	비음
+H0-1	바	bà	bàa	길이
+H0-1	바	bà	bán	비음
+H0-1	바	bàa	bá	길이
+H0-1	바	bàa	bán	둘 이상
+H0-1	바	bá	bán	비음
+H0-1	에	é	ée	길이
+H0-1	에	ée	ê	길이
+H0-1	시	sì	sín	비음
+H0-1	시	sí	sín	비음
+H0-1	오	ò	ɔn	둘 이상
+H0-1	오	ó	ɔn	둘 이상
+H0-1	오	ô	ɔn	둘 이상
+H0-1	이	ìn	í	비음
+H0-1	보	bò	bòn	비음
+H0-1	보	bò	bɔ̀	모음 음질
+H0-1	보	bò	bɔ̀n	둘 이상
+H0-1	보	bò	bɔ́	모음 음질
+H0-1	보	bòn	bɔ̀	둘 이상
+H0-1	보	bòn	bɔ̀n	모음 음질
+H0-1	보	bòn	bɔ́	둘 이상
+H0-1	보	bɔ̀	bɔ̀n	비음
+H0-1	보	bɔ̀n	bɔ́	비음
+H0-1	사	sà	sàn	비음
+H0-1	사	sà	sán	비음
+H0-1	사	sàn	sá	비음
+H0-1	사	sá	sán	비음
+H0-1	때매	tɛ̀mɛ	tɛ̀mɛn	비음
+H0-1	파	fà	fàn	비음
+H0-1	파	fà	fán	비음
+H0-1	파	fàn	fá	비음
+H0-1	파	fá	fán	비음
+H0-1	꾸	kùn	kú	비음
+H0-1	뚜누	túnu	túnun	비음
+H0-1	얠래	yɛ̀lɛn	yɛ́lɛ	비음
+H0-1	미내	mìnɛ	mìnɛn	비음
+H0-1	다	dàn	dá	비음
+H0-1	소	sò	sɔ̀n	둘 이상
+H0-1	소	sò	sɔ́n	둘 이상
+H0-1	소	só	sɔ̀n	둘 이상
+H0-1	소	só	sɔ́n	둘 이상
+H0-1	세	sèn	sé	비음
+H0-1	와	wà	wáa	길이
+H0-1	패	fɛ̀	fɛ́n	비음
+H0-1	띠	tìn	tí	비음
+H0-1	꾸루	kùru	kùrun	비음
+H0-1	딜라	díla	dílan	비음
+H0-1	도니	dòni	dɔ́ɔnin	둘 이상
+H0-1	로	lɔ́	rɔ́	자음
+H0-1	워	wòo	wó	길이
+H0-1	빠	pá	pán	비음
+H0-1	내개	nɛ̀gɛ	nɛ́gɛn	비음
+H0-1	도고	dògo	dɔ́gɔ	모음 음질
+H0-1	조	jɔ̀	jɔ̀n	비음
+H0-1	조	jɔ̀	jɔ́n	비음
+H0-1	뚜구	tùgu	túgun	비음
+H0-1	뚜구	túgu	túgun	비음
+H0-1	푸라	fúra	fúran	비음
+H0-1	꼴로	kòlon	kólo	비음
+H0-1	꼴로	kòlon	kɔ̀lɔn	모음 음질
+H0-1	꼴로	kólo	kólon	비음
+H0-1	꼴로	kólo	kɔ̀lɔn	둘 이상
+H0-1	꼴로	kólon	kɔ̀lɔn	모음 음질
+H0-1	섀	syɛ̀	syɛ́n	비음
+H0-1	세기	sègi	sègin	비음
+H0-1	세기	sègi	ségin	비음
+H0-1	꼬고	kógo	kɔ̀gɔ	모음 음질
+H0-1	따마	tàma	táama	길이
+H0-1	새개	sɛ̀gɛn	sɛ́gɛ	비음
+H0-1	냬포	ɲɛ́fò	ɲɛ́fɔ	모음 음질
+H0-1	예니노	yènninɔ	yènnìnnɔ́	비음
+H1-1	니	ni	ɲì	자음
+H1-1	니	ní	ɲì	자음
+H1-1	닝	nìn	ɲín	자음
+H1-1	도	dò	dɔ́	모음 음질
+H1-1	또	tò	tɔ̀	모음 음질
+H1-1	또	tó	tɔ̀	모음 음질
+H1-1	라	lá	rá	자음
+H1-1	꼬	kò	kɔ̀	모음 음질
+H1-1	꼬	kò	kɔ́	모음 음질
+H1-1	꼬	kó	kɔ̀	모음 음질
+H1-1	꼬	kó	kɔ́	모음 음질
+H1-1	포	fò	fɔ́	모음 음질
+H1-1	포	fó	fɔ́	모음 음질
+H1-1	봉	bòn	bɔ̀n	모음 음질
+H1-1	보	bò	bɔ̀	모음 음질
+H1-1	보	bò	bɔ́	모음 음질
+H1-1	동	dòn	dɔ̀n	모음 음질
+H1-1	동	dòn	dɔ́n	모음 음질
+H1-1	동	dón	dɔ̀n	모음 음질
+H1-1	동	dón	dɔ́n	모음 음질
+H1-1	로	lɔ́	rɔ́	자음
+H1-1	도고	dògo	dɔ́gɔ	모음 음질
+H1-1	꼴롱	kòlon	kɔ̀lɔn	모음 음질
+H1-1	꼴롱	kólon	kɔ̀lɔn	모음 음질
+H1-1	꼬고	kógo	kɔ̀gɔ	모음 음질
+H1-1	냬포	ɲɛ́fò	ɲɛ́fɔ	모음 음질

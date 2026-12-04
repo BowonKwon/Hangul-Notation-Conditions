@@ -1,0 +1,2738 @@
+표기	문자열	종 1	종 2	원인
+H0	아	à	án	비음
+H0	아	à	áà	길이
+H0	아	á	án	비음
+H0	아	á	áà	길이
+H0	아	án	áà	둘 이상
+H0	아하	àháàn	ànhán	둘 이상
+H0	바	bà	bàa	길이
+H0	바	bà	bàn	비음
+H0	바	bà	bán	비음
+H0	바	bàa	bàn	둘 이상
+H0	바	bàa	bá	길이
+H0	바	bàa	bán	둘 이상
+H0	바	bàn	bá	비음
+H0	바	bá	bán	비음
+H0	바비	bàbi	báabi	길이
+H0	발라	bàalan	bàla	둘 이상
+H0	발라	bàalan	bàlan	길이
+H0	발라	bàalan	bála	둘 이상
+H0	발라	bàalan	bálan	길이
+H0	발라	bàla	bàlan	비음
+H0	발라	bàla	bálan	비음
+H0	발라	bàlan	bála	비음
+H0	발라	bála	bálan	비음
+H0	발라니	bàalannin	bálanin	둘 이상
+H0	바나	bàana	bàanan	비음
+H0	바나	bàana	bàna	길이
+H0	바나	bàana	bànan	둘 이상
+H0	바나	bàana	bána	길이
+H0	바나	bàanan	bàna	둘 이상
+H0	바나	bàanan	bànan	길이
+H0	바나	bàanan	bána	둘 이상
+H0	바나	bàna	bànan	비음
+H0	바나	bànan	bána	비음
+H0	바라	bàra	báara	길이
+H0	바라	báara	bára	길이
+H0	바라다	bàranda	báarada	둘 이상
+H0	바라다	bàranda	báradaa	둘 이상
+H0	바라다	báarada	báradaa	길이
+H0	바라데	bàraden	báaraden	길이
+H0	바리	bàri	báari	길이
+H0	바리	báari	bárì	길이
+H0	바시	bàasi	bàsi	길이
+H0	바시	bàasi	bási	길이
+H0	바시	bàsi	báasi	길이
+H0	바시	báasi	bási	길이
+H0	바시마	báasima	básima	길이
+H0	바시마	báasima	básiman	둘 이상
+H0	바시마	básima	básiman	비음
+H0	바야	bàya	báaya	길이
+H0	바야	báaya	báya	길이
+H0	바바	bàba	bánban	비음
+H0	바다	bànda	báda	비음
+H0	바디	bádì	bándi	비음
+H0	바가	bàga	bàgan	비음
+H0	바가	bàga	bágan	비음
+H0	바가	bàgan	bága	비음
+H0	바가	bága	bágan	비음
+H0	바지	bànji	báji	비음
+H0	바꾸	bàku	bànku	비음
+H0	바꾸	bàku	bákun	비음
+H0	바꾸	bànku	bákun	비음
+H0	발로	bálo	bálon	비음
+H0	바마나야	bámananya	bámanaya	비음
+H0	바게바	bángeba	bángebaa	길이
+H0	바니	báni	bánin	비음
+H0	바니	báni	bánni	비음
+H0	바니	bánin	bánni	비음
+H0	바사	bànsan	bàsan	비음
+H0	바사	bànsan	bása	비음
+H0	바사	bàsan	bása	비음
+H0	바따	bánta	bántan	비음
+H0	바로	bàro	báron	비음
+H0	바띠개바	bátigɛba	bátigɛbaa	길이
+H0	바또	bàto	bàton	비음
+H0	베떼	bèete	bète	길이
+H0	배	bɛ̀n	bɛ́	비음
+H0	배	bɛ̀n	bɛ́ɛ	둘 이상
+H0	배	bɛ̀n	bɛ́ɛn	길이
+H0	배	bɛ́	bɛ́ɛ	길이
+H0	배	bɛ́	bɛ́ɛn	둘 이상
+H0	배	bɛ́ɛ	bɛ́ɛn	비음
+H0	배나	bɛ́nà	bɛ́ɛnna	둘 이상
+H0	배니	bɛ́nnin	bɛ́ɛnnin	길이
+H0	배니깨	bɛ́nninkɛ	bɛ́ɛnninkɛ	길이
+H0	배니무소	bɛ́nninmuso	bɛ́ɛnninmuso	길이
+H0	배래배래	bɛ̀rɛbɛrɛ	bɛ̀ɛrɛbɛɛrɛ	길이
+H0	배래배래	bɛ̀ɛrɛbɛɛrɛ	bɛ́rɛbɛrɛ	길이
+H0	배까	bɛ̀nkan	bɛ́ka	비음
+H0	밸래	bɛ̀lɛ	bɛ́lɛn	비음
+H0	비	bì	bìn	비음
+H0	비	bì	bíi	길이
+H0	비	bì	bín	비음
+H0	비	bìn	bí	비음
+H0	비	bìn	bíi	둘 이상
+H0	비	bìn	bî	비음
+H0	비	bí	bíi	길이
+H0	비	bí	bín	비음
+H0	비	bíi	bín	둘 이상
+H0	비	bíi	bî	길이
+H0	비	bín	bî	비음
+H0	비나	bìnaa	bína	길이
+H0	비리	bìri	bírii	길이
+H0	비리	bíri	bírii	길이
+H0	비리까	bírinka	bírinkan	비음
+H0	보	bò	bòn	비음
+H0	보	bò	bón	비음
+H0	보보	bònbon	bóbo	비음
+H0	보다	bòda	bónda	비음
+H0	볼로	bòolo	bólo	길이
+H0	볼로까	bólokan	bólokà	비음
+H0	볼로꼴로	bólokolo	bólokolon	비음
+H0	볼로꾸루	bólokuru	bólokurun	비음
+H0	볼롤라주구	bólolajugu	bólolanjugu	비음
+H0	볼로따	bólontan	bólota	비음
+H0	보니	bónni	bónnin	비음
+H0	ᄇᆞ	bɔ̀	bɔ̀n	비음
+H0	ᄇᆞ	bɔ̀	bɔ́n	비음
+H0	ᄇᆞ	bɔ̀n	bɔ́	비음
+H0	ᄇᆞ	bɔ́	bɔ́n	비음
+H0	ᄇᆞ바	bɔ́baa	bɔ́nba	둘 이상
+H0	ᄇᆞᄇᆞ	bɔ̀bɔ	bɔ̀nbɔn	비음
+H0	ᄇᆞ꼴로	bɔ́kolo	bɔ́nkolo	비음
+H0	ᄇᆞᆯᄅᆞ	bɔ̀lɔ	bɔ́lɔn	비음
+H0	ᄇᆞᆯᄅᆞ	bɔ́lɔ	bɔ́lɔn	비음
+H0	ᄇᆞᄅᆞ	bɔ̀rɔ	bɔ́rɔn	비음
+H0	ᄇᆞᄅᆞᄄᆞ	bɔ̀rɔntɔ	bɔ́rɔtɔ	비음
+H0	부	bù	búu	길이
+H0	부	bú	búu	길이
+H0	부부	búbu	búnbun	비음
+H0	부구	bùgu	bùgun	비음
+H0	부구	bùgu	búgun	비음
+H0	부사	bùnsan	búsan	비음
+H0	부라	bùra	búran	비음
+H0	부루	bùru	bùrun	비음
+H0	부루	bùru	bùuru	길이
+H0	부루	bùrun	bùuru	둘 이상
+H0	부루	bùrun	búru	비음
+H0	부루	bùuru	búru	길이
+H0	짜	càn	cá	비음
+H0	짜우	cànwu	cáwu	비음
+H0	째	cɛ̀	cɛ̀n	비음
+H0	째	cɛ̀	cɛ́n	비음
+H0	째	cɛ̀n	cɛ́	비음
+H0	째	cɛ́	cɛ́n	비음
+H0	째데	cɛ̀den	cɛ̀nden	비음
+H0	째꾸	cɛ̀kun	cɛ̀ɛnku	둘 이상
+H0	째ᅗᅢ	cɛ̀fɛn	cɛ́fɛ̀	비음
+H0	째마	cɛ̀man	cɛ́mà	비음
+H0	째미내	cɛ̀minɛ	cɛ̀minɛn	비음
+H0	째니	cɛ̀nin	cɛ̀ɲi	둘 이상
+H0	째소	cɛ̀nso	cɛ̀so	비음
+H0	째따	cɛ̀ntan	cɛ̀ta	비음
+H0	째따	cɛ̀ntan	cɛ́tà	비음
+H0	찌	cì	cín	비음
+H0	찌	cí	cín	비음
+H0	찌다	cída	cínda	비음
+H0	ᄍᆞᄍᆞ	cɔ̀ɔcɔɔ	cɔ́ncɔ	둘 이상
+H0	ᄍᆞ리	cɔ̀rin	cɔ́ri	비음
+H0	다	dà	dàan	둘 이상
+H0	다	dà	dàn	비음
+H0	다	dà	dán	비음
+H0	다	dàan	dàn	길이
+H0	다	dàan	dá	둘 이상
+H0	다	dàan	dán	길이
+H0	다	dàn	dá	비음
+H0	다	dá	dán	비음
+H0	다바	dàba	dáaba	길이
+H0	다바	dàba	dábaa	길이
+H0	다바	dáaba	dába	길이
+H0	다바	dáaba	dábaa	길이
+H0	다바	dába	dábaa	길이
+H0	다무	dàamu	dámù	길이
+H0	다니	dàani	dàanin	비음
+H0	다니	dàani	dànni	둘 이상
+H0	다니	dàani	dánni	둘 이상
+H0	다니	dàanin	dànni	둘 이상
+H0	다니	dàanin	dánni	둘 이상
+H0	다ᄉᆞᄀᆞ	dàansɔgɔ	dásɔ̀gɔ	둘 이상
+H0	다빌레	dàbilen	dànbilen	비음
+H0	다ᄇᆞ	dànbɔ	dábɔ	비음
+H0	다째	dàncɛ	dácɛ̀	비음
+H0	다째	dàncɛ	dácɛ̀n	비음
+H0	다째	dácɛ̀	dácɛ̀n	비음
+H0	다도	dádo	dádòn	비음
+H0	다ᅗᅡ라	dànfara	dáfara	비음
+H0	다ᅗᅢ	dáfɛ̀	dánfɛn	비음
+H0	다ᅗᅵ	dànfin	dáfin	비음
+H0	다가	dàga	dàgan	비음
+H0	다가	dàga	dànga	비음
+H0	다가	dàga	dánga	비음
+H0	다가	dàgan	dànga	비음
+H0	다가	dàgan	dága	비음
+H0	다가	dàgan	dánga	비음
+H0	다가	dànga	dága	비음
+H0	다가	dága	dánga	비음
+H0	다자	dàjan	dájà	비음
+H0	다깔라	dànkalan	dákala	비음
+H0	다까	dànka	dànkan	비음
+H0	다까	dànka	dákan	비음
+H0	다까	dànka	dánkan	비음
+H0	다까	dànkan	dákan	비음
+H0	다까	dákan	dánkan	비음
+H0	다까리	dànkari	dákari	비음
+H0	다꼴로	dákolo	dákolon	비음
+H0	다꾸	dànkun	dáku	비음
+H0	다꾸	dànkun	dákun	비음
+H0	다꾸	dáku	dákun	비음
+H0	다꾸루	dànkuru	dákurun	비음
+H0	달라	dàla	dálan	비음
+H0	달라	dála	dálan	비음
+H0	달라까	dálakan	dálakà	비음
+H0	달라꼬	dálako	dálakon	비음
+H0	다마	dàma	dànma	비음
+H0	다마	dàma	dáman	비음
+H0	다마	dàma	dánma	비음
+H0	다마	dànma	dáma	비음
+H0	다마	dànma	dáman	비음
+H0	다마	dáma	dáman	비음
+H0	다마	dáma	dánma	비음
+H0	다마	dáman	dánma	비음
+H0	다나	dànna	dána	비음
+H0	다나	dànna	dánan	비음
+H0	다나	dána	dánan	비음
+H0	다나	dána	dánna	비음
+H0	다나	dánan	dánna	비음
+H0	다니깰라	dànnikɛla	dànnikɛlan	비음
+H0	다따	dántan	dátà	비음
+H0	다띠개	dàntigɛ	dátìgɛ	비음
+H0	다띠개	dàntìgɛ	dátìgɛ	비음
+H0	다ᄄᆞ	dàntɔ	dàtɔ	비음
+H0	다ᄄᆞ	dàntɔ	dátɔ	비음
+H0	데	dè	dèn	비음
+H0	데	dè	dén	비음
+H0	데데게루	dèdegeru	dèndegeru	비음
+H0	데꾸	dèenkun	dénkun	길이
+H0	데구	dègun	dèngu	비음
+H0	대	dɛ́	dɛ́n	비음
+H0	대배	dɛ̀bɛ	dɛ̀bɛn	비음
+H0	대배	dɛ̀bɛn	dɛ́bɛ	비음
+H0	대대	dɛ̀ndɛn	dɛ́ndɛ	비음
+H0	대대	dɛ̀ndɛn	dɛ́ɛndɛ	둘 이상
+H0	대대	dɛ́ndɛ	dɛ́ɛndɛ	길이
+H0	대개	dɛ̀gɛ	dɛ́gɛn	비음
+H0	댈래	dɛ́lɛ	dɛ́nlɛn	비음
+H0	대래	dɛ̀rɛ	dɛ́rɛɛ	길이
+H0	대래	dɛ́rɛ	dɛ́rɛɛ	길이
+H0	도	dòn	dó	비음
+H0	도	dó	dón	비음
+H0	도도	dòdo	dòndo	비음
+H0	도도	dòdo	dòndòn	비음
+H0	도도	dòndo	dòndòn	비음
+H0	도도	dòndo	dódo	비음
+H0	도도	dòndòn	dódo	비음
+H0	돌리	dóli	dóoli	길이
+H0	돌로	dòolo	dólon	둘 이상
+H0	돌로	dòolo	dóloo	길이
+H0	돌로	dólon	dóloo	둘 이상
+H0	돌로	dólon	dóolo	둘 이상
+H0	돌로	dóloo	dóolo	길이
+H0	도니딸라	dònitala	dònitalan	비음
+H0	도소	dònso	dóso	비음
+H0	ᄃᆞ	dɔ̀n	dɔ́	비음
+H0	ᄃᆞ	dɔ́	dɔ́n	비음
+H0	ᄃᆞ깰라	dɔ̀nkɛla	dɔ́kɛla	비음
+H0	ᄃᆞ바	dɔ̀nba	dɔ́nbaa	길이
+H0	ᄃᆞ니	dɔ́nni	dɔ́ɔnin	둘 이상
+H0	두	dù	dùn	비음
+H0	두	dù	dún	비음
+H0	두	dùn	dú	비음
+H0	두	dú	dún	비음
+H0	두데	dúden	dúnden	비음
+H0	두가	dùga	dùgan	비음
+H0	두구루	dùnguru	dúguru	비음
+H0	에	ée	ê	길이
+H0	애	ɛ̀ɛ	ɛ́	길이
+H0	ᅗᅡ	fà	fàn	비음
+H0	ᅗᅡ	fà	fán	비음
+H0	ᅗᅡ	fàn	fá	비음
+H0	ᅗᅡ	fá	fán	비음
+H0	ᅗᅡ바	fàabaa	fànba	둘 이상
+H0	ᅗᅡ바	fàabaa	fáaba	길이
+H0	ᅗᅡ바	fànba	fáaba	둘 이상
+H0	ᅗᅡᅗᅢ	fàafɛn	fànfɛ̀	둘 이상
+H0	ᅗᅡᆯ라	fàala	fàla	길이
+H0	ᅗᅡᆯ라	fàala	fála	길이
+H0	ᅗᅡᆯ라	fàala	fálan	둘 이상
+H0	ᅗᅡᆯ라	fàla	fáala	길이
+H0	ᅗᅡᆯ라	fàla	fálan	비음
+H0	ᅗᅡᆯ라	fáala	fála	길이
+H0	ᅗᅡᆯ라	fáala	fálan	둘 이상
+H0	ᅗᅡᆯ라	fála	fálan	비음
+H0	ᅗᅡᆯ레	fàale	fàle	길이
+H0	ᅗᅡᆯ레	fàale	fàlen	둘 이상
+H0	ᅗᅡᆯ레	fàale	fálen	둘 이상
+H0	ᅗᅡᆯ레	fàle	fàlen	비음
+H0	ᅗᅡᆯ레	fàle	fálen	비음
+H0	ᅗᅡᆯ리	fàali	fàli	길이
+H0	ᅗᅡᆯ리	fàali	fáli	길이
+H0	ᅗᅡ마	fàama	fàma	길이
+H0	ᅗᅡ따	fàantan	fàntan	길이
+H0	ᅗᅡ리	fàari	fàri	길이
+H0	ᅗᅡ리	fàari	fárin	둘 이상
+H0	ᅗᅡ리	fàri	fáari	길이
+H0	ᅗᅡ리	fàri	fárin	비음
+H0	ᅗᅡ리	fáari	fárin	둘 이상
+H0	ᅗᅡ시	fànsi	fáasi	둘 이상
+H0	ᅗᅡ가	fàga	fànga	비음
+H0	ᅗᅡ가	fànga	fága	비음
+H0	ᅗᅡᆯ라까따	fàlakantan	fàlankata	비음
+H0	ᅗᅡᆯ라꼬	fàlako	fálanko	비음
+H0	ᅗᅡᆯ로	fálo	fálon	비음
+H0	ᅗᅡ나	fàna	fánan	비음
+H0	ᅗᅡ나	fána	fánan	비음
+H0	ᅗᅡ니	fàni	fáɲi	자음
+H0	ᅗᅡ소	fàso	fánso	비음
+H0	ᅗᅡ라	fàra	fàran	비음
+H0	ᅗᅡ라	fàran	fára	비음
+H0	ᅗᅡ사	fàsa	fásan	비음
+H0	ᅗᅦ레	fèere	fèren	둘 이상
+H0	ᅗᅦ레	fèere	fére	길이
+H0	ᅗᅦ레	fèren	féere	둘 이상
+H0	ᅗᅦ레	fèren	fére	비음
+H0	ᅗᅦ레	féere	fére	길이
+H0	ᅗᅢ	fɛ̀	fɛ́n	비음
+H0	ᅗᅢ래	fɛ̀rɛ	fɛ̀rɛn	비음
+H0	ᅗᅢ래	fɛ̀rɛ	fɛ̀ɛrɛ	길이
+H0	ᅗᅢ래	fɛ̀rɛ	fɛ́rɛɛ	길이
+H0	ᅗᅢ래	fɛ̀rɛ	fɛ́ɛrɛ	길이
+H0	ᅗᅢ래	fɛ̀rɛ	fɛ́ɛrɛn	둘 이상
+H0	ᅗᅢ래	fɛ̀rɛn	fɛ̀ɛrɛ	둘 이상
+H0	ᅗᅢ래	fɛ̀rɛn	fɛ́rɛ	비음
+H0	ᅗᅢ래	fɛ̀rɛn	fɛ́rɛɛ	둘 이상
+H0	ᅗᅢ래	fɛ̀rɛn	fɛ́ɛrɛ	둘 이상
+H0	ᅗᅢ래	fɛ̀rɛn	fɛ́ɛrɛn	길이
+H0	ᅗᅢ래	fɛ̀ɛrɛ	fɛ́rɛ	길이
+H0	ᅗᅢ래	fɛ̀ɛrɛ	fɛ́rɛɛ	길이
+H0	ᅗᅢ래	fɛ̀ɛrɛ	fɛ́ɛrɛn	비음
+H0	ᅗᅢ래	fɛ́rɛ	fɛ́rɛɛ	길이
+H0	ᅗᅢ래	fɛ́rɛ	fɛ́ɛrɛ	길이
+H0	ᅗᅢ래	fɛ́rɛ	fɛ́ɛrɛn	둘 이상
+H0	ᅗᅢ래	fɛ́rɛɛ	fɛ́ɛrɛ	길이
+H0	ᅗᅢ래	fɛ́rɛɛ	fɛ́ɛrɛn	둘 이상
+H0	ᅗᅢ래	fɛ́ɛrɛ	fɛ́ɛrɛn	비음
+H0	ᅗᅢ개	fɛ́gɛn	fɛ́ngɛ	비음
+H0	ᅗᅢ꼬	fɛ̀ko	fɛ́nko	비음
+H0	ᅗᅢ래ᅗᅢ래	fɛ́rɛfɛrɛ	fɛ́rɛnfɛrɛn	비음
+H0	ᅗᅵ사	fìnsan	fìsa	비음
+H0	ᅗᅵ사	fìnsan	fíisa	둘 이상
+H0	ᅗᅵ사	fìsa	fíisa	길이
+H0	ᅗᅵ사	fìsa	fínsan	비음
+H0	ᅗᅵ사	fíisa	fínsan	둘 이상
+H0	ᅗᅵᆯ라	fìla	fílan	비음
+H0	ᅗᅵᆯ레	fìle	fílen	비음
+H0	ᅗᅵᆯ리ᅗᅡᆯ라	fìlifala	fílinfalan	비음
+H0	ᅗᅵ니꼴라	fìnikola	fìnikolan	비음
+H0	ᅗᅵ시기	fínsigi	físingi	비음
+H0	ᅗᅵ리	fìri	fìrin	비음
+H0	ᅗᅵ리	fìrin	fíri	비음
+H0	ᅗᅵ얘	fíyɛ	fíyɛn	비음
+H0	ᅗᅩᆯ로	fòlo	fòlon	비음
+H0	ᅗᅩᆯ로	fòlo	fòolo	길이
+H0	ᅗᅩᆯ로	fòlo	fólon	비음
+H0	ᅗᅩᆯ로	fòlo	fóolo	길이
+H0	ᅗᅩᆯ로	fòlon	fòolo	둘 이상
+H0	ᅗᅩᆯ로	fòlon	fólo	비음
+H0	ᅗᅩᆯ로	fòlon	fóolo	둘 이상
+H0	ᅗᅩᆯ로	fòolo	fólo	길이
+H0	ᅗᅩᆯ로	fòolo	fólon	둘 이상
+H0	ᅗᅩᆯ로	fólo	fólon	비음
+H0	ᅗᅩᆯ로	fólo	fóolo	길이
+H0	ᅗᅩᆯ로	fólon	fóolo	둘 이상
+H0	ᅗᅩᆯ로꼬또	fòlokoto	fólonkòto	비음
+H0	ᅗᅩᆯ로꼬또	fòlokoto	fólônkóto	비음
+H0	ᅗᅩ로	fòro	fòron	비음
+H0	ᅗᅩ로	fòro	fóron	비음
+H0	ᅗᅩ로	fòron	fóro	비음
+H0	ᅗᅩ로	fóro	fóron	비음
+H0	ᅗᅩ또딸라	fòtotala	fòtotalan	비음
+H0	ᅗᆞ	fɔ̀n	fɔ́	비음
+H0	ᅗᆞ	fɔ́	fɔ́n	비음
+H0	ᅗᆞᆯᄅᆞ	fɔ̀lɔn	fɔ́lɔ	비음
+H0	ᅗᆞᆯᄅᆞ	fɔ̀lɔn	fɔ́ɔlɔ	둘 이상
+H0	ᅗᆞᆯᄅᆞ	fɔ́lɔ	fɔ́lɔn	비음
+H0	ᅗᆞᆯᄅᆞ	fɔ́lɔ	fɔ́ɔlɔ	길이
+H0	ᅗᆞᆯᄅᆞ	fɔ́lɔn	fɔ́ɔlɔ	둘 이상
+H0	ᅗᅮ	fù	fún	비음
+H0	ᅗᅮ	fú	fún	비음
+H0	ᅗᅮᅗᅮ	fùfu	fúnfun	비음
+H0	ᅗᅮᅗᅮ	fúfu	fúnfun	비음
+H0	ᅗᅮ가	fùgan	fúga	비음
+H0	ᅗᅮ가	fúga	fúgan	비음
+H0	ᅗᅮ라	fùra	fúran	비음
+H0	ᅗᅮ라	fúra	fúran	비음
+H0	ᅗᅮ라깰라	fúrakɛla	fúrakɛlan	비음
+H0	ᅗᅮ루	fùru	fúruu	길이
+H0	ᅗᅮ루	fúru	fúruu	길이
+H0	ᅗᅪ	fwàn	fwá	비음
+H0	ᅗᅪ	fwá	fwán	비음
+H0	ᅗᅤ	fyɛ̀	fyɛ́n	비음
+H0	ᅗᅤ	fyɛ̀	fyɛ́ɛ	길이
+H0	ᅗᅤ	fyɛ́n	fyɛ́ɛ	둘 이상
+H0	가	gà	gàn	비음
+H0	가	gà	gáan	둘 이상
+H0	가	gà	gán	비음
+H0	가	gàn	gá	비음
+H0	가	gàn	gáan	길이
+H0	가	gá	gáan	둘 이상
+H0	가	gá	gán	비음
+H0	가	gáan	gán	길이
+H0	갈라	gàla	gáala	길이
+H0	갈라	gáala	gála	길이
+H0	가라가라	gàaragaara	gáragàra	길이
+H0	가가	gàngan	gága	비음
+H0	갈로	gàlo	gálon	비음
+H0	가나	gàna	gánan	비음
+H0	가나	gána	gánan	비음
+H0	가가라	gàngara	gángaran	비음
+H0	가소	gànso	gàso	비음
+H0	게떼	gènte	géte	비음
+H0	게레	gère	gèren	비음
+H0	게레	gère	géren	비음
+H0	게레	gèren	gére	비음
+H0	게레	gére	géren	비음
+H0	갤래	gɛ̀lɛ	gɛ̀lɛn	비음
+H0	갤래	gɛ̀lɛn	gɛ́lɛ	비음
+H0	개래	gɛ̀rɛ	gɛ̀rɛn	비음
+H0	개래	gɛ̀rɛ	gɛ́rɛn	비음
+H0	개래개래	gɛ̀rɛgɛrɛ	gɛ̀rɛngɛrɛn	비음
+H0	개래개래	gɛ̀rɛngɛrɛn	gɛ́rɛgɛ̀rɛ	비음
+H0	기따	gìntan	gìta	비음
+H0	고로	gòron	góro	비음
+H0	ᄀᆞᄀᆞᄅᆞ	gɔ́ngɔrɔ	gɔ́ngɔrɔn	비음
+H0	하	hà	hàan	둘 이상
+H0	하	hà	hán	비음
+H0	하	hàan	hán	길이
+H0	할리	hàli	háali	길이
+H0	할리	háali	hálì	길이
+H0	이	ìn	í	비음
+H0	이	ìn	íi	둘 이상
+H0	이	í	íi	길이
+H0	자	jà	jàa	길이
+H0	자	jà	jàn	비음
+H0	자	jà	ján	비음
+H0	자	jàa	jàn	둘 이상
+H0	자	jàa	ján	둘 이상
+H0	자비	jàbi	jáabi	길이
+H0	자라	jàra	jáaran	둘 이상
+H0	자바	jàba	jàbaa	길이
+H0	자바	jàba	jànba	비음
+H0	자바	jàbaa	jànba	둘 이상
+H0	자발라	jàbaala	jàbalan	둘 이상
+H0	자끼	jàki	jánki	비음
+H0	잘라	jàla	jàlan	비음
+H0	잘라	jàla	jálan	비음
+H0	잘라	jàlan	jála	비음
+H0	잘라	jála	jálan	비음
+H0	자사	jànsa	jása	비음
+H0	자소	jàso	jàson	비음
+H0	자딸라	jàtala	jàtalan	비음
+H0	재	jɛ̀	jɛ̀n	비음
+H0	재	jɛ̀n	jɛ́	비음
+H0	재래	jɛ̀rɛ	jɛ̀ɛrɛ	길이
+H0	재개	jɛ̀ngɛn	jɛ́gɛ	비음
+H0	재개왈라	jɛ́gɛwala	jɛ́gɛwalan	비음
+H0	지	jìn	jí	비음
+H0	지ᄇᆞ	jíbɔ	jíbɔn	비음
+H0	지기	jìgi	jìgin	비음
+H0	지기	jìgin	jígi	비음
+H0	지기다	jìgida	jìginda	비음
+H0	지지	jíji	jínjin	비음
+H0	지라	jìra	jíran	비음
+H0	지리마	jírima	jíriman	비음
+H0	졸리마	jòlima	jòliman	비음
+H0	ᄌᆞ	jɔ̀	jɔ̀n	비음
+H0	ᄌᆞ	jɔ̀	jɔ́n	비음
+H0	ᄌᆞ	jɔ̀	jɔ̂n	비음
+H0	주	jù	jún	비음
+H0	주ᄌᆞ	jùjɔn	jùjɔ̀	비음
+H0	주매	jùmɛ	jùmɛn	비음
+H0	까	kà	kàn	비음
+H0	까	kà	kán	비음
+H0	까	kàn	ká	비음
+H0	까	ká	kán	비음
+H0	까ᄁᆞ	káakɔ	káankɔ	비음
+H0	깔라깔라	kàalakaala	kàlakala	길이
+H0	깔라깔라	kàalakaala	kálakala	길이
+H0	깔라깔라	kàalakaala	kálankalan	둘 이상
+H0	깔라깔라	kàlakala	kálankalan	비음
+H0	깔라깔라	kálakala	kálankalan	비음
+H0	까나	kàana	kànâ	길이
+H0	까나	kàana	kána	길이
+H0	까나	kàana	kánna	둘 이상
+H0	까나	kàana	kánnan	둘 이상
+H0	까나	kànâ	káana	길이
+H0	까나	kànâ	kánna	비음
+H0	까나	kànâ	kánnan	비음
+H0	까나	káana	kána	길이
+H0	까나	káana	kánna	둘 이상
+H0	까나	káana	kánnan	둘 이상
+H0	까나	kána	kánna	비음
+H0	까나	kána	kánnan	비음
+H0	까나	kánna	kánnan	비음
+H0	까까	kàankàan	kàka	둘 이상
+H0	까까	kàankàan	kànkan	길이
+H0	까까	kàankàan	káka	둘 이상
+H0	까까	kàka	kànkan	비음
+H0	까까	kànkan	káka	비음
+H0	까끼	kàanki	káki	둘 이상
+H0	까리	kàanri	kàri	둘 이상
+H0	까리	kàanri	káari	비음
+H0	까리	kàanri	kári	둘 이상
+H0	까리	kàri	káari	길이
+H0	까리	káari	kári	길이
+H0	까라	kàara	kàra	길이
+H0	까라	kàara	káaran	비음
+H0	까라	kàara	kára	길이
+H0	까라	kàara	káran	둘 이상
+H0	까라	kàra	káaran	둘 이상
+H0	까라	kàra	káran	비음
+H0	까라	káaran	kára	둘 이상
+H0	까라	káaran	káran	길이
+H0	까라	kára	káran	비음
+H0	까로	kàro	kàron	비음
+H0	까로	kàro	káaro	길이
+H0	까로	kàron	káaro	둘 이상
+H0	까바	kàba	kàban	비음
+H0	까바	kàba	kánba	비음
+H0	까바	kàban	kába	비음
+H0	까바	kàban	kánba	비음
+H0	까바	kába	kánba	비음
+H0	까바꾸루	kàbakurun	kábakuru	비음
+H0	까빌라	kàbila	kánbìla	비음
+H0	까ᅗᅡ리	kàfari	kánfari	비음
+H0	까ᅗᅦ	káfe	káfen	비음
+H0	까까까	kànkankan	kákaka	비음
+H0	까깔라	kàkala	kánkala	비음
+H0	깔라	kàla	kàlan	비음
+H0	깔라	kàla	kálan	비음
+H0	깔라	kàlan	kála	비음
+H0	깔라	kála	kálan	비음
+H0	깔라마	kàlama	kálanman	비음
+H0	깔라마	kàlamà	kálanman	비음
+H0	깔라소	kàlanso	kálanson	비음
+H0	깔라따	kàlanta	kàlantan	비음
+H0	깔라따	kàlanta	kàlata	비음
+H0	깔라따	kàlantan	kàlata	비음
+H0	까마꾸	kàmakun	kàmankun	비음
+H0	까꼴로	kánkolo	kánkolon	비음
+H0	까사	kànsan	kàsa	비음
+H0	까사	kànsan	kása	비음
+H0	까사	kànsan	kásan	비음
+H0	까사	kàsa	kásan	비음
+H0	까사	kása	kásan	비음
+H0	까시	kàsi	kánsi	비음
+H0	께께	kènken	kéke	비음
+H0	껠레	kèle	kélen	비음
+H0	껠레	kèle	kélèn	비음
+H0	껠레나	kélenna	kélennan	비음
+H0	껠레야	kèlenya	kèleya	비음
+H0	껠레야	kèleya	kélenya	비음
+H0	깨	kɛ̀	kɛ̀ɛ́	길이
+H0	깨	kɛ̀	kɛ́n	비음
+H0	깨	kɛ̀ɛ́	kɛ́	길이
+H0	깨	kɛ̀ɛ́	kɛ́n	둘 이상
+H0	깨	kɛ́	kɛ́n	비음
+H0	깨깨	kɛ̀ɛnkɛ	kɛ́nkɛn	둘 이상
+H0	깨새깨새	kɛ̀ɛsɛkɛɛsɛ	kɛ́sɛkɛsɛ	길이
+H0	깰래깰라	kɛ̀lɛkɛla	kɛ̀lɛkɛlan	비음
+H0	끼리	kìrin	kíiri	둘 이상
+H0	끼리	kìrin	kíri	비음
+H0	끼리	kíiri	kíri	길이
+H0	끼시까사	kìsikasa	kíisikaasa	길이
+H0	끼새마	kìsɛma	kìsɛman	비음
+H0	꼬	kò	kòn	비음
+H0	꼬	kò	kón	비음
+H0	꼬	kòn	kó	비음
+H0	꼬	kó	kón	비음
+H0	꼬꼬	kòkò	kònko	비음
+H0	꼬꼬	kòkò	kónkon	비음
+H0	꼬꼬	kònko	kónkon	비음
+H0	꼴로	kòlon	kólo	비음
+H0	꼴로	kólo	kólon	비음
+H0	꼴로깔라	kòlokala	kòlonkala	비음
+H0	꼴로꼴로	kòlokolo	kòlonkolon	비음
+H0	꼴로꼴로	kòlonkolon	kólokolo	비음
+H0	꼴로마	kóloma	kólonman	비음
+H0	꼬니	kòni	kónɲin	둘 이상
+H0	꼬까꼬	kónkànko	kónkànkon	비음
+H0	꼬리	kòori	kóri	길이
+H0	꼬로	kòoro	kòro	길이
+H0	꼬로	kòoro	kóro	길이
+H0	꼬로	kòoro	kóron	둘 이상
+H0	꼬로	kòro	kóoro	길이
+H0	꼬로	kòro	kóron	비음
+H0	꼬로	kóoro	kóro	길이
+H0	꼬로	kóoro	kóron	둘 이상
+H0	꼬로	kóro	kóron	비음
+H0	꼬로까라	kòorokaara	kórokara	길이
+H0	꼬로까라	kòorokàara	kórokara	길이
+H0	ᄁᆞ	kɔ̀	kɔ̀n	비음
+H0	ᄁᆞ	kɔ̀	kɔ́n	비음
+H0	ᄁᆞ	kɔ̀n	kɔ́	비음
+H0	ᄁᆞ	kɔ́	kɔ́n	비음
+H0	ᄁᆞ다	kɔ́da	kɔ́dan	비음
+H0	ᄁᆞᅗᅢ	kɔ́fɛ̀	kɔ́nfɛn	비음
+H0	ᄁᆞᄀᆞ	kɔ̀gɔ	kɔ́ngɔ	비음
+H0	ᄁᆞᄀᆞ	kɔ́gɔ	kɔ́ngɔ	비음
+H0	ᄁᆞᄁᆞᄅᆞ	kɔ́kɔrɔ	kɔ́nkɔ̀rɔ	비음
+H0	ᄁᆞᆯᄅᆞ	kɔ̀lɔn	kɔ̀ɔlɔ	둘 이상
+H0	ᄁᆞᆯᄅᆞ	kɔ̀lɔn	kɔ̀ɔlɔn	길이
+H0	ᄁᆞᆯᄅᆞ	kɔ̀lɔn	kɔ́lɔ	비음
+H0	ᄁᆞᆯᄅᆞ	kɔ̀ɔlɔ	kɔ̀ɔlɔn	비음
+H0	ᄁᆞᆯᄅᆞ	kɔ̀ɔlɔ	kɔ́lɔ	길이
+H0	ᄁᆞᆯᄅᆞ	kɔ̀ɔlɔn	kɔ́lɔ	둘 이상
+H0	ᄁᆞᄂᆞ	kɔ̀nɔ	kɔ́nɔn	비음
+H0	ᄁᆞᄂᆞ	kɔ́nɔ	kɔ́nɔn	비음
+H0	ᄁᆞᄂᆞᄄᆞ	kɔ̀nɔntɔn	kɔ́nɔtɔn	비음
+H0	ᄁᆞ때	kɔ̀tɛ	kɔ́ntɛ̀	비음
+H0	ᄁᆞ때	kɔ̀tɛ	kɔ́tɛɛ	길이
+H0	ᄁᆞ때	kɔ́ntɛ̀	kɔ́tɛ	비음
+H0	ᄁᆞ때	kɔ́ntɛ̀	kɔ́tɛɛ	둘 이상
+H0	ᄁᆞ때	kɔ́tɛ	kɔ́tɛɛ	길이
+H0	ᄁᆞ리	kɔ̀ri	kɔ́ɔri	길이
+H0	ᄁᆞ리	kɔ̀rí	kɔ́ɔri	길이
+H0	ᄁᆞ리	kɔ́ri	kɔ́ɔri	길이
+H0	ᄁᆞᄅᆞ	kɔ̀rɔ	kɔ́rɔn	비음
+H0	ᄁᆞᄅᆞ	kɔ́rɔ	kɔ́rɔn	비음
+H0	ᄁᆞᄅᆞ마	kɔ̀rɔman	kɔ́rɔma	비음
+H0	ᄁᆞᄅᆞ따	kɔ́rɔntan	kɔ́rɔtà	비음
+H0	ᄁᆞᄉᆞ	kɔ̀sɔ	kɔ́sɔn	비음
+H0	꾸	kùn	kú	비음
+H0	꾸	kú	kún	비음
+H0	꾸바	kùnba	kúba	비음
+H0	꾸ᄇᆞ	kùnbɔ	kúbɔ	비음
+H0	꾸ᄇᆞ	kùnbɔ́	kúbɔ	비음
+H0	꾸ᅗᅵ	kùnfin	kúfin	비음
+H0	꾸꼴로	kùnkolo	kúkolo	비음
+H0	꾸꼴로	kùnkólo	kúkolo	비음
+H0	꾸꾸	kùnkun	kùúkù	둘 이상
+H0	꾸꾸	kùnkun	kúkun	비음
+H0	꾸꾸	kùúkù	kúkun	둘 이상
+H0	꾸마	kùnma	kúma	비음
+H0	꾸마나	kúmana	kúmanan	비음
+H0	꾸나	kùnna	kúna	비음
+H0	꾸나	kùnná	kúna	비음
+H0	꾸나	kúna	kúnna	비음
+H0	꾸나ᅗᅡ	kùnnafá	kúnafaa	둘 이상
+H0	꾸ᄇᆞ꼴라	kùnbɔkola	kùnbɔnkola	비음
+H0	꾸ᅗᅢ	kùnfɛn	kùnfɛ̀	비음
+H0	꾸시	kùnsin	kúsi	비음
+H0	꾸따	kùntaa	kúntan	둘 이상
+H0	꾸라	kùran	kúra	비음
+H0	꾸루	kùru	kùrun	비음
+H0	꾸루	kùru	kúrun	비음
+H0	꾸루	kùru	kúuru	길이
+H0	꾸루	kùrun	kúuru	둘 이상
+H0	꾸루	kúrun	kúuru	둘 이상
+H0	꾸수	kùsu	kúusu	길이
+H0	라	lá	láa	길이
+H0	라비	làbin	láabi	둘 이상
+H0	라비	làbin	lábi	비음
+H0	라비	láabi	lábi	길이
+H0	라비	láabi	lábìn	둘 이상
+H0	라비	lábi	lábìn	비음
+H0	라다	làada	láda	길이
+H0	라다	làada	ládan	둘 이상
+H0	라다	láda	ládan	비음
+H0	라ᅗᅡ	làafa	làfa	길이
+H0	라ᅗᅡ	làafa	láfa	길이
+H0	라ᅗᅮ	láafu	láfu	길이
+H0	라까	làaka	lákà	길이
+H0	라까	làaka	lákàn	둘 이상
+H0	라까	lákà	lákàn	비음
+H0	라미내	làaminɛ	lámìnɛ	길이
+H0	라부루	láburu	lábùrun	비음
+H0	라깔라	lákala	lákàlan	비음
+H0	라꼴로	lákolo	lánkolon	비음
+H0	라매	lámɛn	lámɛɛn	길이
+H0	라빠	lànpan	lápan	비음
+H0	라시리	lánsiri	lásiri	비음
+H0	라시리	lánsiri	lásìri	비음
+H0	라또	lánton	láto	비음
+H0	라사	lásà	lásàa	길이
+H0	라따	látaa	látà	길이
+H0	라얠래	láyɛlɛ	láyɛ̀lɛn	비음
+H0	래	lɛ̀	lɛ̀n	비음
+H0	래	lɛ̀	lɛ́n	비음
+H0	래	lɛ̀n	lɛ́	비음
+H0	래	lɛ́	lɛ́n	비음
+H0	래래	lɛ́rɛ	lɛ́rɛn	비음
+H0	마	mà	màa	길이
+H0	마	màa	má	길이
+H0	마ᄇᆞ	màbɔ́	máabɔ	길이
+H0	마꼬	màako	màkò	길이
+H0	마꼬	màako	mánko	둘 이상
+H0	마꼬	màkò	mánko	비음
+H0	마마	màama	màma	길이
+H0	마마	màama	máma	길이
+H0	마마니니	màamaɲini	màmàɲíni	길이
+H0	마나	màna	máana	길이
+H0	마나	máana	mána	길이
+H0	마나	máana	mánà	길이
+H0	마나마	màanama	mànama	길이
+H0	마나마	màanama	mánama	길이
+H0	마다	màdá	màndá	비음
+H0	마다	màdá	mánda	비음
+H0	마ᅗᅡ	màfá	mànfan	비음
+H0	마가	màga	màgan	비음
+H0	마고	màgo	màngo	비음
+H0	마까	màkan	mànkan	비음
+H0	마까	màkan	mánkan	비음
+H0	마깔라	mànkalan	mánkàla	비음
+H0	마사	màsa	mánsa	비음
+H0	마사	mánsa	mása	비음
+H0	마ᄄᆞ	màntɔ	màntɔn	비음
+H0	마ᄄᆞ	màntɔ	màntɔ̀n	비음
+H0	마우	mánwu	máwu	비음
+H0	마라까	màraka	máranka	비음
+H0	마라까	máraka	máranka	비음
+H0	마얠래	màyɛ̀lɛn	màyɛ́lɛ	비음
+H0	메루	mèru	mérun	비음
+H0	매	mɛ̀	mɛ́n	비음
+H0	매	mɛ̀	mɛ́ɛn	둘 이상
+H0	매	mɛ́n	mɛ́ɛn	길이
+H0	매발리	mɛ́nbali	mɛ́ɛnbali	길이
+H0	매리	mɛ́ri	mɛ́ɛri	길이
+H0	매래깨	mɛ́rɛkɛ	mɛ́rɛnkɛ	비음
+H0	미리	mìri	míiri	길이
+H0	미나	mìnan	mìnna	비음
+H0	미내	mìnɛ	mìnɛn	비음
+H0	미니	míni	mínnin	비음
+H0	미시	mìsi	mínsin	비음
+H0	ᄆᆞ니	mɔ̀ni	mɔ̀ɔni	길이
+H0	ᄆᆞᄉᆞ	mɔ̀nsɔn	mɔ́sɔ	비음
+H0	ᄆᆞᄉᆞ	mɔ̀nsɔn	mɔ́sɔn	비음
+H0	ᄆᆞᄉᆞ	mɔ́sɔ	mɔ́sɔn	비음
+H0	무	mù	mùn	비음
+H0	무나	mùnan	mùnná	비음
+H0	무루자	mùruja	mùrujan	비음
+H0	무소마	mùsoma	mùsoman	비음
+H0	날로	náalo	nálon	둘 이상
+H0	나미	náami	námin	둘 이상
+H0	나따	nàantan	nàntan	길이
+H0	나따	nàantan	nàta	둘 이상
+H0	나따	nàntan	nàta	비음
+H0	나바라	nàbara	nánbara	비음
+H0	나까마	nàkanma	nànkama	비음
+H0	₍ㄴ₎ᄍᆞ	ncɔ̀n	ncɔ́	비음
+H0	내	nɛ̀	nɛ̀n	비음
+H0	내내	nɛ̀ɛnɛ	nɛ́nɛ	길이
+H0	내개	nɛ̀gɛ	nɛ́gɛn	비음
+H0	내개마	nɛ̀gɛma	nɛ̀gɛman	비음
+H0	내개내개	nɛ́gɛnnɛgɛn	nɛ́gɛnɛgɛ	비음
+H0	₍ㄴ₎가니	ngáanin	ngáɲi	둘 이상
+H0	₍ㄴ₎ᄀᆞ	ngɔ̀	ngɔ̀n	비음
+H0	₍ㄴ₎ᄀᆞ	ngɔ̀	ngɔ́n	비음
+H0	니	nì	nìn	비음
+H0	니	nì	ɲì	자음
+H0	니	nì	ɲìn	둘 이상
+H0	니	nì	ɲín	둘 이상
+H0	니	nìn	ní	비음
+H0	니	nìn	ɲì	둘 이상
+H0	니	nìn	ɲìn	자음
+H0	니	nìn	ɲín	자음
+H0	니	ní	ɲì	자음
+H0	니	ní	ɲìn	둘 이상
+H0	니	ní	ɲín	둘 이상
+H0	니	ɲì	ɲìn	비음
+H0	니	ɲì	ɲín	비음
+H0	니리	nìri	níiri	길이
+H0	니주구	níjugu	ɲìnjugu	둘 이상
+H0	니나	nìnaa	ɲìna	둘 이상
+H0	니니	nìnnin	ɲíni	둘 이상
+H0	니ᄉᆞ	nísɔn	ɲìsɔn	자음
+H0	니따	nìta	ɲíntan	둘 이상
+H0	₍ㄴ₎까	nkàn	ǹka	비음
+H0	₍ㄴ₎깨래	nkɛ̀rɛ	nkɛ́ɛrɛn	둘 이상
+H0	₍ㄴ₎깨래니	nkɛ̀rɛnín	nkɛ́ɛrɛnnín	둘 이상
+H0	₍ㄴ₎끼리	nkìri	nkìrin	비음
+H0	ᄂᆞᄀᆞᅗᅵ	nɔ́gɔfi	nɔ́gɔfin	비음
+H0	ᄂᆞ니	nɔ́ni	nɔ́ɔni	길이
+H0	ᄂᆞ니깰라	nɔ́nikɛla	nɔ́nikɛlan	비음
+H0	ᄂᆞᄂᆞ	nɔ̀ɔnɔ	nɔ́nɔ	길이
+H0	ᄂᆞᄅᆞ	nɔ̀ɔrɔ	nɔ́rɔ	길이
+H0	ᄂᆞᄅᆞ	nɔ́rɔ	nɔ́ɔrɔ	길이
+H0	₍ㄴ₎빠라	npàara	npàra	길이
+H0	₍ㄴ₎뽀	npòn	npó	비음
+H0	₍ㄴ₎ᄈᆞᄅᆞ	npɔ̀rɔn	npɔ́rɔ	비음
+H0	₍ㄴ₎떼	ntè	ntèn	비음
+H0	₍ㄴ₎또	ntòn	ntó	비음
+H0	₍ㄴ₎또	ntó	ntón	비음
+H0	₍ㄴ₎똘로	ntòlo	ntòolo	길이
+H0	₍ㄴ₎똘로	ntòlo	ntóolo	길이
+H0	₍ㄴ₎똘로	ntòolo	ntólo	길이
+H0	₍ㄴ₎똘로	ntólo	ntóolo	길이
+H0	₍ㄴ₎ᄄᆞᄅᆞ	ntɔ̀rɔ	ntɔ́rɔn	비음
+H0	₍ㄴ₎ᄄᆞᄅᆞ	ntɔ́rɔ	ntɔ́rɔn	비음
+H0	누	nù	nún	비음
+H0	누구마	nùguma	nùguman	비음
+H0	누꾸루	núkurun	núnkurun	비음
+H0	냐	ɲà	ɲàa	길이
+H0	냐리	ɲàari	ɲári	길이
+H0	냐가	ɲàga	ɲàgan	비음
+H0	냐가	ɲàga	ɲánga	비음
+H0	냐가	ɲàgan	ɲága	비음
+H0	냐가	ɲàgan	ɲánga	비음
+H0	냐가	ɲága	ɲánga	비음
+H0	냬꾸	ɲɛ́ku	ɲɛ́kun	비음
+H0	냬시	ɲɛ́si	ɲɛ́sin	비음
+H0	냬따	ɲɛ́ta	ɲɛ́taa	길이
+H0	니기	ɲígi	ɲígin	비음
+H0	ᄂᆝᄀᆞ	ɲɔ̀gɔn	ɲɔ́ngɔ	비음
+H0	ᄂᆝᄀᆞ	ɲɔ́gɔn	ɲɔ́ngɔ	비음
+H0	ᄂᆝ끼	ɲɔ̀ki	ɲɔ́ɔki	길이
+H0	ᄂᆝᄂᆞ	ɲɔ̀nɔ	ɲɔ́nɔn	비음
+H0	ᄂᆝᄂᆞ	ɲɔ́nɔ	ɲɔ́nɔn	비음
+H0	ᅌᅡ나	ŋàna	ŋáana	길이
+H0	ᅌᅡ라	ŋàara	ŋáraa	길이
+H0	ᄋᆞᄒᆞ	ɔ̀hɔɔ	ɔ̀nhɔ́n	둘 이상
+H0	빠	pá	pán	비음
+H0	빠라	pàara	pára	길이
+H0	빨라	pàla	pàlan	비음
+H0	빠빨라	pánpala	pánpalan	비음
+H0	빠빠	pánpán	pápa	비음
+H0	빠우	pánwu	páwu	비음
+H0	빼래	pɛ́rɛ	pɛ́rɛn	비음
+H0	삐	pí	pín	비음
+H0	삐삐	pípi	pípii	길이
+H0	뽀로	pòron	póro	비음
+H0	뽀로	pòron	póroo	둘 이상
+H0	뽀로	póro	póroo	길이
+H0	뽀로뽀로	pòronporon	póroporo	비음
+H0	사	sà	sàn	비음
+H0	사	sà	sán	비음
+H0	사	sàn	sá	비음
+H0	사	sá	sán	비음
+H0	사ᅗᅩ	sàfo	sáafo	길이
+H0	사ᅗᅮ룰라이	sàafúrulayi	sàfuruláyi	길이
+H0	살레	sáale	sáalen	비음
+H0	살로	sàalo	sálòn	둘 이상
+H0	사니	sànni	sáani	둘 이상
+H0	사니	sànni	sáni	비음
+H0	사니	sànni	sánì	비음
+H0	사니	sáani	sáni	길이
+H0	사니	sáani	sánì	길이
+H0	사바	sàba	sàbaa	길이
+H0	사바	sàba	sàban	비음
+H0	사바	sàba	sànbaa	둘 이상
+H0	사바	sàbaa	sàban	둘 이상
+H0	사바	sàbaa	sànbaa	비음
+H0	사바	sàbaa	sába	길이
+H0	사바	sàban	sànbaa	둘 이상
+H0	사바	sàban	sába	비음
+H0	사바	sànbaa	sába	둘 이상
+H0	사바나	sàbana	sábanan	비음
+H0	사불라	sábula	sábulan	비음
+H0	사ᅗᅡ	sáfa	sánfa	비음
+H0	사ᅗᅢ	sàfɛ	sàfɛn	비음
+H0	사ᅗᅢ	sàfɛ	sànfɛn	비음
+H0	사ᅗᅢ	sàfɛ	sánfɛ̀	비음
+H0	사ᅗᅢ	sàfɛn	sànfɛn	비음
+H0	사ᅗᅢ	sàfɛn	sánfɛ̀	비음
+H0	사ᅗᅢ	sànfɛn	sánfɛ̀	비음
+H0	사가	sàga	sàgan	비음
+H0	사가	sàga	sànga	비음
+H0	사가	sàga	sánga	비음
+H0	사가	sàgan	sànga	비음
+H0	사가	sàgan	sánga	비음
+H0	사고	sàgo	sàgon	비음
+H0	사고	sàgo	ságon	비음
+H0	사꼴로	sàkolo	sánkolo	비음
+H0	살라	sàla	sàlan	비음
+H0	사가라	sàngara	sàngaran	비음
+H0	사미내나	sánminɛna	sánminɛnan	비음
+H0	사따	sànta	sàta	비음
+H0	사따	sànta	sáta	비음
+H0	사누마	sánuma	sánuman	비음
+H0	사라	sàra	sáran	비음
+H0	사라	sára	sáran	비음
+H0	세	sèn	sé	비음
+H0	세	sé	sén	비음
+H0	세바	sènba	sébaa	둘 이상
+H0	세레	séere	sére	길이
+H0	세ᅗᅡ	sènfá	séfa	비음
+H0	세기	sègi	sègin	비음
+H0	세기	sègi	ségin	비음
+H0	셀리바	séliba	sélibaa	길이
+H0	세따	sènta	séntan	비음
+H0	세띠기야	sèntigiya	sétigiya	비음
+H0	새배	sɛ̀bɛ	sɛ́bɛn	비음
+H0	새배니깰라	sɛ́bɛnnikɛla	sɛ́bɛnnikɛlan	비음
+H0	샐래	sɛ̀lɛ	sɛ̀ɛlɛ	길이
+H0	새내	sɛ̀nɛ	sɛ́ɛnɛ	길이
+H0	새내	sɛ́nɛ	sɛ́ɛnɛ	길이
+H0	새개	sɛ̀gɛn	sɛ́gɛ	비음
+H0	새개래	sɛ̀ngɛrɛ	sɛ́gɛrɛ	비음
+H0	새내깰라	sɛ̀nɛkɛla	sɛ̀nɛkɛlan	비음
+H0	시	sì	síi	길이
+H0	시	sì	sín	비음
+H0	시	sí	síi	길이
+H0	시	sí	sín	비음
+H0	시	síi	sín	둘 이상
+H0	시보	sìbon	sìnbon	비음
+H0	시가	síga	sínga	비음
+H0	시리	sìri	síiri	길이
+H0	시리	síiri	síri	길이
+H0	시사	sìisan	sìnsan	둘 이상
+H0	시사	sìisan	sínsan	둘 이상
+H0	시사	sìisan	sísàn	길이
+H0	시사	sìnsan	sísàn	비음
+H0	시사	sínsan	sísàn	비음
+H0	시자	sìjan	sínjan	비음
+H0	시끼새	síkisɛ	sínkisɛ	비음
+H0	시지마	sínjima	sínjiman	비음
+H0	시시	sìnsin	sìsi	비음
+H0	시시	sìsi	sínsin	비음
+H0	시라	sìra	síran	비음
+H0	시라	síra	síran	비음
+H0	소	sò	sóo	길이
+H0	소	só	sóo	길이
+H0	소깔라	sònkala	sókala	비음
+H0	소깨	sòkɛ	sònkɛ	비음
+H0	소로	sóoro	sóro	길이
+H0	ᄉᆞᅗᅢ	sɔ́fɛ	sɔ́nfɛn	비음
+H0	ᄉᆞᄀᆞ	sɔ̀gɔ	sɔ̀ngɔ	비음
+H0	ᄉᆞᆯᄅᆞ	sɔ́lɔ	sɔ́ɔlɔ	길이
+H0	ᄉᆞ니	sɔ̀ni	sɔ̀nni	비음
+H0	ᄉᆞ니	sɔ̀ni	sɔ́nni	비음
+H0	ᄉᆞ니	sɔ̀ni	sɔ́ɔnin	둘 이상
+H0	ᄉᆞ니	sɔ̀nni	sɔ́ɔnin	둘 이상
+H0	ᄉᆞ니	sɔ́nni	sɔ́ɔnin	둘 이상
+H0	ᄉᆞᄅᆞ	sɔ̀rɔ	sɔ́ɔrɔ	길이
+H0	ᄉᆞᄅᆞ	sɔ́rɔ	sɔ́ɔrɔ	길이
+H0	수	sù	sún	비음
+H0	수	sù	súu	길이
+H0	수	sú	sún	비음
+H0	수	sú	súu	길이
+H0	수	sún	súu	둘 이상
+H0	수마	sùman	súma	비음
+H0	수마마	súmama	súmaman	비음
+H0	수나	súna	súnan	비음
+H0	수수	sùnsun	sùsu	비음
+H0	수수	sùnsun	súsu	비음
+H0	수수	sùsu	súnsun	비음
+H0	수수	súnsun	súsu	비음
+H0	수ᄄᆞ	súntɔ	sútɔn	비음
+H0	따	tà	tàa	길이
+H0	따	tà	tàn	비음
+H0	따	tà	táa	길이
+H0	따	tà	tán	비음
+H0	따	tàa	tàn	둘 이상
+H0	따	tàa	tá	길이
+H0	따	tàa	tán	둘 이상
+H0	따	tàn	tá	비음
+H0	따	tàn	táa	둘 이상
+H0	따	tá	táa	길이
+H0	따	tá	tán	비음
+H0	따	táa	tán	둘 이상
+H0	따바	tàba	táabaa	길이
+H0	따꼬	tàko	táako	길이
+H0	따꼬	tàko	tánko	비음
+H0	따꼬	táako	tánko	둘 이상
+H0	딸라	tàala	tàlan	둘 이상
+H0	딸라	tàala	táalan	비음
+H0	딸라	tàala	tála	길이
+H0	딸라	tàlan	táala	둘 이상
+H0	딸라	tàlan	táalan	길이
+H0	딸라	tàlan	tála	비음
+H0	딸라	táala	táalan	비음
+H0	딸라	táala	tála	길이
+H0	딸라	táalan	tála	둘 이상
+H0	따마	tàma	táama	길이
+H0	따마	táama	táma	길이
+H0	따가	tàanga	tàga	둘 이상
+H0	따가	tàanga	tànga	길이
+H0	따가	tàga	tànga	비음
+H0	따따	tàanta	tàntan	둘 이상
+H0	따따	tàanta	tántan	둘 이상
+H0	따라	tàara	tàra	길이
+H0	따라	tàara	táaran	비음
+H0	따라	tàara	tára	길이
+H0	따라	tàra	táaran	둘 이상
+H0	따라	táaran	tára	둘 이상
+H0	따리	tàrí	táari	길이
+H0	따ᄋᆝᄅᆞ	tàyɔrɔ	táayɔrɔ	길이
+H0	따기	tàgi	tàngi	비음
+H0	따기	tàgi	tángi	비음
+H0	따나	tàna	tánnan	비음
+H0	떼꾸	téenkun	téku	둘 이상
+H0	떼루	téru	térun	비음
+H0	때	tɛ̀ɛ	tɛ́	길이
+H0	때때	tɛ̀ɛtɛɛ	tɛ́ntɛn	둘 이상
+H0	때때	tɛ̀ɛtɛɛ	tɛ́tɛ	길이
+H0	때때	tɛ́ntɛn	tɛ́tɛ	비음
+H0	때갤래	tɛ̀gɛlɛ	tɛ́ngɛlɛn	비음
+H0	때래	tɛ̀rɛ	tɛ́rɛn	비음
+H0	때래	tɛ̀rɛ	tɛ́rɛɛ	길이
+H0	때래	tɛ́rɛ	tɛ́rɛn	비음
+H0	때래	tɛ́rɛ	tɛ́rɛɛ	길이
+H0	때래	tɛ́rɛn	tɛ́rɛɛ	둘 이상
+H0	띠	tìn	tí	비음
+H0	띠비따바	tìbitaba	tìibitaaba	길이
+H0	띠리	tìiri	tíri	길이
+H0	띨레	tìle	tìlen	비음
+H0	띨레	tìle	tílen	비음
+H0	띨레세꾸째	tìlesekuncɛ	tìlesenkuncɛ	비음
+H0	띠띠	tìti	tíntin	비음
+H0	띠ᄄᆞ	tìntɔ	tìntɔn	비음
+H0	또	tò	tòn	비음
+H0	또	tò	tón	비음
+H0	또	tòn	tó	비음
+H0	또	tó	tón	비음
+H0	또따	tòntà	tòta	비음
+H0	또띠기	tòtigi	tóntigi	비음
+H0	또로	tòro	tóron	비음
+H0	ᄄᆞ	tɔ̀	tɔ̀n	비음
+H0	ᄄᆞ	tɔ̀	tɔ́n	비음
+H0	ᄄᆞᄄᆞ	tɔ̀ntɔ	tɔ́ntɔn	비음
+H0	ᄄᆞᄅᆞ	tɔ́rɔ	tɔ́ɔrɔ	길이
+H0	뚜	tù	tùn	비음
+H0	뚜	tùn	tú	비음
+H0	뚜구	tùgu	túgun	비음
+H0	뚜구	túgu	túgun	비음
+H0	뚤로	túlo	túlon	비음
+H0	뚤로깰라	túlonkɛla	túlonkɛlan	비음
+H0	뚜뚜	tùntun	tùtu	비음
+H0	뚜뚜	tùntun	tútu	비음
+H0	와	wà	wáa	길이
+H0	와바	wàaba	wáanba	비음
+H0	왈라	wàala	wàla	길이
+H0	왈라	wàala	wàlan	둘 이상
+H0	왈라	wàala	wála	길이
+H0	왈라	wàala	wálan	둘 이상
+H0	왈라	wàala	wálà	길이
+H0	왈라	wàla	wàlan	비음
+H0	왈라	wàla	wálan	비음
+H0	왈라	wàlan	wála	비음
+H0	왈라	wàlan	wálà	비음
+H0	왈라	wála	wálan	비음
+H0	왈라	wálan	wálà	비음
+H0	와소	wàanso	wáso	둘 이상
+H0	와리	wáari	wári	길이
+H0	왈라왈라	wálanwalan	wálawala	비음
+H0	와라까	wáraka	wárakan	비음
+H0	왜째	wɛ́ncɛ	wɛ́ɛcɛ	둘 이상
+H0	워	wò	wòo	길이
+H0	워	wò	wón	비음
+H0	워	wòo	wó	길이
+H0	워	wòo	wón	둘 이상
+H0	워	wó	wón	비음
+H0	월로	wòlo	wólon	비음
+H0	월로	wólo	wólon	비음
+H0	월로바	wóloba	wólobaa	길이
+H0	월로ᅗᅵᆯ라	wólofilan	wólonfìla	비음
+H0	월로왈라	wòlonwalan	wólowala	비음
+H0	워로	wòoro	wòro	길이
+H0	워로	wòoro	wóro	길이
+H0	울라	wúla	wúlan	비음
+H0	우루	wùru	wúruu	길이
+H0	야	yà	yàa	길이
+H0	야	yà	yàn	비음
+H0	야	yà	yáa	길이
+H0	야	yàa	yàn	둘 이상
+H0	야	yàn	yáa	둘 이상
+H0	얄라	yàalan	yáala	비음
+H0	얄라	yàalan	yálà	둘 이상
+H0	얄라	yáala	yálà	길이
+H0	야ᅗᅡ	yàfa	yànfan	비음
+H0	야까	yànka	yánkan	비음
+H0	예	yèn	yé	비음
+H0	옐레	yèelen	yéele	비음
+H0	옐레	yéele	yéelen	비음
+H0	옐레옐레	yéelenyeelen	yéleyele	둘 이상
+H0	얘	yɛ́	yɛ́ɛ	길이
+H0	얠래	yɛ̀lɛ	yɛ̀lɛn	비음
+H0	얠래	yɛ̀lɛn	yɛ́lɛ	비음
+H0	요고로	yògoron	yógoro	비음
+H0	유루	yùuru	yúru	길이
+H1	ᅗᅡ니	fàni	fáɲi	자음
+H1	니	nì	ɲì	자음
+H1	니	ní	ɲì	자음
+H1	닝	nìn	ɲìn	자음
+H1	닝	nìn	ɲín	자음
+H1	니ᄉᆞᆼ	nísɔn	ɲìsɔn	자음
+H0-1	아	à	án	비음
+H0-1	아	à	áà	길이
+H0-1	아	á	án	비음
+H0-1	아	á	áà	길이
+H0-1	아	án	áà	둘 이상
+H0-1	아하	àháàn	ànhán	둘 이상
+H0-1	아니	àní	ŋáni	자음
+H0-1	바	bà	bàa	길이
+H0-1	바	bà	bàn	비음
+H0-1	바	bà	bán	비음
+H0-1	바	bàa	bàn	둘 이상
+H0-1	바	bàa	bá	길이
+H0-1	바	bàa	bán	둘 이상
+H0-1	바	bàn	bá	비음
+H0-1	바	bá	bán	비음
+H0-1	바비	bàbi	báabi	길이
+H0-1	발라	bàalan	bàla	둘 이상
+H0-1	발라	bàalan	bàlan	길이
+H0-1	발라	bàalan	bála	둘 이상
+H0-1	발라	bàalan	bálan	길이
+H0-1	발라	bàla	bàlan	비음
+H0-1	발라	bàla	bálan	비음
+H0-1	발라	bàlan	bála	비음
+H0-1	발라	bála	bálan	비음
+H0-1	발라니	bàalannin	bálanin	둘 이상
+H0-1	바나	bàana	bàanan	비음
+H0-1	바나	bàana	bàna	길이
+H0-1	바나	bàana	bànan	둘 이상
+H0-1	바나	bàana	bána	길이
+H0-1	바나	bàanan	bàna	둘 이상
+H0-1	바나	bàanan	bànan	길이
+H0-1	바나	bàanan	bána	둘 이상
+H0-1	바나	bàna	bànan	비음
+H0-1	바나	bànan	bána	비음
+H0-1	바라	bàra	báara	길이
+H0-1	바라	báara	bára	길이
+H0-1	바라다	bàranda	báarada	둘 이상
+H0-1	바라다	bàranda	báradaa	둘 이상
+H0-1	바라다	báarada	báradaa	길이
+H0-1	바라데	bàraden	báaraden	길이
+H0-1	바리	bàri	báari	길이
+H0-1	바리	báari	bárì	길이
+H0-1	바로	bàro	báarɔ	둘 이상
+H0-1	바로	bàro	báron	비음
+H0-1	바로	báarɔ	báron	둘 이상
+H0-1	바시	bàasi	bàsi	길이
+H0-1	바시	bàasi	bási	길이
+H0-1	바시	bàsi	báasi	길이
+H0-1	바시	báasi	bási	길이
+H0-1	바시마	báasima	básima	길이
+H0-1	바시마	báasima	básiman	둘 이상
+H0-1	바시마	básima	básiman	비음
+H0-1	바야	bàya	báaya	길이
+H0-1	바야	báaya	báya	길이
+H0-1	바바	bàba	bánban	비음
+H0-1	바보	bàbon	bábɔ	둘 이상
+H0-1	바다	bànda	báda	비음
+H0-1	바디	bádì	bándi	비음
+H0-1	바가	bàga	bàgan	비음
+H0-1	바가	bàga	bágan	비음
+H0-1	바가	bàgan	bága	비음
+H0-1	바가	bága	bágan	비음
+H0-1	바지	bànji	báji	비음
+H0-1	바꾸	bàku	bànku	비음
+H0-1	바꾸	bàku	bákun	비음
+H0-1	바꾸	bànku	bákun	비음
+H0-1	발로	bálo	bálon	비음
+H0-1	바마나야	bámananya	bámanaya	비음
+H0-1	바게바	bángeba	bángebaa	길이
+H0-1	바니	báni	bánin	비음
+H0-1	바니	báni	bánni	비음
+H0-1	바니	bánin	bánni	비음
+H0-1	바사	bànsan	bàsan	비음
+H0-1	바사	bànsan	bása	비음
+H0-1	바사	bàsan	bása	비음
+H0-1	바따	bánta	bántan	비음
+H0-1	바띠개바	bátigɛba	bátigɛbaa	길이
+H0-1	바또	bàto	bàton	비음
+H0-1	베떼	bèete	bète	길이
+H0-1	배	bɛ̀n	bɛ́	비음
+H0-1	배	bɛ̀n	bɛ́ɛ	둘 이상
+H0-1	배	bɛ̀n	bɛ́ɛn	길이
+H0-1	배	bɛ́	bɛ́ɛ	길이
+H0-1	배	bɛ́	bɛ́ɛn	둘 이상
+H0-1	배	bɛ́ɛ	bɛ́ɛn	비음
+H0-1	배나	bɛ́nà	bɛ́ɛnna	둘 이상
+H0-1	배니	bɛ́nnin	bɛ́ɛnnin	길이
+H0-1	배니깨	bɛ́nninkɛ	bɛ́ɛnninkɛ	길이
+H0-1	배니무소	bɛ́nninmuso	bɛ́ɛnninmuso	길이
+H0-1	배래배래	bɛ̀rɛbɛrɛ	bɛ̀ɛrɛbɛɛrɛ	길이
+H0-1	배래배래	bɛ̀ɛrɛbɛɛrɛ	bɛ́rɛbɛrɛ	길이
+H0-1	배까	bɛ̀nkan	bɛ́ka	비음
+H0-1	밸래	bɛ̀lɛ	bɛ́lɛn	비음
+H0-1	비	bì	bìn	비음
+H0-1	비	bì	bíi	길이
+H0-1	비	bì	bín	비음
+H0-1	비	bìn	bí	비음
+H0-1	비	bìn	bíi	둘 이상
+H0-1	비	bìn	bî	비음
+H0-1	비	bí	bíi	길이
+H0-1	비	bí	bín	비음
+H0-1	비	bíi	bín	둘 이상
+H0-1	비	bíi	bî	길이
+H0-1	비	bín	bî	비음
+H0-1	빌라꼬	bìlako	bìlańkɔ́	둘 이상
+H0-1	빌라꼬로	bìlakoro	bìlakorɔ	모음 음질
+H0-1	빌라꼬로	bìlakoro	bìlańkɔ́rɔ	둘 이상
+H0-1	빌라꼬로	bìlakorɔ	bìlańkɔ́rɔ	둘 이상
+H0-1	비나	bìnaa	bína	길이
+H0-1	비리	bìri	bírii	길이
+H0-1	비리	bíri	bírii	길이
+H0-1	비리까	bírinka	bírinkan	비음
+H0-1	보	bò	bòn	비음
+H0-1	보	bò	bón	비음
+H0-1	보	bò	bɔ̀	모음 음질
+H0-1	보	bò	bɔ̀n	둘 이상
+H0-1	보	bò	bɔ́	모음 음질
+H0-1	보	bò	bɔ́n	둘 이상
+H0-1	보	bòn	bɔ̀	둘 이상
+H0-1	보	bòn	bɔ̀n	모음 음질
+H0-1	보	bòn	bɔ́	둘 이상
+H0-1	보	bòn	bɔ́n	모음 음질
+H0-1	보	bón	bɔ̀	둘 이상
+H0-1	보	bón	bɔ̀n	모음 음질
+H0-1	보	bón	bɔ́	둘 이상
+H0-1	보	bón	bɔ́n	모음 음질
+H0-1	보	bɔ̀	bɔ̀n	비음
+H0-1	보	bɔ̀	bɔ́n	비음
+H0-1	보	bɔ̀n	bɔ́	비음
+H0-1	보	bɔ́	bɔ́n	비음
+H0-1	보보	bònbon	bóbo	비음
+H0-1	보보	bònbon	bɔ̀bɔ	둘 이상
+H0-1	보보	bònbon	bɔ̀nbɔn	모음 음질
+H0-1	보보	bóbo	bɔ̀bɔ	모음 음질
+H0-1	보보	bóbo	bɔ̀nbɔn	둘 이상
+H0-1	보보	bɔ̀bɔ	bɔ̀nbɔn	비음
+H0-1	보다	bòda	bónda	비음
+H0-1	보다	bòda	bɔ́da	모음 음질
+H0-1	보다	bónda	bɔ́da	둘 이상
+H0-1	보꼴로	bòkolo	bɔ́kolo	모음 음질
+H0-1	보꼴로	bòkolo	bɔ́nkolo	둘 이상
+H0-1	보꼴로	bɔ́kolo	bɔ́nkolo	비음
+H0-1	볼리	bòli	bɔ́li	모음 음질
+H0-1	볼리	bóli	bɔ́li	모음 음질
+H0-1	볼로	bòolo	bólo	길이
+H0-1	볼로	bòolo	bɔ̀lɔ	둘 이상
+H0-1	볼로	bòolo	bɔ́lɔ	둘 이상
+H0-1	볼로	bòolo	bɔ́lɔn	둘 이상
+H0-1	볼로	bólo	bɔ̀lɔ	모음 음질
+H0-1	볼로	bólo	bɔ́lɔ	모음 음질
+H0-1	볼로	bólo	bɔ́lɔn	둘 이상
+H0-1	볼로	bɔ̀lɔ	bɔ́lɔn	비음
+H0-1	볼로	bɔ́lɔ	bɔ́lɔn	비음
+H0-1	볼로다	bóloda	bɔ́lɔnda	둘 이상
+H0-1	볼로까	bólokan	bólokà	비음
+H0-1	볼로꼬	bóloko	bólokɔ	모음 음질
+H0-1	볼로꼬	bólokò	bólokɔ	모음 음질
+H0-1	볼로꼴로	bólokolo	bólokolon	비음
+H0-1	볼로꾸루	bólokuru	bólokurun	비음
+H0-1	볼롤라주구	bólolajugu	bólolanjugu	비음
+H0-1	볼로따	bólontan	bólota	비음
+H0-1	보바	bònba	bɔ́baa	둘 이상
+H0-1	보바	bònba	bɔ́nba	모음 음질
+H0-1	보바	bɔ́baa	bɔ́nba	둘 이상
+H0-1	보니	bónni	bónnin	비음
+H0-1	보로	bòoro	bɔ̀rɔ	둘 이상
+H0-1	보로	bòoro	bɔ́rɔn	둘 이상
+H0-1	보로	bɔ̀rɔ	bɔ́rɔn	비음
+H0-1	보소	bòso	bɔ́nsɔn	둘 이상
+H0-1	보소	bóso	bɔ́nsɔn	둘 이상
+H0-1	보따	bótaa	bɔ́ta	둘 이상
+H0-1	보로또	bɔ̀rɔntɔ	bɔ́rɔtɔ	비음
+H0-1	부	bù	búu	길이
+H0-1	부	bú	búu	길이
+H0-1	부부	búbu	búnbun	비음
+H0-1	부구	bùgu	bùgun	비음
+H0-1	부구	bùgu	búgun	비음
+H0-1	부사	bùnsan	búsan	비음
+H0-1	부라	bùra	búran	비음
+H0-1	부루	bùru	bùrun	비음
+H0-1	부루	bùru	bùuru	길이
+H0-1	부루	bùrun	bùuru	둘 이상
+H0-1	부루	bùrun	búru	비음
+H0-1	부루	bùuru	búru	길이
+H0-1	짜	càn	cá	비음
+H0-1	짜우	cànwu	cáwu	비음
+H0-1	째	cɛ̀	cɛ̀n	비음
+H0-1	째	cɛ̀	cɛ́n	비음
+H0-1	째	cɛ̀n	cɛ́	비음
+H0-1	째	cɛ́	cɛ́n	비음
+H0-1	째데	cɛ̀den	cɛ̀nden	비음
+H0-1	째꾸	cɛ̀kun	cɛ̀ɛnku	둘 이상
+H0-1	째패	cɛ̀fɛn	cɛ́fɛ̀	비음
+H0-1	째마	cɛ̀man	cɛ́mà	비음
+H0-1	째미내	cɛ̀minɛ	cɛ̀minɛn	비음
+H0-1	째니	cɛ̀nin	cɛ̀ɲi	둘 이상
+H0-1	째소	cɛ̀nso	cɛ̀so	비음
+H0-1	째따	cɛ̀ntan	cɛ̀ta	비음
+H0-1	째따	cɛ̀ntan	cɛ́tà	비음
+H0-1	찌	cì	cín	비음
+H0-1	찌	cí	cín	비음
+H0-1	찌다	cída	cínda	비음
+H0-1	쪼	có	cɔ́	모음 음질
+H0-1	쪼고리	cógori	cɔ́gɔri	모음 음질
+H0-1	쪼꼬	cóoko	cɔ́nkɔn	둘 이상
+H0-1	쫄로	còolo	cɔ́ɔlɔ	모음 음질
+H0-1	쪼리	còori	cɔ̀rin	둘 이상
+H0-1	쪼리	còori	cɔ́ri	둘 이상
+H0-1	쪼리	cɔ̀rin	cɔ́ri	비음
+H0-1	쪼로	córon	cɔ́rɔ	둘 이상
+H0-1	쪼쪼	cɔ̀ɔcɔɔ	cɔ́ncɔ	둘 이상
+H0-1	다	dà	dàan	둘 이상
+H0-1	다	dà	dàn	비음
+H0-1	다	dà	dán	비음
+H0-1	다	dàan	dàn	길이
+H0-1	다	dàan	dá	둘 이상
+H0-1	다	dàan	dán	길이
+H0-1	다	dàn	dá	비음
+H0-1	다	dá	dán	비음
+H0-1	다바	dàba	dáaba	길이
+H0-1	다바	dàba	dábaa	길이
+H0-1	다바	dáaba	dába	길이
+H0-1	다바	dáaba	dábaa	길이
+H0-1	다바	dába	dábaa	길이
+H0-1	다무	dàamu	dámù	길이
+H0-1	다니	dàani	dàanin	비음
+H0-1	다니	dàani	dànni	둘 이상
+H0-1	다니	dàani	dánni	둘 이상
+H0-1	다니	dàanin	dànni	둘 이상
+H0-1	다니	dàanin	dánni	둘 이상
+H0-1	다소고	dàansɔgɔ	dásɔ̀gɔ	둘 이상
+H0-1	다빌레	dàbilen	dànbilen	비음
+H0-1	다볼로	dábolo	dábɔlɔ	모음 음질
+H0-1	다보	dànbɔ	dábɔ	비음
+H0-1	다째	dàncɛ	dácɛ̀	비음
+H0-1	다째	dàncɛ	dácɛ̀n	비음
+H0-1	다째	dácɛ̀	dácɛ̀n	비음
+H0-1	다도	dádo	dádòn	비음
+H0-1	다도	dádo	dádɔn	둘 이상
+H0-1	다도	dádòn	dádɔn	모음 음질
+H0-1	다파라	dànfara	dáfara	비음
+H0-1	다패	dáfɛ̀	dánfɛn	비음
+H0-1	다피	dànfin	dáfin	비음
+H0-1	다가	dàga	dàgan	비음
+H0-1	다가	dàga	dànga	비음
+H0-1	다가	dàga	dánga	비음
+H0-1	다가	dàgan	dànga	비음
+H0-1	다가	dàgan	dága	비음
+H0-1	다가	dàgan	dánga	비음
+H0-1	다가	dànga	dága	비음
+H0-1	다가	dága	dánga	비음
+H0-1	다자	dàjan	dájà	비음
+H0-1	다깔라	dànkalan	dákala	비음
+H0-1	다까	dànka	dànkan	비음
+H0-1	다까	dànka	dákan	비음
+H0-1	다까	dànka	dánkan	비음
+H0-1	다까	dànkan	dákan	비음
+H0-1	다까	dákan	dánkan	비음
+H0-1	다까리	dànkari	dákari	비음
+H0-1	다꼴로	dákolo	dákolon	비음
+H0-1	다꼬로	dànkɔrɔ	dákoron	둘 이상
+H0-1	다꾸	dànkun	dáku	비음
+H0-1	다꾸	dànkun	dákun	비음
+H0-1	다꾸	dáku	dákun	비음
+H0-1	다꾸루	dànkuru	dákurun	비음
+H0-1	달라	dàla	dálan	비음
+H0-1	달라	dála	dálan	비음
+H0-1	달라까	dálakan	dálakà	비음
+H0-1	달라꼬	dálako	dálakon	비음
+H0-1	다마	dàma	dànma	비음
+H0-1	다마	dàma	dáman	비음
+H0-1	다마	dàma	dánma	비음
+H0-1	다마	dànma	dáma	비음
+H0-1	다마	dànma	dáman	비음
+H0-1	다마	dáma	dáman	비음
+H0-1	다마	dáma	dánma	비음
+H0-1	다마	dáman	dánma	비음
+H0-1	다나	dànna	dána	비음
+H0-1	다나	dànna	dánan	비음
+H0-1	다나	dána	dánan	비음
+H0-1	다나	dána	dánna	비음
+H0-1	다나	dánan	dánna	비음
+H0-1	다니깰라	dànnikɛla	dànnikɛlan	비음
+H0-1	다따	dántan	dátà	비음
+H0-1	다띠개	dàntigɛ	dátìgɛ	비음
+H0-1	다띠개	dàntìgɛ	dátìgɛ	비음
+H0-1	다또	dàntɔ	dàtɔ	비음
+H0-1	다또	dàntɔ	dátɔ	비음
+H0-1	데	dè	dèn	비음
+H0-1	데	dè	dén	비음
+H0-1	데데게루	dèdegeru	dèndegeru	비음
+H0-1	데꾸	dèenkun	dénkun	길이
+H0-1	데구	dègun	dèngu	비음
+H0-1	대	dɛ́	dɛ́n	비음
+H0-1	대배	dɛ̀bɛ	dɛ̀bɛn	비음
+H0-1	대배	dɛ̀bɛn	dɛ́bɛ	비음
+H0-1	대대	dɛ̀ndɛn	dɛ́ndɛ	비음
+H0-1	대대	dɛ̀ndɛn	dɛ́ɛndɛ	둘 이상
+H0-1	대대	dɛ́ndɛ	dɛ́ɛndɛ	길이
+H0-1	대개	dɛ̀gɛ	dɛ́gɛn	비음
+H0-1	댈래	dɛ́lɛ	dɛ́nlɛn	비음
+H0-1	대래	dɛ̀rɛ	dɛ́rɛɛ	길이
+H0-1	대래	dɛ́rɛ	dɛ́rɛɛ	길이
+H0-1	디고	dìgon	dìngɔ	둘 이상
+H0-1	도	dòn	dó	비음
+H0-1	도	dòn	dɔ̀n	모음 음질
+H0-1	도	dòn	dɔ́	둘 이상
+H0-1	도	dòn	dɔ́n	모음 음질
+H0-1	도	dó	dón	비음
+H0-1	도	dó	dɔ̀n	둘 이상
+H0-1	도	dó	dɔ́	모음 음질
+H0-1	도	dó	dɔ́n	둘 이상
+H0-1	도	dón	dɔ̀n	모음 음질
+H0-1	도	dón	dɔ́	둘 이상
+H0-1	도	dón	dɔ́n	모음 음질
+H0-1	도	dɔ̀n	dɔ́	비음
+H0-1	도	dɔ́	dɔ́n	비음
+H0-1	도도	dòdo	dòndo	비음
+H0-1	도도	dòdo	dòndòn	비음
+H0-1	도도	dòdo	dɔ̀dɔ	모음 음질
+H0-1	도도	dòndo	dòndòn	비음
+H0-1	도도	dòndo	dódo	비음
+H0-1	도도	dòndo	dɔ̀dɔ	둘 이상
+H0-1	도도	dòndòn	dódo	비음
+H0-1	도도	dòndòn	dɔ̀dɔ	둘 이상
+H0-1	도도	dódo	dɔ̀dɔ	모음 음질
+H0-1	도고	dògo	dɔ́gɔ	모음 음질
+H0-1	도고도고니	dógodogonin	dɔ́gɔdɔgɔnin	모음 음질
+H0-1	돌리	dóli	dóoli	길이
+H0-1	돌로	dòolo	dólon	둘 이상
+H0-1	돌로	dòolo	dóloo	길이
+H0-1	돌로	dòolo	dɔ̀lɔ	둘 이상
+H0-1	돌로	dólon	dóloo	둘 이상
+H0-1	돌로	dólon	dóolo	둘 이상
+H0-1	돌로	dólon	dɔ̀lɔ	둘 이상
+H0-1	돌로	dóloo	dóolo	길이
+H0-1	돌로	dóloo	dɔ̀lɔ	둘 이상
+H0-1	돌로	dóolo	dɔ̀lɔ	둘 이상
+H0-1	도바	dónba	dɔ̀nba	모음 음질
+H0-1	도바	dónba	dɔ́nbaa	둘 이상
+H0-1	도바	dɔ̀nba	dɔ́nbaa	길이
+H0-1	도돌리	dòndòlí	dɔ̀dɔli	둘 이상
+H0-1	도돌리	dóndoli	dɔ̀dɔli	둘 이상
+H0-1	도니	dòni	dɔ́nni	둘 이상
+H0-1	도니	dòni	dɔ́ɔnin	둘 이상
+H0-1	도니	dɔ́nni	dɔ́ɔnin	둘 이상
+H0-1	도니딸라	dònitala	dònitalan	비음
+H0-1	도까	dònkan	dɔ̀nka	둘 이상
+H0-1	도꼬	dónkò	dɔ́nko	모음 음질
+H0-1	도노	dòno	dɔ́nɔ	모음 음질
+H0-1	도세	dónse	dɔ̀nsen	둘 이상
+H0-1	도소	dònso	dóso	비음
+H0-1	도로	dóro	dɔ́rɔn	둘 이상
+H0-1	도이	dóyi	dɔ́yi	모음 음질
+H0-1	도깰라	dɔ̀nkɛla	dɔ́kɛla	비음
+H0-1	두	dù	dùn	비음
+H0-1	두	dù	dún	비음
+H0-1	두	dùn	dú	비음
+H0-1	두	dú	dún	비음
+H0-1	두데	dúden	dúnden	비음
+H0-1	두가	dùga	dùgan	비음
+H0-1	두구루	dùnguru	dúguru	비음
+H0-1	에	ée	ê	길이
+H0-1	애	ŋɛ̀n	ɛ̀ɛ	둘 이상
+H0-1	애	ŋɛ̀n	ɛ́	둘 이상
+H0-1	애	ɛ̀ɛ	ɛ́	길이
+H0-1	파	fà	fàn	비음
+H0-1	파	fà	fán	비음
+H0-1	파	fàn	fá	비음
+H0-1	파	fá	fán	비음
+H0-1	파바	fàabaa	fànba	둘 이상
+H0-1	파바	fàabaa	fáaba	길이
+H0-1	파바	fànba	fáaba	둘 이상
+H0-1	파패	fàafɛn	fànfɛ̀	둘 이상
+H0-1	팔라	fàala	fàla	길이
+H0-1	팔라	fàala	fála	길이
+H0-1	팔라	fàala	fálan	둘 이상
+H0-1	팔라	fàla	fáala	길이
+H0-1	팔라	fàla	fálan	비음
+H0-1	팔라	fáala	fála	길이
+H0-1	팔라	fáala	fálan	둘 이상
+H0-1	팔라	fála	fálan	비음
+H0-1	팔레	fàale	fàle	길이
+H0-1	팔레	fàale	fàlen	둘 이상
+H0-1	팔레	fàale	fálen	둘 이상
+H0-1	팔레	fàle	fàlen	비음
+H0-1	팔레	fàle	fálen	비음
+H0-1	팔리	fàali	fàli	길이
+H0-1	팔리	fàali	fáli	길이
+H0-1	파마	fàama	fàma	길이
+H0-1	파따	fàantan	fàntan	길이
+H0-1	파리	fàari	fàri	길이
+H0-1	파리	fàari	fárin	둘 이상
+H0-1	파리	fàri	fáari	길이
+H0-1	파리	fàri	fárin	비음
+H0-1	파리	fáari	fárin	둘 이상
+H0-1	파시	fànsi	fáasi	둘 이상
+H0-1	파가	fàga	fànga	비음
+H0-1	파가	fànga	fága	비음
+H0-1	팔라까따	fàlakantan	fàlankata	비음
+H0-1	팔라꼬	fàlako	fálanko	비음
+H0-1	팔로	fálo	fálon	비음
+H0-1	파나	fàna	fánan	비음
+H0-1	파나	fána	fánan	비음
+H0-1	파니	fàni	fáɲi	자음
+H0-1	파소	fàso	fánso	비음
+H0-1	파소	fàso	fásɔn	둘 이상
+H0-1	파소	fánso	fásɔn	둘 이상
+H0-1	파라	fàra	fàran	비음
+H0-1	파라	fàran	fára	비음
+H0-1	파사	fàsa	fásan	비음
+H0-1	페레	fèere	fèren	둘 이상
+H0-1	페레	fèere	fére	길이
+H0-1	페레	fèren	féere	둘 이상
+H0-1	페레	fèren	fére	비음
+H0-1	페레	féere	fére	길이
+H0-1	패	fɛ̀	fɛ́n	비음
+H0-1	패래	fɛ̀rɛ	fɛ̀rɛn	비음
+H0-1	패래	fɛ̀rɛ	fɛ̀ɛrɛ	길이
+H0-1	패래	fɛ̀rɛ	fɛ́rɛɛ	길이
+H0-1	패래	fɛ̀rɛ	fɛ́ɛrɛ	길이
+H0-1	패래	fɛ̀rɛ	fɛ́ɛrɛn	둘 이상
+H0-1	패래	fɛ̀rɛn	fɛ̀ɛrɛ	둘 이상
+H0-1	패래	fɛ̀rɛn	fɛ́rɛ	비음
+H0-1	패래	fɛ̀rɛn	fɛ́rɛɛ	둘 이상
+H0-1	패래	fɛ̀rɛn	fɛ́ɛrɛ	둘 이상
+H0-1	패래	fɛ̀rɛn	fɛ́ɛrɛn	길이
+H0-1	패래	fɛ̀ɛrɛ	fɛ́rɛ	길이
+H0-1	패래	fɛ̀ɛrɛ	fɛ́rɛɛ	길이
+H0-1	패래	fɛ̀ɛrɛ	fɛ́ɛrɛn	비음
+H0-1	패래	fɛ́rɛ	fɛ́rɛɛ	길이
+H0-1	패래	fɛ́rɛ	fɛ́ɛrɛ	길이
+H0-1	패래	fɛ́rɛ	fɛ́ɛrɛn	둘 이상
+H0-1	패래	fɛ́rɛɛ	fɛ́ɛrɛ	길이
+H0-1	패래	fɛ́rɛɛ	fɛ́ɛrɛn	둘 이상
+H0-1	패래	fɛ́ɛrɛ	fɛ́ɛrɛn	비음
+H0-1	패개	fɛ́gɛn	fɛ́ngɛ	비음
+H0-1	패꼬	fɛ̀ko	fɛ́nko	비음
+H0-1	패래패래	fɛ́rɛfɛrɛ	fɛ́rɛnfɛrɛn	비음
+H0-1	피사	fìnsan	fìsa	비음
+H0-1	피사	fìnsan	fíisa	둘 이상
+H0-1	피사	fìsa	fíisa	길이
+H0-1	피사	fìsa	fínsan	비음
+H0-1	피사	fíisa	fínsan	둘 이상
+H0-1	필라	fìla	fílan	비음
+H0-1	필레	fìle	fílen	비음
+H0-1	필리팔라	fìlifala	fílinfalan	비음
+H0-1	피니꼴라	fìnikola	fìnikolan	비음
+H0-1	피시기	fínsigi	físingi	비음
+H0-1	피리	fìri	fìrin	비음
+H0-1	피리	fìrin	fíri	비음
+H0-1	피얘	fíyɛ	fíyɛn	비음
+H0-1	포	fò	fɔ̀n	둘 이상
+H0-1	포	fò	fɔ́	모음 음질
+H0-1	포	fò	fɔ́n	둘 이상
+H0-1	포	fó	fɔ̀n	둘 이상
+H0-1	포	fó	fɔ́	모음 음질
+H0-1	포	fó	fɔ́n	둘 이상
+H0-1	포	fɔ̀n	fɔ́	비음
+H0-1	포	fɔ́	fɔ́n	비음
+H0-1	포포	fòfo	fɔ́nfɔn	둘 이상
+H0-1	포고	fógon	fɔ́gɔ	둘 이상
+H0-1	폴리	fòli	fɔ́li	모음 음질
+H0-1	폴리깰라	fòlikɛla	fɔ́likɛla	모음 음질
+H0-1	폴로	fòlo	fòlon	비음
+H0-1	폴로	fòlo	fòolo	길이
+H0-1	폴로	fòlo	fólon	비음
+H0-1	폴로	fòlo	fóolo	길이
+H0-1	폴로	fòlo	fɔ̀lɔn	둘 이상
+H0-1	폴로	fòlo	fɔ́lɔ	모음 음질
+H0-1	폴로	fòlo	fɔ́lɔn	둘 이상
+H0-1	폴로	fòlo	fɔ́ɔlɔ	둘 이상
+H0-1	폴로	fòlon	fòolo	둘 이상
+H0-1	폴로	fòlon	fólo	비음
+H0-1	폴로	fòlon	fóolo	둘 이상
+H0-1	폴로	fòlon	fɔ̀lɔn	모음 음질
+H0-1	폴로	fòlon	fɔ́lɔ	둘 이상
+H0-1	폴로	fòlon	fɔ́lɔn	모음 음질
+H0-1	폴로	fòlon	fɔ́ɔlɔ	둘 이상
+H0-1	폴로	fòolo	fólo	길이
+H0-1	폴로	fòolo	fólon	둘 이상
+H0-1	폴로	fòolo	fɔ̀lɔn	둘 이상
+H0-1	폴로	fòolo	fɔ́lɔ	둘 이상
+H0-1	폴로	fòolo	fɔ́lɔn	둘 이상
+H0-1	폴로	fòolo	fɔ́ɔlɔ	모음 음질
+H0-1	폴로	fólo	fólon	비음
+H0-1	폴로	fólo	fóolo	길이
+H0-1	폴로	fólo	fɔ̀lɔn	둘 이상
+H0-1	폴로	fólo	fɔ́lɔ	모음 음질
+H0-1	폴로	fólo	fɔ́lɔn	둘 이상
+H0-1	폴로	fólo	fɔ́ɔlɔ	둘 이상
+H0-1	폴로	fólon	fóolo	둘 이상
+H0-1	폴로	fólon	fɔ̀lɔn	모음 음질
+H0-1	폴로	fólon	fɔ́lɔ	둘 이상
+H0-1	폴로	fólon	fɔ́lɔn	모음 음질
+H0-1	폴로	fólon	fɔ́ɔlɔ	둘 이상
+H0-1	폴로	fóolo	fɔ̀lɔn	둘 이상
+H0-1	폴로	fóolo	fɔ́lɔ	둘 이상
+H0-1	폴로	fóolo	fɔ́lɔn	둘 이상
+H0-1	폴로	fóolo	fɔ́ɔlɔ	모음 음질
+H0-1	폴로	fɔ̀lɔn	fɔ́lɔ	비음
+H0-1	폴로	fɔ̀lɔn	fɔ́ɔlɔ	둘 이상
+H0-1	폴로	fɔ́lɔ	fɔ́lɔn	비음
+H0-1	폴로	fɔ́lɔ	fɔ́ɔlɔ	길이
+H0-1	폴로	fɔ́lɔn	fɔ́ɔlɔ	둘 이상
+H0-1	폴로폴로	fòlofolo	fɔ́lɔfɔlɔ	모음 음질
+H0-1	폴로꼬또	fòlokoto	fólonkòto	비음
+H0-1	폴로꼬또	fòlokoto	fólônkóto	비음
+H0-1	포리	fòori	fɔ́ri	둘 이상
+H0-1	포로	fòro	fòron	비음
+H0-1	포로	fòro	fóron	비음
+H0-1	포로	fòro	fɔ́rɔ	모음 음질
+H0-1	포로	fòron	fóro	비음
+H0-1	포로	fòron	fɔ́rɔ	둘 이상
+H0-1	포로	fóro	fóron	비음
+H0-1	포로	fóro	fɔ́rɔ	모음 음질
+H0-1	포로	fóron	fɔ́rɔ	둘 이상
+H0-1	포또딸라	fòtotala	fòtotalan	비음
+H0-1	푸	fù	fún	비음
+H0-1	푸	fú	fún	비음
+H0-1	푸푸	fùfu	fúnfun	비음
+H0-1	푸푸	fúfu	fúnfun	비음
+H0-1	푸가	fùgan	fúga	비음
+H0-1	푸가	fúga	fúgan	비음
+H0-1	푸라	fùra	fúran	비음
+H0-1	푸라	fúra	fúran	비음
+H0-1	푸라깰라	fúrakɛla	fúrakɛlan	비음
+H0-1	푸루	fùru	fúruu	길이
+H0-1	푸루	fúru	fúruu	길이
+H0-1	퐈	fwàn	fwá	비음
+H0-1	퐈	fwá	fwán	비음
+H0-1	퍠	fyɛ̀	fyɛ́n	비음
+H0-1	퍠	fyɛ̀	fyɛ́ɛ	길이
+H0-1	퍠	fyɛ́n	fyɛ́ɛ	둘 이상
+H0-1	가	gà	gàn	비음
+H0-1	가	gà	gáan	둘 이상
+H0-1	가	gà	gán	비음
+H0-1	가	gàn	gá	비음
+H0-1	가	gàn	gáan	길이
+H0-1	가	gá	gáan	둘 이상
+H0-1	가	gá	gán	비음
+H0-1	가	gáan	gán	길이
+H0-1	갈라	gàla	gáala	길이
+H0-1	갈라	gáala	gála	길이
+H0-1	가라가라	gàaragaara	gáragàra	길이
+H0-1	가가	gàngan	gága	비음
+H0-1	갈로	gàlo	gálon	비음
+H0-1	가나	gàna	gánan	비음
+H0-1	가나	gána	gánan	비음
+H0-1	가가라	gàngara	gángaran	비음
+H0-1	가소	gànso	gàso	비음
+H0-1	게떼	gènte	géte	비음
+H0-1	게레	gère	gèren	비음
+H0-1	게레	gère	géren	비음
+H0-1	게레	gèren	gére	비음
+H0-1	게레	gére	géren	비음
+H0-1	갤래	gɛ̀lɛ	gɛ̀lɛn	비음
+H0-1	갤래	gɛ̀lɛn	gɛ́lɛ	비음
+H0-1	개래	gɛ̀rɛ	gɛ̀rɛn	비음
+H0-1	개래	gɛ̀rɛ	gɛ́rɛn	비음
+H0-1	개래개래	gɛ̀rɛgɛrɛ	gɛ̀rɛngɛrɛn	비음
+H0-1	개래개래	gɛ̀rɛngɛrɛn	gɛ́rɛgɛ̀rɛ	비음
+H0-1	기따	gìntan	gìta	비음
+H0-1	고	gò	gɔ̀n	둘 이상
+H0-1	고	gó	gɔ̀n	둘 이상
+H0-1	고고로	gógoro	gɔ́ngɔrɔ	둘 이상
+H0-1	고고로	gógoro	gɔ́ngɔrɔn	둘 이상
+H0-1	고고로	gɔ́ngɔrɔ	gɔ́ngɔrɔn	비음
+H0-1	골로	gòlo	gɔ̀lɔn	둘 이상
+H0-1	고고	góngon	gɔ́ngɔn	모음 음질
+H0-1	고로	gòron	góro	비음
+H0-1	고로	gòron	gɔ̀rɔ	둘 이상
+H0-1	고로	gòron	gɔ́rɔ	둘 이상
+H0-1	고로	góro	gɔ̀rɔ	모음 음질
+H0-1	고로	góro	gɔ́rɔ	모음 음질
+H0-1	고로꼬	gòroko	gɔ̀rɔkɔ	모음 음질
+H0-1	하	hà	hàan	둘 이상
+H0-1	하	hà	hán	비음
+H0-1	하	hàan	hán	길이
+H0-1	할리	hàli	háali	길이
+H0-1	할리	háali	hálì	길이
+H0-1	이	ìn	í	비음
+H0-1	이	ìn	íi	둘 이상
+H0-1	이	í	íi	길이
+H0-1	자	jà	jàa	길이
+H0-1	자	jà	jàn	비음
+H0-1	자	jà	ján	비음
+H0-1	자	jàa	jàn	둘 이상
+H0-1	자	jàa	ján	둘 이상
+H0-1	자비	jàbi	jáabi	길이
+H0-1	자라	jàra	jáaran	둘 이상
+H0-1	자바	jàba	jàbaa	길이
+H0-1	자바	jàba	jànba	비음
+H0-1	자바	jàbaa	jànba	둘 이상
+H0-1	자발라	jàbaala	jàbalan	둘 이상
+H0-1	자끼	jàki	jánki	비음
+H0-1	잘라	jàla	jàlan	비음
+H0-1	잘라	jàla	jálan	비음
+H0-1	잘라	jàlan	jála	비음
+H0-1	잘라	jála	jálan	비음
+H0-1	자사	jànsa	jása	비음
+H0-1	자또	jàntó	játɔ	둘 이상
+H0-1	자소	jàso	jàson	비음
+H0-1	자딸라	jàtala	jàtalan	비음
+H0-1	제니	jèni	zèni	자음
+H0-1	재	jɛ̀	jɛ̀n	비음
+H0-1	재	jɛ̀n	jɛ́	비음
+H0-1	재래	jɛ̀rɛ	jɛ̀ɛrɛ	길이
+H0-1	재개	jɛ̀ngɛn	jɛ́gɛ	비음
+H0-1	재개왈라	jɛ́gɛwala	jɛ́gɛwalan	비음
+H0-1	지	jìn	jí	비음
+H0-1	지보	jíbɔ	jíbɔn	비음
+H0-1	지기	jìgi	jìgin	비음
+H0-1	지기	jìgin	jígi	비음
+H0-1	지기다	jìgida	jìginda	비음
+H0-1	지지	jíji	jínjin	비음
+H0-1	지라	jìra	jíran	비음
+H0-1	지리마	jírima	jíriman	비음
+H0-1	조	jò	jɔ̀	모음 음질
+H0-1	조	jò	jɔ̀n	둘 이상
+H0-1	조	jò	jɔ́n	둘 이상
+H0-1	조	jò	jɔ̂n	둘 이상
+H0-1	조	jó	jɔ̀	모음 음질
+H0-1	조	jó	jɔ̀n	둘 이상
+H0-1	조	jó	jɔ́n	둘 이상
+H0-1	조	jó	jɔ̂n	둘 이상
+H0-1	조	jɔ̀	jɔ̀n	비음
+H0-1	조	jɔ̀	jɔ́n	비음
+H0-1	조	jɔ̀	jɔ̂n	비음
+H0-1	조고	jógo	jɔ̀gɔn	둘 이상
+H0-1	졸리마	jòlima	jòliman	비음
+H0-1	졸로	jólo	jɔ̀lɔ	모음 음질
+H0-1	졸로	jólo	jɔ́lɔ	모음 음질
+H0-1	조조	jónjon	jɔ̀njɔn	모음 음질
+H0-1	조조	jónjon	jɔ́njɔn	모음 음질
+H0-1	조로	jòro	jɔ̀rɔ	모음 음질
+H0-1	주	jù	jún	비음
+H0-1	주	jù	zú	자음
+H0-1	주	jún	zú	둘 이상
+H0-1	주조	jùjɔn	jùjɔ̀	비음
+H0-1	주매	jùmɛ	jùmɛn	비음
+H0-1	까	kà	kàn	비음
+H0-1	까	kà	kán	비음
+H0-1	까	kàn	ká	비음
+H0-1	까	ká	kán	비음
+H0-1	까도	káadɔ	kándòn	둘 이상
+H0-1	까꼬	kàko	káakɔ	둘 이상
+H0-1	까꼬	kàko	káankɔ	둘 이상
+H0-1	까꼬	káakɔ	káankɔ	비음
+H0-1	깔라깔라	kàalakaala	kàlakala	길이
+H0-1	깔라깔라	kàalakaala	kálakala	길이
+H0-1	깔라깔라	kàalakaala	kálankalan	둘 이상
+H0-1	깔라깔라	kàlakala	kálankalan	비음
+H0-1	깔라깔라	kálakala	kálankalan	비음
+H0-1	까나	kàana	kànâ	길이
+H0-1	까나	kàana	kána	길이
+H0-1	까나	kàana	kánna	둘 이상
+H0-1	까나	kàana	kánnan	둘 이상
+H0-1	까나	kànâ	káana	길이
+H0-1	까나	kànâ	kánna	비음
+H0-1	까나	kànâ	kánnan	비음
+H0-1	까나	káana	kána	길이
+H0-1	까나	káana	kánna	둘 이상
+H0-1	까나	káana	kánnan	둘 이상
+H0-1	까나	kána	kánna	비음
+H0-1	까나	kána	kánnan	비음
+H0-1	까나	kánna	kánnan	비음
+H0-1	까까	kàankàan	kàka	둘 이상
+H0-1	까까	kàankàan	kànkan	길이
+H0-1	까까	kàankàan	káka	둘 이상
+H0-1	까까	kàka	kànkan	비음
+H0-1	까까	kànkan	káka	비음
+H0-1	까끼	kàanki	káki	둘 이상
+H0-1	까리	kàanri	kàri	둘 이상
+H0-1	까리	kàanri	káari	비음
+H0-1	까리	kàanri	kári	둘 이상
+H0-1	까리	kàri	káari	길이
+H0-1	까리	káari	kári	길이
+H0-1	까라	kàara	kàra	길이
+H0-1	까라	kàara	káaran	비음
+H0-1	까라	kàara	kára	길이
+H0-1	까라	kàara	káran	둘 이상
+H0-1	까라	kàra	káaran	둘 이상
+H0-1	까라	kàra	káran	비음
+H0-1	까라	káaran	kára	둘 이상
+H0-1	까라	káaran	káran	길이
+H0-1	까라	kára	káran	비음
+H0-1	까로	kàro	kàron	비음
+H0-1	까로	kàro	káaro	길이
+H0-1	까로	kàron	káaro	둘 이상
+H0-1	까바	kàba	kàban	비음
+H0-1	까바	kàba	kánba	비음
+H0-1	까바	kàban	kába	비음
+H0-1	까바	kàban	kánba	비음
+H0-1	까바	kába	kánba	비음
+H0-1	까바꾸루	kàbakurun	kábakuru	비음
+H0-1	까빌라	kàbila	kánbìla	비음
+H0-1	까파리	kàfari	kánfari	비음
+H0-1	까페	káfe	káfen	비음
+H0-1	까까까	kànkankan	kákaka	비음
+H0-1	까깔라	kàkala	kánkala	비음
+H0-1	까꼴로	kàkɔlɔ	kánkolo	둘 이상
+H0-1	까꼴로	kàkɔlɔ	kánkolon	둘 이상
+H0-1	까꼴로	kánkolo	kánkolon	비음
+H0-1	깔라	kàla	kàlan	비음
+H0-1	깔라	kàla	kálan	비음
+H0-1	깔라	kàlan	kála	비음
+H0-1	깔라	kála	kálan	비음
+H0-1	깔라마	kàlama	kálanman	비음
+H0-1	깔라마	kàlamà	kálanman	비음
+H0-1	깔라소	kàlanso	kálanson	비음
+H0-1	깔라따	kàlanta	kàlantan	비음
+H0-1	깔라따	kàlanta	kàlata	비음
+H0-1	깔라따	kàlantan	kàlata	비음
+H0-1	까마꾸	kàmakun	kàmankun	비음
+H0-1	까사	kànsan	kàsa	비음
+H0-1	까사	kànsan	kása	비음
+H0-1	까사	kànsan	kásan	비음
+H0-1	까사	kàsa	kásan	비음
+H0-1	까사	kása	kásan	비음
+H0-1	까시	kàsi	kánsi	비음
+H0-1	께께	kènken	kéke	비음
+H0-1	껠레	kèle	kélen	비음
+H0-1	껠레	kèle	kélèn	비음
+H0-1	껠레나	kélenna	kélennan	비음
+H0-1	껠레야	kèlenya	kèleya	비음
+H0-1	껠레야	kèleya	kélenya	비음
+H0-1	깨	kɛ̀	kɛ̀ɛ́	길이
+H0-1	깨	kɛ̀	kɛ́n	비음
+H0-1	깨	kɛ̀ɛ́	kɛ́	길이
+H0-1	깨	kɛ̀ɛ́	kɛ́n	둘 이상
+H0-1	깨	kɛ́	kɛ́n	비음
+H0-1	깨깨	kɛ̀ɛnkɛ	kɛ́nkɛn	둘 이상
+H0-1	깨새깨새	kɛ̀ɛsɛkɛɛsɛ	kɛ́sɛkɛsɛ	길이
+H0-1	깰래깰라	kɛ̀lɛkɛla	kɛ̀lɛkɛlan	비음
+H0-1	끼리	kìrin	kíiri	둘 이상
+H0-1	끼리	kìrin	kíri	비음
+H0-1	끼리	kíiri	kíri	길이
+H0-1	끼시까사	kìsikasa	kíisikaasa	길이
+H0-1	끼새마	kìsɛma	kìsɛman	비음
+H0-1	꼬	kò	kòn	비음
+H0-1	꼬	kò	kón	비음
+H0-1	꼬	kò	kɔ̀	모음 음질
+H0-1	꼬	kò	kɔ̀n	둘 이상
+H0-1	꼬	kò	kɔ́	모음 음질
+H0-1	꼬	kò	kɔ́n	둘 이상
+H0-1	꼬	kòn	kó	비음
+H0-1	꼬	kòn	kɔ̀	둘 이상
+H0-1	꼬	kòn	kɔ̀n	모음 음질
+H0-1	꼬	kòn	kɔ́	둘 이상
+H0-1	꼬	kòn	kɔ́n	모음 음질
+H0-1	꼬	kó	kón	비음
+H0-1	꼬	kó	kɔ̀	모음 음질
+H0-1	꼬	kó	kɔ̀n	둘 이상
+H0-1	꼬	kó	kɔ́	모음 음질
+H0-1	꼬	kó	kɔ́n	둘 이상
+H0-1	꼬	kón	kɔ̀	둘 이상
+H0-1	꼬	kón	kɔ̀n	모음 음질
+H0-1	꼬	kón	kɔ́	둘 이상
+H0-1	꼬	kón	kɔ́n	모음 음질
+H0-1	꼬	kɔ̀	kɔ̀n	비음
+H0-1	꼬	kɔ̀	kɔ́n	비음
+H0-1	꼬	kɔ̀n	kɔ́	비음
+H0-1	꼬	kɔ́	kɔ́n	비음
+H0-1	꼬바	kóba	kɔ̀ba	모음 음질
+H0-1	꼬비	kòbi	kɔ̀bi	모음 음질
+H0-1	꼬도	kòndo	kódɔn	둘 이상
+H0-1	꼬도	kòndo	kɔ́dòn	둘 이상
+H0-1	꼬도	kódɔn	kɔ́dòn	모음 음질
+H0-1	꼬고	kógo	kɔ̀gɔ	모음 음질
+H0-1	꼬고	kógo	kɔ́gɔ	모음 음질
+H0-1	꼬고	kógo	kɔ́ngɔ	둘 이상
+H0-1	꼬고	kɔ̀gɔ	kɔ́ngɔ	비음
+H0-1	꼬고	kɔ́gɔ	kɔ́ngɔ	비음
+H0-1	꼬꼬	kòkò	kònko	비음
+H0-1	꼬꼬	kòkò	kónkon	비음
+H0-1	꼬꼬	kòkò	kɔ̀nkɔn	둘 이상
+H0-1	꼬꼬	kòkò	kɔ́nkɔn	둘 이상
+H0-1	꼬꼬	kòkò	kɔ́nkɔ́n	둘 이상
+H0-1	꼬꼬	kònko	kónkon	비음
+H0-1	꼬꼬	kònko	kɔ̀nkɔn	둘 이상
+H0-1	꼬꼬	kònko	kɔ́nkɔn	둘 이상
+H0-1	꼬꼬	kònko	kɔ́nkɔ́n	둘 이상
+H0-1	꼬꼬	kónkon	kɔ̀nkɔn	모음 음질
+H0-1	꼬꼬	kónkon	kɔ́nkɔn	모음 음질
+H0-1	꼬꼬	kónkon	kɔ́nkɔ́n	모음 음질
+H0-1	꼴리	kòli	kɔ̀li	모음 음질
+H0-1	꼴로	kòlon	kólo	비음
+H0-1	꼴로	kòlon	kɔ̀lɔn	모음 음질
+H0-1	꼴로	kòlon	kɔ̀ɔlɔ	둘 이상
+H0-1	꼴로	kòlon	kɔ̀ɔlɔn	둘 이상
+H0-1	꼴로	kòlon	kɔ́lɔ	둘 이상
+H0-1	꼴로	kólo	kólon	비음
+H0-1	꼴로	kólo	kɔ̀lɔn	둘 이상
+H0-1	꼴로	kólo	kɔ̀ɔlɔ	둘 이상
+H0-1	꼴로	kólo	kɔ̀ɔlɔn	둘 이상
+H0-1	꼴로	kólo	kɔ́lɔ	모음 음질
+H0-1	꼴로	kólon	kɔ̀lɔn	모음 음질
+H0-1	꼴로	kólon	kɔ̀ɔlɔ	둘 이상
+H0-1	꼴로	kólon	kɔ̀ɔlɔn	둘 이상
+H0-1	꼴로	kólon	kɔ́lɔ	둘 이상
+H0-1	꼴로	kɔ̀lɔn	kɔ̀ɔlɔ	둘 이상
+H0-1	꼴로	kɔ̀lɔn	kɔ̀ɔlɔn	길이
+H0-1	꼴로	kɔ̀lɔn	kɔ́lɔ	비음
+H0-1	꼴로	kɔ̀ɔlɔ	kɔ̀ɔlɔn	비음
+H0-1	꼴로	kɔ̀ɔlɔ	kɔ́lɔ	길이
+H0-1	꼴로	kɔ̀ɔlɔn	kɔ́lɔ	둘 이상
+H0-1	꼴로보	kólobɔ	kɔ́lɔbo	모음 음질
+H0-1	꼴로깔라	kòlokala	kòlonkala	비음
+H0-1	꼴로꼴로	kòlokolo	kòlonkolon	비음
+H0-1	꼴로꼴로	kòlokolo	kɔ̀lɔkɔlɔ	모음 음질
+H0-1	꼴로꼴로	kòlokolo	kɔ́lɔkɔlɔ	모음 음질
+H0-1	꼴로꼴로	kòlonkolon	kólokolo	비음
+H0-1	꼴로꼴로	kòlonkolon	kɔ̀lɔkɔlɔ	둘 이상
+H0-1	꼴로꼴로	kòlonkolon	kɔ́lɔkɔlɔ	둘 이상
+H0-1	꼴로꼴로	kólokolo	kɔ̀lɔkɔlɔ	모음 음질
+H0-1	꼴로꼴로	kólokolo	kɔ́lɔkɔlɔ	모음 음질
+H0-1	꼴로꾸	kólokun	kɔ́lɔkun	모음 음질
+H0-1	꼴로마	kóloma	kólonman	비음
+H0-1	꼴로마	kóloma	kɔ̀ɔlɔma	둘 이상
+H0-1	꼴로마	kólonman	kɔ̀ɔlɔma	둘 이상
+H0-1	꼴로소	kólonson	kɔ́lɔso	둘 이상
+H0-1	꼴로또	kòlonton	kɔ́lɔtɔ	둘 이상
+H0-1	꼬마얠래마	kómayɛlɛma	kɔ́mayɛ̀lɛma	모음 음질
+H0-1	꼬마얠래마	kómayɛ̀lɛma	kɔ́mayɛ̀lɛma	모음 음질
+H0-1	꼬미	kómi	kɔ́mi	모음 음질
+H0-1	꼬보	kònbo	kɔ́bɔ	둘 이상
+H0-1	꼬고로	kòngoron	kɔ́ngɔrɔn	모음 음질
+H0-1	꼬니	kòni	kónɲin	둘 이상
+H0-1	꼬니	kòni	kɔ̀ni	모음 음질
+H0-1	꼬니	kónɲin	kɔ̀ni	둘 이상
+H0-1	꼬까꼬	kónkànko	kónkànkon	비음
+H0-1	꼬꼴로	kónkòlo	kɔ́kolo	둘 이상
+H0-1	꼬꼬로	kònkɔrɔ	kɔ́kɔrɔ	둘 이상
+H0-1	꼬꼬로	kònkɔrɔ	kɔ́nkɔ̀rɔ	모음 음질
+H0-1	꼬꼬로	kɔ́kɔrɔ	kɔ́nkɔ̀rɔ	비음
+H0-1	꼬소고	kónsɔ̀gɔ	kɔ̀nsɔgɔ	모음 음질
+H0-1	꼬노	kóono	kɔ̀nɔ	둘 이상
+H0-1	꼬노	kóono	kɔ́nɔ	둘 이상
+H0-1	꼬노	kóono	kɔ́nɔn	둘 이상
+H0-1	꼬노	kɔ̀nɔ	kɔ́nɔn	비음
+H0-1	꼬노	kɔ́nɔ	kɔ́nɔn	비음
+H0-1	꼬리	kòori	kóri	길이
+H0-1	꼬리	kòori	kɔ̀ri	둘 이상
+H0-1	꼬리	kòori	kɔ̀rí	둘 이상
+H0-1	꼬리	kòori	kɔ́ri	둘 이상
+H0-1	꼬리	kòori	kɔ́ɔri	모음 음질
+H0-1	꼬리	kóri	kɔ̀ri	모음 음질
+H0-1	꼬리	kóri	kɔ̀rí	모음 음질
+H0-1	꼬리	kóri	kɔ́ri	모음 음질
+H0-1	꼬리	kóri	kɔ́ɔri	둘 이상
+H0-1	꼬리	kɔ̀ri	kɔ́ɔri	길이
+H0-1	꼬리	kɔ̀rí	kɔ́ɔri	길이
+H0-1	꼬리	kɔ́ri	kɔ́ɔri	길이
+H0-1	꼬로	kòoro	kòro	길이
+H0-1	꼬로	kòoro	kóro	길이
+H0-1	꼬로	kòoro	kóron	둘 이상
+H0-1	꼬로	kòoro	kɔ̀rɔ	둘 이상
+H0-1	꼬로	kòoro	kɔ́rɔ	둘 이상
+H0-1	꼬로	kòoro	kɔ́rɔn	둘 이상
+H0-1	꼬로	kòro	kóoro	길이
+H0-1	꼬로	kòro	kóron	비음
+H0-1	꼬로	kòro	kɔ̀rɔ	모음 음질
+H0-1	꼬로	kòro	kɔ́rɔ	모음 음질
+H0-1	꼬로	kòro	kɔ́rɔn	둘 이상
+H0-1	꼬로	kóoro	kóro	길이
+H0-1	꼬로	kóoro	kóron	둘 이상
+H0-1	꼬로	kóoro	kɔ̀rɔ	둘 이상
+H0-1	꼬로	kóoro	kɔ́rɔ	둘 이상
+H0-1	꼬로	kóoro	kɔ́rɔn	둘 이상
+H0-1	꼬로	kóro	kóron	비음
+H0-1	꼬로	kóro	kɔ̀rɔ	모음 음질
+H0-1	꼬로	kóro	kɔ́rɔ	모음 음질
+H0-1	꼬로	kóro	kɔ́rɔn	둘 이상
+H0-1	꼬로	kóron	kɔ̀rɔ	둘 이상
+H0-1	꼬로	kóron	kɔ́rɔ	둘 이상
+H0-1	꼬로	kóron	kɔ́rɔn	모음 음질
+H0-1	꼬로	kɔ̀rɔ	kɔ́rɔn	비음
+H0-1	꼬로	kɔ́rɔ	kɔ́rɔn	비음
+H0-1	꼬로까라	kòorokaara	kórokara	길이
+H0-1	꼬로까라	kòorokàara	kórokara	길이
+H0-1	꼬라	kòran	kɔ́ra	둘 이상
+H0-1	꼬로바	kòroba	kɔ́rɔba	모음 음질
+H0-1	꼬로꼬로	kòrokòro	kɔ́rɔkɔrɔ	모음 음질
+H0-1	꼬로꼬로	kórokoro	kɔ́rɔkɔrɔ	모음 음질
+H0-1	꼬로또	kòronto	kɔ́rɔtɔ	둘 이상
+H0-1	꼬사	kòsa	kɔ́sa	모음 음질
+H0-1	꼬사	kòsa	kɔ́sà	모음 음질
+H0-1	꼬소	kòso	kósɔ̀n	둘 이상
+H0-1	꼬소	kòso	kɔ̀sɔ	모음 음질
+H0-1	꼬소	kòso	kɔ́sɔn	둘 이상
+H0-1	꼬소	kósɔ̀n	kɔ̀sɔ	둘 이상
+H0-1	꼬소	kósɔ̀n	kɔ́sɔn	모음 음질
+H0-1	꼬소	kɔ̀sɔ	kɔ́sɔn	비음
+H0-1	꼬따	kòta	kɔ́ta	모음 음질
+H0-1	꼬띠기	kótigi	kɔ́tigi	모음 음질
+H0-1	꼬요꼬요	kóyokoyo	kɔ́yɔkɔyɔ	모음 음질
+H0-1	꼬다	kɔ́da	kɔ́dan	비음
+H0-1	꼬패	kɔ́fɛ̀	kɔ́nfɛn	비음
+H0-1	꼬노또	kɔ̀nɔntɔn	kɔ́nɔtɔn	비음
+H0-1	꼬때	kɔ̀tɛ	kɔ́ntɛ̀	비음
+H0-1	꼬때	kɔ̀tɛ	kɔ́tɛɛ	길이
+H0-1	꼬때	kɔ́ntɛ̀	kɔ́tɛ	비음
+H0-1	꼬때	kɔ́ntɛ̀	kɔ́tɛɛ	둘 이상
+H0-1	꼬때	kɔ́tɛ	kɔ́tɛɛ	길이
+H0-1	꼬로도	kɔ́rɔdòn	kɔ́rɔdɔn	모음 음질
+H0-1	꼬로마	kɔ̀rɔman	kɔ́rɔma	비음
+H0-1	꼬로따	kɔ́rɔntan	kɔ́rɔtà	비음
+H0-1	꾸	kùn	kú	비음
+H0-1	꾸	kú	kún	비음
+H0-1	꾸바	kùnba	kúba	비음
+H0-1	꾸보	kùnbɔ	kúbɔ	비음
+H0-1	꾸보	kùnbɔ́	kúbɔ	비음
+H0-1	꾸피	kùnfin	kúfin	비음
+H0-1	꾸꼴로	kùnkolo	kúkolo	비음
+H0-1	꾸꼴로	kùnkólo	kúkolo	비음
+H0-1	꾸꾸	kùnkun	kùúkù	둘 이상
+H0-1	꾸꾸	kùnkun	kúkun	비음
+H0-1	꾸꾸	kùúkù	kúkun	둘 이상
+H0-1	꾸마	kùnma	kúma	비음
+H0-1	꾸마나	kúmana	kúmanan	비음
+H0-1	꾸나	kùnna	kúna	비음
+H0-1	꾸나	kùnná	kúna	비음
+H0-1	꾸나	kúna	kúnna	비음
+H0-1	꾸나파	kùnnafá	kúnafaa	둘 이상
+H0-1	꾸보꼴라	kùnbɔkola	kùnbɔnkola	비음
+H0-1	꾸패	kùnfɛn	kùnfɛ̀	비음
+H0-1	꾸시	kùnsin	kúsi	비음
+H0-1	꾸따	kùntaa	kúntan	둘 이상
+H0-1	꾸라	kùran	kúra	비음
+H0-1	꾸루	kùru	kùrun	비음
+H0-1	꾸루	kùru	kúrun	비음
+H0-1	꾸루	kùru	kúuru	길이
+H0-1	꾸루	kùrun	kúuru	둘 이상
+H0-1	꾸루	kúrun	kúuru	둘 이상
+H0-1	꾸루보	kùrubɔ	kùrunbo	둘 이상
+H0-1	꾸수	kùsu	kúusu	길이
+H0-1	라	lá	láa	길이
+H0-1	라비	làbin	láabi	둘 이상
+H0-1	라비	làbin	lábi	비음
+H0-1	라비	láabi	lábi	길이
+H0-1	라비	láabi	lábìn	둘 이상
+H0-1	라비	lábi	lábìn	비음
+H0-1	라다	làada	láda	길이
+H0-1	라다	làada	ládan	둘 이상
+H0-1	라다	láda	ládan	비음
+H0-1	라파	làafa	làfa	길이
+H0-1	라파	làafa	láfa	길이
+H0-1	라푸	láafu	láfu	길이
+H0-1	라까	làaka	lákà	길이
+H0-1	라까	làaka	lákàn	둘 이상
+H0-1	라까	lákà	lákàn	비음
+H0-1	라미내	làaminɛ	lámìnɛ	길이
+H0-1	라부루	láburu	lábùrun	비음
+H0-1	라도	ládòn	ládɔn	모음 음질
+H0-1	라도	ládòn	ládɔ̀n	모음 음질
+H0-1	라조	lájo	lájɔ̀	모음 음질
+H0-1	라깔라	lákala	lákàlan	비음
+H0-1	라꼴로	lákolo	lánkolon	비음
+H0-1	라꼴리	làkɔli	lákòoli	둘 이상
+H0-1	라매	lámɛn	lámɛɛn	길이
+H0-1	라빠	lànpan	lápan	비음
+H0-1	라시리	lánsiri	lásiri	비음
+H0-1	라시리	lánsiri	lásìri	비음
+H0-1	라또	lánton	láto	비음
+H0-1	라또	lánton	látɔ̀n	둘 이상
+H0-1	라또	láto	látɔ̀n	둘 이상
+H0-1	라사	lásà	lásàa	길이
+H0-1	라소	làso	lásɔ̀n	둘 이상
+H0-1	라따	látaa	látà	길이
+H0-1	라얠래	láyɛlɛ	láyɛ̀lɛn	비음
+H0-1	래	lɛ̀	lɛ̀n	비음
+H0-1	래	lɛ̀	lɛ́n	비음
+H0-1	래	lɛ̀n	lɛ́	비음
+H0-1	래	lɛ́	lɛ́n	비음
+H0-1	래래	lɛ́rɛ	lɛ́rɛn	비음
+H0-1	로	ló	rɔ́	둘 이상
+H0-1	마	mà	màa	길이
+H0-1	마	màa	má	길이
+H0-1	마보	màbɔ́	máabɔ	길이
+H0-1	마꼬	màako	màkò	길이
+H0-1	마꼬	màako	mánko	둘 이상
+H0-1	마꼬	màkò	mánko	비음
+H0-1	마마	màama	màma	길이
+H0-1	마마	màama	máma	길이
+H0-1	마마니니	màamaɲini	màmàɲíni	길이
+H0-1	마나	màna	máana	길이
+H0-1	마나	máana	mána	길이
+H0-1	마나	máana	mánà	길이
+H0-1	마나마	màanama	mànama	길이
+H0-1	마나마	màanama	mánama	길이
+H0-1	마다	màdá	màndá	비음
+H0-1	마다	màdá	mánda	비음
+H0-1	마파	màfá	mànfan	비음
+H0-1	마가	màga	màgan	비음
+H0-1	마고	màgo	màngo	비음
+H0-1	마까	màkan	mànkan	비음
+H0-1	마까	màkan	mánkan	비음
+H0-1	마깔라	mànkalan	mánkàla	비음
+H0-1	마사	màsa	mánsa	비음
+H0-1	마사	mánsa	mása	비음
+H0-1	마또	mànton	màntɔ	둘 이상
+H0-1	마또	mànton	màntɔn	모음 음질
+H0-1	마또	mànton	màntɔ̀n	모음 음질
+H0-1	마또	màntɔ	màntɔn	비음
+H0-1	마또	màntɔ	màntɔ̀n	비음
+H0-1	마우	mánwu	máwu	비음
+H0-1	마라까	màraka	máranka	비음
+H0-1	마라까	máraka	máranka	비음
+H0-1	마얠래	màyɛ̀lɛn	màyɛ́lɛ	비음
+H0-1	메루	mèru	mérun	비음
+H0-1	매	mɛ̀	mɛ́n	비음
+H0-1	매	mɛ̀	mɛ́ɛn	둘 이상
+H0-1	매	mɛ́n	mɛ́ɛn	길이
+H0-1	매발리	mɛ́nbali	mɛ́ɛnbali	길이
+H0-1	매리	mɛ́ri	mɛ́ɛri	길이
+H0-1	매래깨	mɛ́rɛkɛ	mɛ́rɛnkɛ	비음
+H0-1	미리	mìri	míiri	길이
+H0-1	미나	mìnan	mìnna	비음
+H0-1	미내	mìnɛ	mìnɛn	비음
+H0-1	미니	míni	mínnin	비음
+H0-1	미시	mìsi	mínsin	비음
+H0-1	모로	móoro	mɔ́rɔn	둘 이상
+H0-1	모또	móto	mɔ́ntɔn	둘 이상
+H0-1	모니	mɔ̀ni	mɔ̀ɔni	길이
+H0-1	모소	mɔ̀nsɔn	mɔ́sɔ	비음
+H0-1	모소	mɔ̀nsɔn	mɔ́sɔn	비음
+H0-1	모소	mɔ́sɔ	mɔ́sɔn	비음
+H0-1	무	mù	mùn	비음
+H0-1	무나	mùnan	mùnná	비음
+H0-1	무루자	mùruja	mùrujan	비음
+H0-1	무소마	mùsoma	mùsoman	비음
+H0-1	날로	náalo	nálon	둘 이상
+H0-1	나미	náami	námin	둘 이상
+H0-1	나따	nàantan	nàntan	길이
+H0-1	나따	nàantan	nàta	둘 이상
+H0-1	나따	nàntan	nàta	비음
+H0-1	나바라	nàbara	nánbara	비음
+H0-1	나까마	nàkanma	nànkama	비음
+H0-1	₍ㄴ₎쪼	ncó	ncɔ̀n	둘 이상
+H0-1	₍ㄴ₎쪼	ncó	ncɔ́	모음 음질
+H0-1	₍ㄴ₎쪼	ncɔ̀n	ncɔ́	비음
+H0-1	내	nɛ̀	nɛ̀n	비음
+H0-1	내내	nɛ̀ɛnɛ	nɛ́nɛ	길이
+H0-1	내개	nɛ̀gɛ	nɛ́gɛn	비음
+H0-1	내개마	nɛ̀gɛma	nɛ̀gɛman	비음
+H0-1	내개내개	nɛ́gɛnnɛgɛn	nɛ́gɛnɛgɛ	비음
+H0-1	₍ㄴ₎가니	ngáanin	ngáɲi	둘 이상
+H0-1	₍ㄴ₎골로	ngòolo	ngɔ̀lɔn	둘 이상
+H0-1	₍ㄴ₎고소	ngòonsoon	ngɔ̀so	둘 이상
+H0-1	₍ㄴ₎고	ngɔ̀	ngɔ̀n	비음
+H0-1	₍ㄴ₎고	ngɔ̀	ngɔ́n	비음
+H0-1	니	nì	nìn	비음
+H0-1	니	nì	ɲì	자음
+H0-1	니	nì	ɲìn	둘 이상
+H0-1	니	nì	ɲín	둘 이상
+H0-1	니	nìn	ní	비음
+H0-1	니	nìn	ɲì	둘 이상
+H0-1	니	nìn	ɲìn	자음
+H0-1	니	nìn	ɲín	자음
+H0-1	니	ní	ɲì	자음
+H0-1	니	ní	ɲìn	둘 이상
+H0-1	니	ní	ɲín	둘 이상
+H0-1	니	ɲì	ɲìn	비음
+H0-1	니	ɲì	ɲín	비음
+H0-1	니리	nìri	níiri	길이
+H0-1	니주구	níjugu	ɲìnjugu	둘 이상
+H0-1	니나	nìnaa	ɲìna	둘 이상
+H0-1	니니	nìnnin	ɲíni	둘 이상
+H0-1	니소	nísɔn	ɲìsɔn	자음
+H0-1	니소고	nísɔngo	nísɔngɔ	모음 음질
+H0-1	니따	nìta	ɲíntan	둘 이상
+H0-1	₍ㄴ₎까	nkàn	ǹka	비음
+H0-1	₍ㄴ₎깨래	nkɛ̀rɛ	nkɛ́ɛrɛn	둘 이상
+H0-1	₍ㄴ₎깨래니	nkɛ̀rɛnín	nkɛ́ɛrɛnnín	둘 이상
+H0-1	₍ㄴ₎끼리	nkìri	nkìrin	비음
+H0-1	₍ㄴ₎꼬	nkò	nkɔ́n	둘 이상
+H0-1	₍ㄴ₎꼬	nkɔ́n	ńko	둘 이상
+H0-1	노고피	nɔ́gɔfi	nɔ́gɔfin	비음
+H0-1	노니	nɔ́ni	nɔ́ɔni	길이
+H0-1	노니깰라	nɔ́nikɛla	nɔ́nikɛlan	비음
+H0-1	노노	nɔ̀ɔnɔ	nɔ́nɔ	길이
+H0-1	노로	nɔ̀ɔrɔ	nɔ́rɔ	길이
+H0-1	노로	nɔ́rɔ	nɔ́ɔrɔ	길이
+H0-1	₍ㄴ₎빠라	npàara	npàra	길이
+H0-1	₍ㄴ₎뽀	npòn	npó	비음
+H0-1	₍ㄴ₎뽀	npòn	npɔ́	둘 이상
+H0-1	₍ㄴ₎뽀	npó	npɔ́	모음 음질
+H0-1	₍ㄴ₎뽈로	npólon	npɔ̀lɔn	모음 음질
+H0-1	₍ㄴ₎뽀로	npɔ̀rɔn	npɔ́rɔ	비음
+H0-1	₍ㄴ₎떼	ntè	ntèn	비음
+H0-1	₍ㄴ₎또	ntòn	ntó	비음
+H0-1	₍ㄴ₎또	ntòn	ntɔ̀n	모음 음질
+H0-1	₍ㄴ₎또	ntó	ntón	비음
+H0-1	₍ㄴ₎또	ntó	ntɔ̀n	둘 이상
+H0-1	₍ㄴ₎또	ntón	ntɔ̀n	모음 음질
+H0-1	₍ㄴ₎똘로	ntòlo	ntòolo	길이
+H0-1	₍ㄴ₎똘로	ntòlo	ntóolo	길이
+H0-1	₍ㄴ₎똘로	ntòolo	ntólo	길이
+H0-1	₍ㄴ₎똘로	ntólo	ntóolo	길이
+H0-1	₍ㄴ₎또리	ntòri	ntɔ̀ri	모음 음질
+H0-1	₍ㄴ₎또로	ntɔ̀rɔ	ntɔ́rɔn	비음
+H0-1	₍ㄴ₎또로	ntɔ́rɔ	ntɔ́rɔn	비음
+H0-1	누	nù	nún	비음
+H0-1	누구마	nùguma	nùguman	비음
+H0-1	누꾸루	núkurun	núnkurun	비음
+H0-1	냐	ɲà	ɲàa	길이
+H0-1	냐리	ɲàari	ɲári	길이
+H0-1	냐가	ɲàga	ɲàgan	비음
+H0-1	냐가	ɲàga	ɲánga	비음
+H0-1	냐가	ɲàgan	ɲága	비음
+H0-1	냐가	ɲàgan	ɲánga	비음
+H0-1	냐가	ɲága	ɲánga	비음
+H0-1	냐마또	ɲàmaton	ɲàmatɔ	둘 이상
+H0-1	냬보	ɲɛ́bo	ɲɛ́bɔ	모음 음질
+H0-1	냬도	ɲɛ́don	ɲɛ́dɔn	모음 음질
+H0-1	냬도	ɲɛ́dòn	ɲɛ́dɔn	모음 음질
+H0-1	냬포	ɲɛ́fò	ɲɛ́fɔ	모음 음질
+H0-1	냬조	ɲɛ́jo	ɲɛ́jɔ̀	모음 음질
+H0-1	냬꾸	ɲɛ́ku	ɲɛ́kun	비음
+H0-1	냬시	ɲɛ́si	ɲɛ́sin	비음
+H0-1	냬따	ɲɛ́ta	ɲɛ́taa	길이
+H0-1	니기	ɲígi	ɲígin	비음
+H0-1	뇨리뇨리	ɲòriɲòri	ɲɔ̀riɲɔ̀ri	모음 음질
+H0-1	뇨고	ɲɔ̀gɔn	ɲɔ́ngɔ	비음
+H0-1	뇨고	ɲɔ́gɔn	ɲɔ́ngɔ	비음
+H0-1	뇨끼	ɲɔ̀ki	ɲɔ́ɔki	길이
+H0-1	뇨노	ɲɔ̀nɔ	ɲɔ́nɔn	비음
+H0-1	뇨노	ɲɔ́nɔ	ɲɔ́nɔn	비음
+H0-1	아나	ŋàna	ŋáana	길이
+H0-1	아라	ŋàara	ŋáraa	길이
+H0-1	오노	ŋɔ́nɔ	ɔ́nɔ̀n	둘 이상
+H0-1	우누	únùn	ŋúnu	둘 이상
+H0-1	오	ò	ɔ̀	모음 음질
+H0-1	오	ò	ɔ́	모음 음질
+H0-1	오	ó	ɔ̀	모음 음질
+H0-1	오	ó	ɔ́	모음 음질
+H0-1	오	ô	ɔ̀	모음 음질
+H0-1	오	ô	ɔ́	모음 음질
+H0-1	오호	ɔ̀hɔɔ	ɔ̀nhɔ́n	둘 이상
+H0-1	빠	pá	pán	비음
+H0-1	빠라	pàara	pára	길이
+H0-1	빨라	pàla	pàlan	비음
+H0-1	빠빨라	pánpala	pánpalan	비음
+H0-1	빠빠	pánpán	pápa	비음
+H0-1	빠우	pánwu	páwu	비음
+H0-1	빠로	pàro	párɔ	모음 음질
+H0-1	빠로	páro	párɔ	모음 음질
+H0-1	빼래	pɛ́rɛ	pɛ́rɛn	비음
+H0-1	삐	pí	pín	비음
+H0-1	삐삐	pípi	pípii	길이
+H0-1	뽀	pó	pɔ̀n	둘 이상
+H0-1	뽈리요	póliyo	pɔ̀liyɔ	모음 음질
+H0-1	뽀로	pòron	póro	비음
+H0-1	뽀로	pòron	póroo	둘 이상
+H0-1	뽀로	pòron	pɔ́rɔ	둘 이상
+H0-1	뽀로	póro	póroo	길이
+H0-1	뽀로	póro	pɔ́rɔ	모음 음질
+H0-1	뽀로	póroo	pɔ́rɔ	둘 이상
+H0-1	뽀로뽀로	pòronporon	póroporo	비음
+H0-1	사	sà	sàn	비음
+H0-1	사	sà	sán	비음
+H0-1	사	sàn	sá	비음
+H0-1	사	sá	sán	비음
+H0-1	사포	sàfo	sáafo	길이
+H0-1	사푸룰라이	sàafúrulayi	sàfuruláyi	길이
+H0-1	살레	sáale	sáalen	비음
+H0-1	살로	sàalo	sálòn	둘 이상
+H0-1	사니	sànni	sáani	둘 이상
+H0-1	사니	sànni	sáni	비음
+H0-1	사니	sànni	sánì	비음
+H0-1	사니	sáani	sáni	길이
+H0-1	사니	sáani	sánì	길이
+H0-1	사바	sàba	sàbaa	길이
+H0-1	사바	sàba	sàban	비음
+H0-1	사바	sàba	sànbaa	둘 이상
+H0-1	사바	sàbaa	sàban	둘 이상
+H0-1	사바	sàbaa	sànbaa	비음
+H0-1	사바	sàbaa	sába	길이
+H0-1	사바	sàban	sànbaa	둘 이상
+H0-1	사바	sàban	sába	비음
+H0-1	사바	sànbaa	sába	둘 이상
+H0-1	사바나	sàbana	sábanan	비음
+H0-1	사불라	sábula	sábulan	비음
+H0-1	사파	sáfa	sánfa	비음
+H0-1	사패	sàfɛ	sàfɛn	비음
+H0-1	사패	sàfɛ	sànfɛn	비음
+H0-1	사패	sàfɛ	sánfɛ̀	비음
+H0-1	사패	sàfɛn	sànfɛn	비음
+H0-1	사패	sàfɛn	sánfɛ̀	비음
+H0-1	사패	sànfɛn	sánfɛ̀	비음
+H0-1	사가	sàga	sàgan	비음
+H0-1	사가	sàga	sànga	비음
+H0-1	사가	sàga	sánga	비음
+H0-1	사가	sàgan	sànga	비음
+H0-1	사가	sàgan	sánga	비음
+H0-1	사고	sàgo	sàgon	비음
+H0-1	사고	sàgo	ságon	비음
+H0-1	사꼴로	sàkolo	sánkolo	비음
+H0-1	살라	sàla	sàlan	비음
+H0-1	사가라	sàngara	sàngaran	비음
+H0-1	사미내나	sánminɛna	sánminɛnan	비음
+H0-1	사따	sànta	sàta	비음
+H0-1	사따	sànta	sáta	비음
+H0-1	사누마	sánuma	sánuman	비음
+H0-1	사라	sàra	sáran	비음
+H0-1	사라	sára	sáran	비음
+H0-1	세	sèn	sé	비음
+H0-1	세	sé	sén	비음
+H0-1	세바	sènba	sébaa	둘 이상
+H0-1	세레	séere	sére	길이
+H0-1	세파	sènfá	séfa	비음
+H0-1	세기	sègi	sègin	비음
+H0-1	세기	sègi	ségin	비음
+H0-1	셀리바	séliba	sélibaa	길이
+H0-1	세따	sènta	séntan	비음
+H0-1	세띠기야	sèntigiya	sétigiya	비음
+H0-1	새배	sɛ̀bɛ	sɛ́bɛn	비음
+H0-1	새배니깰라	sɛ́bɛnnikɛla	sɛ́bɛnnikɛlan	비음
+H0-1	샐래	sɛ̀lɛ	sɛ̀ɛlɛ	길이
+H0-1	새내	sɛ̀nɛ	sɛ́ɛnɛ	길이
+H0-1	새내	sɛ́nɛ	sɛ́ɛnɛ	길이
+H0-1	새개	sɛ̀gɛn	sɛ́gɛ	비음
+H0-1	새개래	sɛ̀ngɛrɛ	sɛ́gɛrɛ	비음
+H0-1	새내깰라	sɛ̀nɛkɛla	sɛ̀nɛkɛlan	비음
+H0-1	시	sì	síi	길이
+H0-1	시	sì	sín	비음
+H0-1	시	sí	síi	길이
+H0-1	시	sí	sín	비음
+H0-1	시	síi	sín	둘 이상
+H0-1	시보	sìbon	sìnbon	비음
+H0-1	시도	sídon	sídɔn	모음 음질
+H0-1	시가	síga	sínga	비음
+H0-1	시리	sìri	síiri	길이
+H0-1	시리	síiri	síri	길이
+H0-1	시사	sìisan	sìnsan	둘 이상
+H0-1	시사	sìisan	sínsan	둘 이상
+H0-1	시사	sìisan	sísàn	길이
+H0-1	시사	sìnsan	sísàn	비음
+H0-1	시사	sínsan	sísàn	비음
+H0-1	시소	sìso	síisɔ	둘 이상
+H0-1	시자	sìjan	sínjan	비음
+H0-1	시끼새	síkisɛ	sínkisɛ	비음
+H0-1	시고	síngo	síngɔ	모음 음질
+H0-1	시지마	sínjima	sínjiman	비음
+H0-1	시시	sìnsin	sìsi	비음
+H0-1	시시	sìsi	sínsin	비음
+H0-1	시라	sìra	síran	비음
+H0-1	시라	síra	síran	비음
+H0-1	소	sò	sóo	길이
+H0-1	소	sò	sɔ̀n	둘 이상
+H0-1	소	sò	sɔ́n	둘 이상
+H0-1	소	só	sóo	길이
+H0-1	소	só	sɔ̀n	둘 이상
+H0-1	소	só	sɔ́n	둘 이상
+H0-1	소	sóo	sɔ̀n	둘 이상
+H0-1	소	sóo	sɔ́n	둘 이상
+H0-1	소보	sòbon	sɔ̀bɔ́	둘 이상
+H0-1	소다	sóda	sɔ́da	모음 음질
+H0-1	소고	sògo	sɔ̀gɔ	모음 음질
+H0-1	소고	sògo	sɔ̀ngɔ	둘 이상
+H0-1	소고	sɔ̀gɔ	sɔ̀ngɔ	비음
+H0-1	소깔라	sònkala	sókala	비음
+H0-1	소깨	sòkɛ	sònkɛ	비음
+H0-1	소꾸	sòku	sɔ̀nkun	둘 이상
+H0-1	솔로	sòlo	sɔ́lɔ	모음 음질
+H0-1	솔로	sòlo	sɔ́ɔlɔ	둘 이상
+H0-1	솔로	sɔ́lɔ	sɔ́ɔlɔ	길이
+H0-1	소니	sóni	sɔ̀ni	모음 음질
+H0-1	소니	sóni	sɔ̀nni	둘 이상
+H0-1	소니	sóni	sɔ́nni	둘 이상
+H0-1	소니	sóni	sɔ́ɔnin	둘 이상
+H0-1	소니	sɔ̀ni	sɔ̀nni	비음
+H0-1	소니	sɔ̀ni	sɔ́nni	비음
+H0-1	소니	sɔ̀ni	sɔ́ɔnin	둘 이상
+H0-1	소니	sɔ̀nni	sɔ́ɔnin	둘 이상
+H0-1	소니	sɔ́nni	sɔ́ɔnin	둘 이상
+H0-1	소로	sóoro	sóro	길이
+H0-1	소로	sóoro	sɔ̀rɔ	둘 이상
+H0-1	소로	sóoro	sɔ́rɔ	둘 이상
+H0-1	소로	sóoro	sɔ́ɔrɔ	모음 음질
+H0-1	소로	sóro	sɔ̀rɔ	모음 음질
+H0-1	소로	sóro	sɔ́rɔ	모음 음질
+H0-1	소로	sóro	sɔ́ɔrɔ	둘 이상
+H0-1	소로	sɔ̀rɔ	sɔ́ɔrɔ	길이
+H0-1	소로	sɔ́rɔ	sɔ́ɔrɔ	길이
+H0-1	소소	sòso	sɔ̀sɔ	모음 음질
+H0-1	소소	sòso	sɔ́sɔ	모음 음질
+H0-1	소띠기	sòtigi	sɔ̀ntigi	둘 이상
+H0-1	소띠기	sótigi	sɔ̀ntigi	둘 이상
+H0-1	소패	sɔ́fɛ	sɔ́nfɛn	비음
+H0-1	수	sù	sún	비음
+H0-1	수	sù	súu	길이
+H0-1	수	sú	sún	비음
+H0-1	수	sú	súu	길이
+H0-1	수	sún	súu	둘 이상
+H0-1	수마	sùman	súma	비음
+H0-1	수마마	súmama	súmaman	비음
+H0-1	수나	súna	súnan	비음
+H0-1	수수	sùnsun	sùsu	비음
+H0-1	수수	sùnsun	súsu	비음
+H0-1	수수	sùsu	súnsun	비음
+H0-1	수수	súnsun	súsu	비음
+H0-1	수또	súntɔ	sútɔn	비음
+H0-1	따	tà	tàa	길이
+H0-1	따	tà	tàn	비음
+H0-1	따	tà	táa	길이
+H0-1	따	tà	tán	비음
+H0-1	따	tàa	tàn	둘 이상
+H0-1	따	tàa	tá	길이
+H0-1	따	tàa	tán	둘 이상
+H0-1	따	tàn	tá	비음
+H0-1	따	tàn	táa	둘 이상
+H0-1	따	tá	táa	길이
+H0-1	따	tá	tán	비음
+H0-1	따	táa	tán	둘 이상
+H0-1	따바	tàba	táabaa	길이
+H0-1	따꼬	tàko	táako	길이
+H0-1	따꼬	tàko	tánko	비음
+H0-1	따꼬	tàko	tánkɔn	둘 이상
+H0-1	따꼬	táako	tánko	둘 이상
+H0-1	따꼬	táako	tánkɔn	둘 이상
+H0-1	따꼬	tánko	tánkɔn	둘 이상
+H0-1	딸라	tàala	tàlan	둘 이상
+H0-1	딸라	tàala	táalan	비음
+H0-1	딸라	tàala	tála	길이
+H0-1	딸라	tàlan	táala	둘 이상
+H0-1	딸라	tàlan	táalan	길이
+H0-1	딸라	tàlan	tála	비음
+H0-1	딸라	táala	táalan	비음
+H0-1	딸라	táala	tála	길이
+H0-1	딸라	táalan	tála	둘 이상
+H0-1	따마	tàma	táama	길이
+H0-1	따마	táama	táma	길이
+H0-1	따가	tàanga	tàga	둘 이상
+H0-1	따가	tàanga	tànga	길이
+H0-1	따가	tàga	tànga	비음
+H0-1	따따	tàanta	tàntan	둘 이상
+H0-1	따따	tàanta	tántan	둘 이상
+H0-1	따라	tàara	tàra	길이
+H0-1	따라	tàara	táaran	비음
+H0-1	따라	tàara	tára	길이
+H0-1	따라	tàra	táaran	둘 이상
+H0-1	따라	táaran	tára	둘 이상
+H0-1	따리	tàrí	táari	길이
+H0-1	따요로	tàyɔrɔ	táayɔrɔ	길이
+H0-1	따기	tàgi	tàngi	비음
+H0-1	따기	tàgi	tángi	비음
+H0-1	따나	tàna	tánnan	비음
+H0-1	떼꾸	téenkun	téku	둘 이상
+H0-1	떼루	téru	térun	비음
+H0-1	때	tɛ̀ɛ	tɛ́	길이
+H0-1	때때	tɛ̀ɛtɛɛ	tɛ́ntɛn	둘 이상
+H0-1	때때	tɛ̀ɛtɛɛ	tɛ́tɛ	길이
+H0-1	때때	tɛ́ntɛn	tɛ́tɛ	비음
+H0-1	때갤래	tɛ̀gɛlɛ	tɛ́ngɛlɛn	비음
+H0-1	때래	tɛ̀rɛ	tɛ́rɛn	비음
+H0-1	때래	tɛ̀rɛ	tɛ́rɛɛ	길이
+H0-1	때래	tɛ́rɛ	tɛ́rɛn	비음
+H0-1	때래	tɛ́rɛ	tɛ́rɛɛ	길이
+H0-1	때래	tɛ́rɛn	tɛ́rɛɛ	둘 이상
+H0-1	띠	tìn	tí	비음
+H0-1	띠비따바	tìbitaba	tìibitaaba	길이
+H0-1	띠리	tìiri	tíri	길이
+H0-1	띨레	tìle	tìlen	비음
+H0-1	띨레	tìle	tílen	비음
+H0-1	띨레세꾸째	tìlesekuncɛ	tìlesenkuncɛ	비음
+H0-1	띠띠	tìti	tíntin	비음
+H0-1	띠또	tìntɔ	tìntɔn	비음
+H0-1	띠또	tìntɔ	tínto	모음 음질
+H0-1	띠또	tìntɔn	tínto	둘 이상
+H0-1	또	tò	tòn	비음
+H0-1	또	tò	tón	비음
+H0-1	또	tò	tɔ̀	모음 음질
+H0-1	또	tò	tɔ̀n	둘 이상
+H0-1	또	tò	tɔ́n	둘 이상
+H0-1	또	tòn	tó	비음
+H0-1	또	tòn	tɔ̀	둘 이상
+H0-1	또	tòn	tɔ̀n	모음 음질
+H0-1	또	tòn	tɔ́n	모음 음질
+H0-1	또	tó	tón	비음
+H0-1	또	tó	tɔ̀	모음 음질
+H0-1	또	tó	tɔ̀n	둘 이상
+H0-1	또	tó	tɔ́n	둘 이상
+H0-1	또	tón	tɔ̀	둘 이상
+H0-1	또	tón	tɔ̀n	모음 음질
+H0-1	또	tón	tɔ́n	모음 음질
+H0-1	또	tɔ̀	tɔ̀n	비음
+H0-1	또	tɔ̀	tɔ́n	비음
+H0-1	또데	tòden	tɔ́nden	둘 이상
+H0-1	또고	tógo	tɔ̀gɔ	모음 음질
+H0-1	또고	tógo	tɔ́gɔ	모음 음질
+H0-1	또고다	tógoda	tɔ́gɔda	모음 음질
+H0-1	똘리	tòli	tɔ́li	모음 음질
+H0-1	똘리	tóli	tɔ́li	모음 음질
+H0-1	또모	tómo	tɔ̀mɔ	모음 음질
+H0-1	또니	tóni	tɔ́ni	모음 음질
+H0-1	또노	tòno	tɔ̀nɔ	모음 음질
+H0-1	또노	tóno	tɔ̀nɔ	모음 음질
+H0-1	또따	tòntà	tòta	비음
+H0-1	또띠기	tòtigi	tóntigi	비음
+H0-1	또똘리	tóntòlí	tɔ́ntɔli	모음 음질
+H0-1	또로	tòro	tóron	비음
+H0-1	또로	tòro	tɔ́rɔ	모음 음질
+H0-1	또로	tòro	tɔ́ɔrɔ	둘 이상
+H0-1	또로	tóron	tɔ́rɔ	둘 이상
+H0-1	또로	tóron	tɔ́ɔrɔ	둘 이상
+H0-1	또로	tɔ́rɔ	tɔ́ɔrɔ	길이
+H0-1	또또	tòtɔ	tɔ̀ntɔ	둘 이상
+H0-1	또또	tòtɔ	tɔ́ntɔn	둘 이상
+H0-1	또또	tɔ̀ntɔ	tɔ́ntɔn	비음
+H0-1	뚜	tù	tùn	비음
+H0-1	뚜	tùn	tú	비음
+H0-1	뚜구	tùgu	túgun	비음
+H0-1	뚜구	túgu	túgun	비음
+H0-1	뚤로	túlo	túlon	비음
+H0-1	뚤로깰라	túlonkɛla	túlonkɛlan	비음
+H0-1	뚜뚜	tùntun	tùtu	비음
+H0-1	뚜뚜	tùntun	tútu	비음
+H0-1	와	wà	wáa	길이
+H0-1	와바	wàaba	wáanba	비음
+H0-1	왈라	wàala	wàla	길이
+H0-1	왈라	wàala	wàlan	둘 이상
+H0-1	왈라	wàala	wála	길이
+H0-1	왈라	wàala	wálan	둘 이상
+H0-1	왈라	wàala	wálà	길이
+H0-1	왈라	wàla	wàlan	비음
+H0-1	왈라	wàla	wálan	비음
+H0-1	왈라	wàlan	wála	비음
+H0-1	왈라	wàlan	wálà	비음
+H0-1	왈라	wála	wálan	비음
+H0-1	왈라	wálan	wálà	비음
+H0-1	와소	wàanso	wáso	둘 이상
+H0-1	와리	wáari	wári	길이
+H0-1	왈라왈라	wálanwalan	wálawala	비음
+H0-1	와라까	wáraka	wárakan	비음
+H0-1	왜째	wɛ́ncɛ	wɛ́ɛcɛ	둘 이상
+H0-1	워	wò	wòo	길이
+H0-1	워	wò	wón	비음
+H0-1	워	wòo	wó	길이
+H0-1	워	wòo	wón	둘 이상
+H0-1	워	wó	wón	비음
+H0-1	월로	wòlo	wólon	비음
+H0-1	월로	wólo	wólon	비음
+H0-1	월로바	wóloba	wólobaa	길이
+H0-1	월로필라	wólofilan	wólonfìla	비음
+H0-1	월로왈라	wòlonwalan	wólowala	비음
+H0-1	워로	wòoro	wòro	길이
+H0-1	워로	wòoro	wóro	길이
+H0-1	울라	wúla	wúlan	비음
+H0-1	우루	wùru	wúruu	길이
+H0-1	야	yà	yàa	길이
+H0-1	야	yà	yàn	비음
+H0-1	야	yà	yáa	길이
+H0-1	야	yàa	yàn	둘 이상
+H0-1	야	yàn	yáa	둘 이상
+H0-1	얄라	yàalan	yáala	비음
+H0-1	얄라	yàalan	yálà	둘 이상
+H0-1	얄라	yáala	yálà	길이
+H0-1	야파	yàfa	yànfan	비음
+H0-1	야까	yànka	yánkan	비음
+H0-1	예	yèn	yé	비음
+H0-1	옐레	yèelen	yéele	비음
+H0-1	옐레	yéele	yéelen	비음
+H0-1	옐레옐레	yéelenyeelen	yéleyele	둘 이상
+H0-1	얘	yɛ́	yɛ́ɛ	길이
+H0-1	얠래	yɛ̀lɛ	yɛ̀lɛn	비음
+H0-1	얠래	yɛ̀lɛn	yɛ́lɛ	비음
+H0-1	요고로	yògoron	yógoro	비음
+H0-1	요로	yóron	yɔ́rɔ	둘 이상
+H0-1	유루	yùuru	yúru	길이
+H1-1	아니	àní	ŋáni	자음
+H1-1	빌라꼬로	bìlakoro	bìlakorɔ	모음 음질
+H1-1	보	bò	bɔ̀	모음 음질
+H1-1	보	bò	bɔ́	모음 음질
+H1-1	보보	bóbo	bɔ̀bɔ	모음 음질
+H1-1	보다	bòda	bɔ́da	모음 음질
+H1-1	보꼴로	bòkolo	bɔ́kolo	모음 음질
+H1-1	볼리	bòli	bɔ́li	모음 음질
+H1-1	볼리	bóli	bɔ́li	모음 음질
+H1-1	볼로	bólo	bɔ̀lɔ	모음 음질
+H1-1	볼로	bólo	bɔ́lɔ	모음 음질
+H1-1	볼로꼬	bóloko	bólokɔ	모음 음질
+H1-1	볼로꼬	bólokò	bólokɔ	모음 음질
+H1-1	봉	bòn	bɔ̀n	모음 음질
+H1-1	봉	bòn	bɔ́n	모음 음질
+H1-1	봉	bón	bɔ̀n	모음 음질
+H1-1	봉	bón	bɔ́n	모음 음질
+H1-1	봉바	bònba	bɔ́nba	모음 음질
+H1-1	봉봉	bònbon	bɔ̀nbɔn	모음 음질
+H1-1	쪼	có	cɔ́	모음 음질
+H1-1	쪼고리	cógori	cɔ́gɔri	모음 음질
+H1-1	쪼₍올₎로	còolo	cɔ́ɔlɔ	모음 음질
+H1-1	다볼로	dábolo	dábɔlɔ	모음 음질
+H1-1	다동	dádòn	dádɔn	모음 음질
+H1-1	도	dó	dɔ́	모음 음질
+H1-1	도도	dòdo	dɔ̀dɔ	모음 음질
+H1-1	도도	dódo	dɔ̀dɔ	모음 음질
+H1-1	도고	dògo	dɔ́gɔ	모음 음질
+H1-1	도고도고닝	dógodogonin	dɔ́gɔdɔgɔnin	모음 음질
+H1-1	동	dòn	dɔ̀n	모음 음질
+H1-1	동	dòn	dɔ́n	모음 음질
+H1-1	동	dón	dɔ̀n	모음 음질
+H1-1	동	dón	dɔ́n	모음 음질
+H1-1	동바	dónba	dɔ̀nba	모음 음질
+H1-1	동꼬	dónkò	dɔ́nko	모음 음질
+H1-1	도노	dòno	dɔ́nɔ	모음 음질
+H1-1	도이	dóyi	dɔ́yi	모음 음질
+H1-1	파니	fàni	fáɲi	자음
+H1-1	포	fò	fɔ́	모음 음질
+H1-1	포	fó	fɔ́	모음 음질
+H1-1	폴리	fòli	fɔ́li	모음 음질
+H1-1	폴리깰라	fòlikɛla	fɔ́likɛla	모음 음질
+H1-1	폴로	fòlo	fɔ́lɔ	모음 음질
+H1-1	폴로	fólo	fɔ́lɔ	모음 음질
+H1-1	폴로폴로	fòlofolo	fɔ́lɔfɔlɔ	모음 음질
+H1-1	폴롱	fòlon	fɔ̀lɔn	모음 음질
+H1-1	폴롱	fòlon	fɔ́lɔn	모음 음질
+H1-1	폴롱	fólon	fɔ̀lɔn	모음 음질
+H1-1	폴롱	fólon	fɔ́lɔn	모음 음질
+H1-1	포₍올₎로	fòolo	fɔ́ɔlɔ	모음 음질
+H1-1	포₍올₎로	fóolo	fɔ́ɔlɔ	모음 음질
+H1-1	포로	fòro	fɔ́rɔ	모음 음질
+H1-1	포로	fóro	fɔ́rɔ	모음 음질
+H1-1	공공	góngon	gɔ́ngɔn	모음 음질
+H1-1	고로	góro	gɔ̀rɔ	모음 음질
+H1-1	고로	góro	gɔ́rɔ	모음 음질
+H1-1	고로꼬	gòroko	gɔ̀rɔkɔ	모음 음질
+H1-1	제니	jèni	zèni	자음
+H1-1	조	jò	jɔ̀	모음 음질
+H1-1	조	jó	jɔ̀	모음 음질
+H1-1	졸로	jólo	jɔ̀lɔ	모음 음질
+H1-1	졸로	jólo	jɔ́lɔ	모음 음질
+H1-1	종종	jónjon	jɔ̀njɔn	모음 음질
+H1-1	종종	jónjon	jɔ́njɔn	모음 음질
+H1-1	조로	jòro	jɔ̀rɔ	모음 음질
+H1-1	주	jù	zú	자음
+H1-1	꼬	kò	kɔ̀	모음 음질
+H1-1	꼬	kò	kɔ́	모음 음질
+H1-1	꼬	kó	kɔ̀	모음 음질
+H1-1	꼬	kó	kɔ́	모음 음질
+H1-1	꼬바	kóba	kɔ̀ba	모음 음질
+H1-1	꼬비	kòbi	kɔ̀bi	모음 음질
+H1-1	꼬동	kódɔn	kɔ́dòn	모음 음질
+H1-1	꼬고	kógo	kɔ̀gɔ	모음 음질
+H1-1	꼬고	kógo	kɔ́gɔ	모음 음질
+H1-1	꼴리	kòli	kɔ̀li	모음 음질
+H1-1	꼴로	kólo	kɔ́lɔ	모음 음질
+H1-1	꼴로보	kólobɔ	kɔ́lɔbo	모음 음질
+H1-1	꼴로꼴로	kòlokolo	kɔ̀lɔkɔlɔ	모음 음질
+H1-1	꼴로꼴로	kòlokolo	kɔ́lɔkɔlɔ	모음 음질
+H1-1	꼴로꼴로	kólokolo	kɔ̀lɔkɔlɔ	모음 음질
+H1-1	꼴로꼴로	kólokolo	kɔ́lɔkɔlɔ	모음 음질
+H1-1	꼴로꿍	kólokun	kɔ́lɔkun	모음 음질
+H1-1	꼴롱	kòlon	kɔ̀lɔn	모음 음질
+H1-1	꼴롱	kólon	kɔ̀lɔn	모음 음질
+H1-1	꼬마얠래마	kómayɛlɛma	kɔ́mayɛ̀lɛma	모음 음질
+H1-1	꼬마얠래마	kómayɛ̀lɛma	kɔ́mayɛ̀lɛma	모음 음질
+H1-1	꼬미	kómi	kɔ́mi	모음 음질
+H1-1	꽁	kòn	kɔ̀n	모음 음질
+H1-1	꽁	kòn	kɔ́n	모음 음질
+H1-1	꽁	kón	kɔ̀n	모음 음질
+H1-1	꽁	kón	kɔ́n	모음 음질
+H1-1	꽁고롱	kòngoron	kɔ́ngɔrɔn	모음 음질
+H1-1	꼬니	kòni	kɔ̀ni	모음 음질
+H1-1	꽁꽁	kónkon	kɔ̀nkɔn	모음 음질
+H1-1	꽁꽁	kónkon	kɔ́nkɔn	모음 음질
+H1-1	꽁꽁	kónkon	kɔ́nkɔ́n	모음 음질
+H1-1	꽁꼬로	kònkɔrɔ	kɔ́nkɔ̀rɔ	모음 음질
+H1-1	꽁소고	kónsɔ̀gɔ	kɔ̀nsɔgɔ	모음 음질
+H1-1	꼬₍오₎리	kòori	kɔ́ɔri	모음 음질
+H1-1	꼬리	kóri	kɔ̀ri	모음 음질
+H1-1	꼬리	kóri	kɔ̀rí	모음 음질
+H1-1	꼬리	kóri	kɔ́ri	모음 음질
+H1-1	꼬로	kòro	kɔ̀rɔ	모음 음질
+H1-1	꼬로	kòro	kɔ́rɔ	모음 음질
+H1-1	꼬로	kóro	kɔ̀rɔ	모음 음질
+H1-1	꼬로	kóro	kɔ́rɔ	모음 음질
+H1-1	꼬로바	kòroba	kɔ́rɔba	모음 음질
+H1-1	꼬로꼬로	kòrokòro	kɔ́rɔkɔrɔ	모음 음질
+H1-1	꼬로꼬로	kórokoro	kɔ́rɔkɔrɔ	모음 음질
+H1-1	꼬롱	kóron	kɔ́rɔn	모음 음질
+H1-1	꼬사	kòsa	kɔ́sa	모음 음질
+H1-1	꼬사	kòsa	kɔ́sà	모음 음질
+H1-1	꼬소	kòso	kɔ̀sɔ	모음 음질
+H1-1	꼬송	kósɔ̀n	kɔ́sɔn	모음 음질
+H1-1	꼬따	kòta	kɔ́ta	모음 음질
+H1-1	꼬띠기	kótigi	kɔ́tigi	모음 음질
+H1-1	꼬요꼬요	kóyokoyo	kɔ́yɔkɔyɔ	모음 음질
+H1-1	꼬로동	kɔ́rɔdòn	kɔ́rɔdɔn	모음 음질
+H1-1	라동	ládòn	ládɔn	모음 음질
+H1-1	라동	ládòn	ládɔ̀n	모음 음질
+H1-1	라조	lájo	lájɔ̀	모음 음질
+H1-1	로	ló	rɔ́	둘 이상
+H1-1	망똥	mànton	màntɔn	모음 음질
+H1-1	망똥	mànton	màntɔ̀n	모음 음질
+H1-1	₍ㄴ₎쪼	ncó	ncɔ́	모음 음질
+H1-1	니	nì	ɲì	자음
+H1-1	니	ní	ɲì	자음
+H1-1	닝	nìn	ɲìn	자음
+H1-1	닝	nìn	ɲín	자음
+H1-1	니송	nísɔn	ɲìsɔn	자음
+H1-1	니송고	nísɔngo	nísɔngɔ	모음 음질
+H1-1	₍ㄴ₎뽀	npó	npɔ́	모음 음질
+H1-1	₍ㄴ₎뽈롱	npólon	npɔ̀lɔn	모음 음질
+H1-1	₍ㄴ₎똥	ntòn	ntɔ̀n	모음 음질
+H1-1	₍ㄴ₎똥	ntón	ntɔ̀n	모음 음질
+H1-1	₍ㄴ₎또리	ntòri	ntɔ̀ri	모음 음질
+H1-1	냬보	ɲɛ́bo	ɲɛ́bɔ	모음 음질
+H1-1	냬동	ɲɛ́don	ɲɛ́dɔn	모음 음질
+H1-1	냬동	ɲɛ́dòn	ɲɛ́dɔn	모음 음질
+H1-1	냬포	ɲɛ́fò	ɲɛ́fɔ	모음 음질
+H1-1	냬조	ɲɛ́jo	ɲɛ́jɔ̀	모음 음질
+H1-1	뇨리뇨리	ɲòriɲòri	ɲɔ̀riɲɔ̀ri	모음 음질
+H1-1	오	ò	ɔ̀	모음 음질
+H1-1	오	ò	ɔ́	모음 음질
+H1-1	오	ó	ɔ̀	모음 음질
+H1-1	오	ó	ɔ́	모음 음질
+H1-1	오	ô	ɔ̀	모음 음질
+H1-1	오	ô	ɔ́	모음 음질
+H1-1	빠로	pàro	párɔ	모음 음질
+H1-1	빠로	páro	párɔ	모음 음질
+H1-1	뽈리요	póliyo	pɔ̀liyɔ	모음 음질
+H1-1	뽀로	póro	pɔ́rɔ	모음 음질
+H1-1	시동	sídon	sídɔn	모음 음질
+H1-1	싱고	síngo	síngɔ	모음 음질
+H1-1	소다	sóda	sɔ́da	모음 음질
+H1-1	소고	sògo	sɔ̀gɔ	모음 음질
+H1-1	솔로	sòlo	sɔ́lɔ	모음 음질
+H1-1	소니	sóni	sɔ̀ni	모음 음질
+H1-1	소₍오₎로	sóoro	sɔ́ɔrɔ	모음 음질
+H1-1	소로	sóro	sɔ̀rɔ	모음 음질
+H1-1	소로	sóro	sɔ́rɔ	모음 음질
+H1-1	소소	sòso	sɔ̀sɔ	모음 음질
+H1-1	소소	sòso	sɔ́sɔ	모음 음질
+H1-1	띵또	tìntɔ	tínto	모음 음질
+H1-1	또	tò	tɔ̀	모음 음질
+H1-1	또	tó	tɔ̀	모음 음질
+H1-1	또고	tógo	tɔ̀gɔ	모음 음질
+H1-1	또고	tógo	tɔ́gɔ	모음 음질
+H1-1	또고다	tógoda	tɔ́gɔda	모음 음질
+H1-1	똘리	tòli	tɔ́li	모음 음질
+H1-1	똘리	tóli	tɔ́li	모음 음질
+H1-1	또모	tómo	tɔ̀mɔ	모음 음질
+H1-1	똥	tòn	tɔ̀n	모음 음질
+H1-1	똥	tòn	tɔ́n	모음 음질
+H1-1	똥	tón	tɔ̀n	모음 음질
+H1-1	똥	tón	tɔ́n	모음 음질
+H1-1	또니	tóni	tɔ́ni	모음 음질
+H1-1	또노	tòno	tɔ̀nɔ	모음 음질
+H1-1	또노	tóno	tɔ̀nɔ	모음 음질
+H1-1	똥똘리	tóntòlí	tɔ́ntɔli	모음 음질
+H1-1	또로	tòro	tɔ́rɔ	모음 음질
